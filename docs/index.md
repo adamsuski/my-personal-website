@@ -1,6 +1,6 @@
-# Welcome to MkDocs
+# Adam's site
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+This is my personal website! 
 
 ## Commands
 
