@@ -10,6 +10,7 @@ Built with [Eleventy](https://www.11ty.dev/). Text lives in simple files, so you
 | Publications, projects | `src/_data/publications.yaml`, `src/_data/projects.yaml` |
 | About me | `src/_data/aboutme.yaml` |
 | Diary (talks, visits, awards, events) | `src/_data/diary.yaml` |
+| Expertise page | `src/_data/services.yaml` |
 | Blog posts and notes | add a `.md` file in `src/blog/` |
 | Look | `src/style.css` |
 

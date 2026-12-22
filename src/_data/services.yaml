@@ -1,0 +1,143 @@
+# The Expertise page: what Adam can do for someone who wants to hire them. Keep every example real.
+en:
+  lead: "I build models and decision-support tools for people who have to make choices about energy: what to build, which rules to set, and what happens if things turn out differently."
+  offerheading: What I can do
+  offer:
+    - title: Energy system and market models
+      text: "Models built for a specific question, from least-cost planning of a whole power system to hour-by-hour operation and the behaviour of competing companies. I take them from equations to tested code and results you can use."
+      links:
+        - {label: Electricity Planning Model, url: "projects.html#electricity-planning-model"}
+        - {label: Market model with strategic storage, url: "https://ieeexplore.ieee.org/document/10196040"}
+    - title: Decision-support tools
+      text: "Tools that let a team run its own scenarios: change the inputs, compare the options and see what drives the answer. I have worked on tools for municipalities, a utility and the World Bank."
+      links:
+        - {label: FlexSUS for municipalities, url: "projects.html#flexsus"}
+        - {label: Cost of retiring coal plants, url: "projects.html#stranded-costs-of-coal-plants"}
+    - title: Market design and regulation
+      text: "Testing a rule before it is introduced. I compare market designs, capacity mechanisms and support schemes, and show who pays, who gains and what gets built."
+      links:
+        - {label: Testing market reforms, url: "projects.html#testing-electricity-market-reforms"}
+        - {label: Britain’s cap-and-floor scheme, url: "https://link.springer.com/article/10.1007/s40518-026-00287-y"}
+    - title: Investment and feasibility studies
+      text: "Is a project worth building, and what would make it so? I cover costs, revenues from several markets, technical limits and sensitivity to the assumptions."
+      links:
+        - {label: Storage profitability in India, url: "projects.html#hydro-and-battery-storage-in-india"}
+        - {label: Copenhagen heat and power model, url: "projects.html#copenhagen-heat-and-power-model"}
+    - title: Contracts and risk
+      text: "Designing and valuing long-term contracts, such as a cap and floor or a contract for difference, and checking how they share risk and which incentives they leave behind."
+      links:
+        - {label: Four support contracts compared, url: "https://ieeexplore.ieee.org/abstract/document/11589676"}
+        - {label: Contracts when risk cannot be hedged, url: "https://arxiv.org/abs/2607.13744"}
+    - title: Reports, advice and teaching
+      text: "Explaining technical results to people who need to act on them. I have written for policymakers, presented at international conferences and supported 160 students in an energy economics course."
+      links:
+        - {label: Report on electric mobility, url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
+        - {label: Talks, url: diary.html}
+  stepsheading: How I work
+  steps:
+    - {title: Start with the decision, text: "We agree what you need to decide, what data exists and how precise the answer has to be."}
+    - {title: Build the model, text: "I choose the simplest method that answers the question, write the code and check it against known results."}
+    - {title: Test the options, text: "Scenarios and sensitivity runs show which conclusions hold and which depend on one assumption."}
+    - {title: Hand it over, text: "You get the findings in plain language, along with the code and documentation if you want to keep using the model."}
+  toolsheading: Technical skills
+  tools:
+    - {title: Programming, text: "Python, Julia, GAMS, GAMSPy and MATLAB, with Linopy and Gurobi for optimization"}
+    - {title: Optimization, text: "Linear, mixed-integer, convex, stochastic and bilevel models. Decomposition methods, ADMM and Gauss-Seidel algorithms for problems too large to solve in one go"}
+    - {title: Market models, text: "Nash-Cournot and other equilibrium models, game theory, strategic behaviour, incomplete risk markets"}
+    - {title: Power systems, text: "Capacity expansion, dispatch, storage operation, reliability and resource adequacy, ancillary services, district heating"}
+    - {title: Economics, text: "Techno-economic, cost-benefit and investment analysis, business models, contract valuation, policy assessment"}
+    - {title: Data, text: "Data analysis, scenario design and visualization"}
+  beyondheading: Beyond my past projects
+  beyondintro: "Most of my work so far has been on electricity, but the methods travel well. My degrees give me the grounding to take on problems like these, even where I have not done a project yet."
+  beyond:
+    - title: Planning and scheduling
+      from: "Advanced optimization and game theory, DTU"
+      text: "Production schedules, logistics, siting, resource allocation, and auctions or bidding strategies, in energy or in other industries."
+    - title: Decisions under uncertainty
+      from: "Decision-making under uncertainty, DTU"
+      text: "Investment plans, procurement and hedging when prices, demand or policy could go several ways."
+    - title: New energy projects
+      from: "Feasibility studies and strategic assessment, DTU"
+      text: "Early business cases for hydrogen, heat pumps, charging networks, data centre supply or hybrid sites."
+    - title: Engineering questions
+      from: "Power engineering, Cracow University of Technology"
+      text: "Grids, heat, power plants and renewable technologies. I can read the technical side of a project and talk to the engineers building it."
+  backing: "Education and experience"
+  degrees:
+    - {title: "PhD, Imperial College London", text: "Electricity market design for long-duration storage, 2024 to 2027"}
+    - {title: "MSc, Technical University of Denmark", text: "Sustainable Energy Engineering, energy system analysis. GPA 11.75 out of 12"}
+    - {title: "BSc, Cracow University of Technology", text: "Power Engineering, renewable energy. Graduated with distinction"}
+    - {title: World Bank, text: "More than three years as a consultant in power system planning and markets"}
+  contactheading: Have something in mind?
+  contacttext: "Tell me in a few sentences what you are trying to decide. I will let you know whether I can help, and how I would approach it."
+pl:
+  lead: "Buduję modele i narzędzia dla osób, które podejmują decyzje w energetyce: co budować, jakie zasady wprowadzić i co się stanie, jeśli sprawy potoczą się inaczej."
+  offerheading: Co mogę zrobić
+  offer:
+    - title: Modele systemów i rynków energii
+      text: "Modele pod konkretne pytanie: od planowania rozwoju całego systemu po najniższym koszcie, przez jego pracę godzina po godzinie, po zachowanie konkurujących firm. Prowadzę je od równań do sprawdzonego kodu i wyników, z których można korzystać."
+      links:
+        - {label: Electricity Planning Model, url: "projects.html#electricity-planning-model"}
+        - {label: Model rynku ze strategicznym magazynem, url: "https://ieeexplore.ieee.org/document/10196040"}
+    - title: Narzędzia wspierające decyzje
+      text: "Narzędzia, w których zespół sam liczy swoje scenariusze: zmienia dane, porównuje opcje i widzi, od czego zależy wynik. Pracowałem nad takimi narzędziami dla gmin, przedsiębiorstwa energetycznego i Banku Światowego."
+      links:
+        - {label: FlexSUS dla gmin, url: "projects.html#flexsus"}
+        - {label: Koszt zamykania elektrowni węglowych, url: "projects.html#stranded-costs-of-coal-plants"}
+    - title: Projektowanie rynku i regulacje
+      text: "Sprawdzam przepisy, zanim wejdą w życie. Porównuję projekty rynku, mechanizmy mocowe i systemy wsparcia, i pokazuję, kto zapłaci, kto zyska i co faktycznie powstanie."
+      links:
+        - {label: Testowanie reform rynku, url: "projects.html#testing-electricity-market-reforms"}
+        - {label: Brytyjski mechanizm cap-and-floor, url: "https://link.springer.com/article/10.1007/s40518-026-00287-y"}
+    - title: Analizy inwestycji i opłacalności
+      text: "Czy projekt się opłaca, a jeśli nie, to co musiałoby się zmienić? Biorę pod uwagę koszty, przychody z różnych rynków, ograniczenia techniczne i wrażliwość na założenia."
+      links:
+        - {label: Opłacalność magazynów w Indiach, url: "projects.html#hydro-and-battery-storage-in-india"}
+        - {label: Model ciepła i energii dla Kopenhagi, url: "projects.html#copenhagen-heat-and-power-model"}
+    - title: Kontrakty i ryzyko
+      text: "Projektuję i wyceniam kontrakty długoterminowe, takie jak cap and floor czy kontrakt różnicowy. Sprawdzam, jak dzielą ryzyko i do czego zachęcają obie strony."
+      links:
+        - {label: Porównanie czterech kontraktów, url: "https://ieeexplore.ieee.org/abstract/document/11589676"}
+        - {label: "Kontrakty, gdy ryzyka nie da się zabezpieczyć", url: "https://arxiv.org/abs/2607.13744"}
+    - title: Raporty, doradztwo i dydaktyka
+      text: "Tłumaczę wyniki techniczne osobom, które mają na ich podstawie działać. Pisałem dla decydentów, występowałem na międzynarodowych konferencjach i pomagałem w prowadzeniu kursu ekonomii energii dla 160 studentów."
+      links:
+        - {label: Raport o elektromobilności, url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
+        - {label: Wystąpienia, url: diary.html}
+  stepsheading: Jak pracuję
+  steps:
+    - {title: Zaczynam od decyzji, text: "Ustalamy, co trzeba rozstrzygnąć, jakie są dane i jak dokładna musi być odpowiedź."}
+    - {title: Buduję model, text: "Wybieram najprostszą metodę, która wystarczy, piszę kod i sprawdzam go na znanych wynikach."}
+    - {title: Sprawdzam opcje, text: "Scenariusze i analiza wrażliwości pokazują, które wnioski są pewne, a które zależą od jednego założenia."}
+    - {title: Przekazuję wyniki, text: "Dostajesz wnioski napisane prostym językiem, a jeśli chcesz dalej używać modelu, także kod i dokumentację."}
+  toolsheading: Umiejętności techniczne
+  tools:
+    - {title: Programowanie, text: "Python, Julia, GAMS, GAMSPy i MATLAB, a do optymalizacji Linopy i Gurobi"}
+    - {title: Optymalizacja, text: "Modele liniowe, całkowitoliczbowe, wypukłe, stochastyczne i dwupoziomowe. Metody dekompozycji oraz algorytmy ADMM i Gaussa-Seidla do zadań zbyt dużych, by rozwiązać je naraz"}
+    - {title: Modele rynku, text: "Modele Nasha-Cournota i inne modele równowagi, teoria gier, zachowania strategiczne, niekompletne rynki ryzyka"}
+    - {title: Systemy energetyczne, text: "Rozbudowa mocy, praca systemu i magazynów, niezawodność i wystarczalność zasobów, usługi systemowe, ciepłownictwo"}
+    - {title: Ekonomia, text: "Analizy techniczno-ekonomiczne, inwestycyjne oraz kosztów i korzyści, modele biznesowe, wycena kontraktów, ocena polityki"}
+    - {title: Dane, text: "Analiza danych, budowa scenariuszy i wizualizacja"}
+  beyondheading: Nie tylko to, co już robiłem
+  beyondintro: "Do tej pory pracowałem głównie nad energią elektryczną, ale te same metody przydają się też gdzie indziej. Dzięki studiom mam podstawy, żeby zająć się takimi zadaniami, nawet jeśli nie robiłem jeszcze podobnego projektu."
+  beyond:
+    - title: Planowanie i harmonogramy
+      from: "Zaawansowana optymalizacja i teoria gier, DTU"
+      text: "Harmonogramy produkcji, logistyka, wybór lokalizacji, podział zasobów, aukcje i strategie ofertowe, w energetyce i w innych branżach."
+    - title: Decyzje w niepewności
+      from: "Podejmowanie decyzji w warunkach niepewności, DTU"
+      text: "Plany inwestycyjne, zakupy i zabezpieczanie się przed ryzykiem, gdy ceny, popyt lub przepisy mogą pójść w różne strony."
+    - title: Nowe projekty energetyczne
+      from: "Studia wykonalności i ocena strategiczna, DTU"
+      text: "Wstępna ocena opłacalności: wodór, pompy ciepła, sieci ładowania, zasilanie centrów danych, instalacje hybrydowe."
+    - title: Zagadnienia inżynierskie
+      from: "Energetyka, Politechnika Krakowska"
+      text: "Sieci, ciepło, elektrownie i technologie OZE. Rozumiem techniczną stronę projektu i potrafię rozmawiać z inżynierami, którzy go budują."
+  backing: "Wykształcenie i doświadczenie"
+  degrees:
+    - {title: "Doktorat, Imperial College London", text: "Projektowanie rynku energii dla długoterminowych magazynów, 2024–2027"}
+    - {title: "Studia magisterskie, DTU w Danii", text: "Sustainable Energy Engineering, analiza systemów energetycznych. Średnia 11,75 na 12"}
+    - {title: "Studia inżynierskie, Politechnika Krakowska", text: "Energetyka, odnawialne źródła energii. Dyplom z wyróżnieniem"}
+    - {title: Bank Światowy, text: "Ponad trzy lata jako konsultant ds. planowania systemów i rynków energii"}
+  contactheading: Masz coś do policzenia?
+  contacttext: "Napisz w kilku zdaniach, jaką decyzję chcesz podjąć. Odpowiem, czy mogę pomóc i jak bym się do tego zabrał."

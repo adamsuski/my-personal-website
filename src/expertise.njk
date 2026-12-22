@@ -1,0 +1,58 @@
+---
+layout: base.njk
+nav: expertise
+file: expertise.html
+pagination: {data: langs, size: 1, alias: L}
+permalink: "{{ L.dir }}expertise.html"
+---
+{% set t = ui[code] %}
+{% set s = services[code] %}
+<h1>{{ t[nav] }}</h1>
+<p class="intro wide">{{ s.lead }}</p>
+<section>
+  <h2>{{ s.offerheading }}</h2>
+  <ul class="grid pair">
+    {%- for x in s.offer %}
+    <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p><p class="soft links">{% for l in x.links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</p></li>
+    {%- endfor %}
+  </ul>
+</section>
+<section>
+  <h2>{{ s.stepsheading }}</h2>
+  <ol class="grid steps">
+    {%- for x in s.steps %}
+    <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p></li>
+    {%- endfor %}
+  </ol>
+</section>
+<section>
+  <h2>{{ s.toolsheading }}</h2>
+  <ul class="rows facts">
+    {%- for x in s.tools %}
+    <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p></li>
+    {%- endfor %}
+  </ul>
+</section>
+<section>
+  <h2>{{ s.beyondheading }}</h2>
+  <p class="intro wide">{{ s.beyondintro }}</p>
+  <ul class="grid pair">
+    {%- for x in s.beyond %}
+    <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p><p class="soft">{{ x.from }}</p></li>
+    {%- endfor %}
+  </ul>
+</section>
+<section>
+  <h2>{{ s.backing }}</h2>
+  <ul class="rows facts">
+    {%- for x in s.degrees %}
+    <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p></li>
+    {%- endfor %}
+  </ul>
+  <p class="links more"><a href="cv.html">{{ t.cv }}</a> <a href="projects.html">{{ t.projects }}</a> <a href="publications.html">{{ t.publications }}</a></p>
+</section>
+<section class="ask">
+  <h2>{{ s.contactheading }}</h2>
+  <p>{{ s.contacttext }}</p>
+  <p><a class="button" href="mailto:a.suski23@imperial.ac.uk">{{ t.write }}</a></p>
+</section>

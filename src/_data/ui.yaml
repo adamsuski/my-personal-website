@@ -14,6 +14,9 @@ en:
   intro: "I am a researcher at Imperial College London, specializing in how electricity markets are designed and regulated. I build models that test market rules, support schemes and contracts before they are adopted, so that policymakers can see the effects on investment, reliability and cost. Before that, I spent more than three years at the World Bank, supporting regulators on market reform and governments on power system planning."
   photo: Adam Suski outdoors in a green jacket, with mountains behind
   expertise: "Expertise"
+  expertiseintro: "What Adam Suski can do: energy system and market models, decision-support tools, market design, investment studies and contracts."
+  hire: "What I can do for you"
+  write: Write to me
   contact: "Contact"
   see: "Example:"
   tools: "Tools"
@@ -62,7 +65,10 @@ pl:
   headline: "Projektowanie rynku energii, regulacje i modelowanie dla systemu zeroemisyjnego."
   intro: "Prowadzę badania w Imperial College London i specjalizuję się w projektowaniu oraz regulacji rynków energii. Buduję modele, które sprawdzają zasady rynku, mechanizmy wsparcia i kontrakty, zanim wejdą w życie. Dzięki temu decydenci widzą ich wpływ na inwestycje, niezawodność i koszty. Wcześniej, przez ponad trzy lata, pracowałem dla Banku Światowego, gdzie wspierałem regulatorów przy reformach rynku i rządy przy planowaniu systemów elektroenergetycznych."
   photo: Adam Suski w zielonej kurtce na tle gór
-  expertise: "Czym się zajmuję"
+  expertise: "Specjalizacja"
+  expertiseintro: "Czym zajmuje się Adam Suski: modele systemów i rynków energii, narzędzia wspierające decyzje, projektowanie rynku, analizy inwestycji i kontrakty."
+  hire: "Co mogę dla Ciebie zrobić"
+  write: Napisz do mnie
   contact: Kontakt
   see: "Przykład:"
   tools: Narzędzia
