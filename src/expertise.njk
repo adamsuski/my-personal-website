@@ -9,6 +9,7 @@ permalink: "{{ L.dir }}expertise.html"
 {% set s = services[code] %}
 <h1>{{ t[nav] }}</h1>
 <p class="intro wide">{{ s.lead }}</p>
+<p class="open">{{ s.open | links | safe }}</p>
 <section>
   <h2>{{ s.offerheading }}</h2>
   <ul class="grid pair">
@@ -51,7 +52,7 @@ permalink: "{{ L.dir }}expertise.html"
   </ul>
   <p class="links more"><a href="cv.html">{{ t.cv }}</a> <a href="projects.html">{{ t.projects }}</a> <a href="publications.html">{{ t.publications }}</a></p>
 </section>
-<section class="ask">
+<section class="ask" id="contact-me">
   <h2>{{ s.contactheading }}</h2>
   <p>{{ s.contacttext }}</p>
   <p><a class="button" href="mailto:a.suski23@imperial.ac.uk">{{ t.write }}</a></p>

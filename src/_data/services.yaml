@@ -1,6 +1,7 @@
 # The Expertise page: what Adam can do for someone who wants to hire them. Keep every example real.
 en:
   lead: "I build models and decision-support tools for people who have to make choices about energy: what to build, which rules to set, and what happens if things turn out differently."
+  open: "I am looking for consultancy projects. [Tell me about yours](#contact-me)."
   offerheading: What I can do
   offer:
     - title: Energy system and market models
@@ -74,6 +75,7 @@ en:
   contacttext: "Tell me in a few sentences what you are trying to decide. I will let you know whether I can help, and how I would approach it."
 pl:
   lead: "Buduję modele i narzędzia dla osób, które podejmują decyzje w energetyce: co budować, jakie zasady wprowadzić i co się stanie, jeśli sprawy potoczą się inaczej."
+  open: "Szukam projektów doradczych. [Napisz, nad czym pracujesz](#contact-me)."
   offerheading: Co mogę zrobić
   offer:
     - title: Modele systemów i rynków energii
