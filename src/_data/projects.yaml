@@ -16,7 +16,7 @@
   place: World Bank
   place_pl: "Bank Światowy"
   text: "A model for long-term power system planning. I helped develop it at the World Bank and used it in studies of Poland, Ukraine, the Maldives and West Africa, among others. It supports power planning across the developing world and is now open source."
-  text_pl: "Model do długoterminowego planowania systemów elektroenergetycznych, rozwijany w Banku Światowym z moim udziałem i wykorzystany m.in. w analizach dla Polski, Ukrainy, Malediwów i Afryki Zachodniej. Wspiera planowanie energetyki w krajach rozwijających się i jest dziś dostępny na otwartej licencji."
+  text_pl: "Model do długoterminowego planowania systemów elektroenergetycznych, który współtworzyłem w Banku Światowym i stosowałem m.in. w analizach dla Polski, Ukrainy, Malediwów i Afryki Zachodniej. Wspiera planowanie energetyki w krajach rozwijających się i jest dziś dostępny na otwartej licencji."
 - title: Testing electricity market reforms
   title_pl: "Testowanie reform rynku energii"
   type: Policy
@@ -45,7 +45,7 @@
   place: World Bank, ESMAP
   place_pl: "Bank Światowy, ESMAP"
   text: "How electric vehicle charging affects power systems in developing countries, and how to limit the strain. I was the main author of the ESMAP report and first author of a paper on the Maldives."
-  text_pl: "Jak ładowanie samochodów elektrycznych wpływa na systemy elektroenergetyczne w krajach rozwijających się i jak ograniczyć obciążenie sieci. Mój wkład to główne autorstwo raportu ESMAP i artykuł o Malediwach."
+  text_pl: "Jak ładowanie samochodów elektrycznych wpływa na systemy elektroenergetyczne w krajach rozwijających się i jak ograniczyć obciążenie sieci. Byłem głównym autorem raportu ESMAP i pierwszym autorem artykułu o Malediwach."
   links:
     - {label: Report, label_pl: "Raport", url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
     - {label: Maldives paper, label_pl: "Artykuł o Malediwach", url: "https://ieeexplore.ieee.org/document/9530709"}
@@ -56,7 +56,7 @@
   place: World Bank
   place_pl: "Bank Światowy"
   text: "Power system modelling for the World Bank’s Country Economic Memorandum on Poland. I was proud to contribute to the green transition of my home country."
-  text_pl: "Modelowanie systemu elektroenergetycznego na potrzeby raportu Banku Światowego o polskiej gospodarce. Udział w pracach nad zieloną transformacją własnego kraju to dla mnie powód do dumy."
+  text_pl: "Modelowanie systemu elektroenergetycznego na potrzeby raportu Banku Światowego o polskiej gospodarce. Z dumą pracowałem nad zieloną transformacją własnego kraju."
   links:
     - {label: Report, label_pl: "Raport", url: "https://www.worldbank.org/en/country/poland/publication/poland-cem"}
 - title: Stranded costs of coal plants

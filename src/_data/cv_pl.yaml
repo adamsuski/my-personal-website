@@ -35,15 +35,15 @@
 - heading: Doświadczenie
   items:
     - dates: Feb 2021 – Jun 2024
-      title: "Konsulting, zespół planowania systemów i rynków energii, Bank Światowy (ESMAP)"
+      title: "Konsultant, zespół planowania systemów i rynków energii, Bank Światowy (ESMAP)"
       points:
         - "Wsparcie regulatorów i interesariuszy w Gruzji, Indiach i Ukrainie przy reformach rynku energii, z użyciem modeli równowagi i teorii gier do testowania różnych projektów rynku"
         - "Współtworzenie modelu Electricity Planning Model do długoterminowej rozbudowy mocy i jego zastosowanie w analizach krajowych, m.in. dla Polski, Malediwów i Afryki Zachodniej"
         - "Budowa narzędzi optymalizacyjnych do oceny kosztów osieroconych elektrowni węglowych, wpływu samochodów elektrycznych na system oraz opłacalności magazynów wodnych i bateryjnych"
-        - "8 recenzowanych artykułów, 3 wystąpienia konferencyjne, 3 wpisy na blogu i wkład w 4 kluczowe raporty Banku Światowego, w tym główne autorstwo raportu ESMAP o elektromobilności"
+        - "8 recenzowanych artykułów, 3 wystąpienia konferencyjne, 3 wpisy na blogu i wkład w 4 kluczowe raporty Banku Światowego, w tym raport ESMAP o elektromobilności, którego byłem głównym autorem"
         - "Praca w zespole planowania systemów (Power Systems Planning Group) i w programie Energy Markets, Connectivity and Regional Trade"
     - dates: Sep 2020 – Jan 2021
-      title: "Asystentura badawcza i dydaktyczna, Energy Economics and Regulation Group, DTU Management"
+      title: "Asystent badawczy i dydaktyczny, Energy Economics and Regulation Group, DTU Management"
       points:
         - "Udział w projekcie FlexSUS i rozwój narzędzia wspomagającego decyzje w planowaniu energetycznym w duńskich gminach"
         - "Prowadzenie ćwiczeń, ocena prac i wsparcie 160 osób na kursie ekonomii energii"
@@ -53,7 +53,7 @@
         - "Budowa modelu optymalizacyjnego połączonego systemu ciepłowniczego i elektroenergetycznego Kopenhagi"
         - "Ocena ekonomicznej, technicznej i środowiskowej wykonalności planowanych inwestycji"
     - dates: May 2018 – Sep 2019
-      title: "Asystentura badawcza, zespół ekonomii energii, Polska Akademia Nauk"
+      title: "Asystent badawczy, zespół ekonomii energii, Polska Akademia Nauk"
       points:
         - "Budowa modeli optymalizacyjnych do doboru wielkości i harmonogramu pracy hybrydowych systemów energetycznych w Polsce i krajach rozwijających się"
         - "Opracowanie metod analizy hybrydowych systemów energetycznych i studia przypadków z Ekwadoru, których wynikiem są dwie publikacje w czasopismach"
@@ -87,7 +87,7 @@
   items:
     - {dates: Dec 2026, title: "Szkoła zimowa z ekonomii energii i środowiska", text: "DIW Berlin i CentraleSupélec, Paris-Saclay."}
     - {dates: Dec 2026, title: "Seminarium zimowe EPRG", text: "Energy Policy Research Group, Uniwersytet w Cambridge."}
-    - {dates: Nov 2025, title: "Seminar for the Next Generation of Researchers in Power Systems", text: "Udział w gronie 25 wybranych osób, Uniwersytet w Melbourne."}
+    - {dates: Nov 2025, title: "Seminar for the Next Generation of Researchers in Power Systems", text: "Jeden z 25 wybranych uczestników, Uniwersytet w Melbourne."}
     - {dates: Jul 2025, title: "FERC Software Conference, Waszyngton", text: "Konferencja techniczna amerykańskiego regulatora energii o oprogramowaniu dla rynków i planowania."}
     - {dates: "2024", title: "Loyola Autumn Research School (LARS), Florencja"}
     - {dates: Nov 2023, title: "Student Energy Summit 2023, Abu Zabi", text: "Udział w szczycie oraz w pierwszym dniu konferencji klimatycznej ONZ w Dubaju."}
@@ -100,8 +100,8 @@
     - {dates: Jul 2019, title: "Student Energy Summit 2019, Imperial College London", text: "Wystąpienie: Exploring the potential of hybrid energy system in rural areas: The case study of Ecuador"}
 - heading: Działalność organizacyjna
   items:
-    - {dates: Dec 2018 – Jun 2020, title: "Założenie i kierowanie Student Energy Chapter, DTU", text: "Zrzeszanie osób zainteresowanych zrównoważonym rozwojem i organizacja wydarzeń, m.in. Energy Access Event."}
-    - {dates: Jun 2018 – Nov 2019, title: "Współkierowanie studencką sekcją Polskiego Stowarzyszenia Ekonomiki Energetyki", text: "Założenie i prowadzenie polskiej sekcji studenckiej IAEE, funkcja wiceprezesa. Wydarzenia takie jak wykład prof. Athanasiosa Dagoumasa „European energy policy: Establishing an energy union”."}
+    - {dates: Dec 2018 – Jun 2020, title: "Założyciel i prezes, Student Energy Chapter, DTU", text: "Zrzeszanie osób zainteresowanych zrównoważonym rozwojem i organizacja wydarzeń, m.in. Energy Access Event."}
+    - {dates: Jun 2018 – Nov 2019, title: "Założyciel i wiceprezes, studencka sekcja Polskiego Stowarzyszenia Ekonomiki Energetyki", text: "Założyłem i prowadziłem polską sekcję studencką IAEE. Wydarzenia takie jak wykład prof. Athanasiosa Dagoumasa „European energy policy: Establishing an energy union”."}
 - heading: Umiejętności
   items:
     - {dates: Programy, text: "Python, Julia, MATLAB, GAMS, GAMSPy, Linopy, Gurobi, LaTeX"}

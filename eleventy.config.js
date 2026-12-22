@@ -35,7 +35,9 @@ export default function (cfg) {
         .resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true })
         .jpeg({ quality: 82, progressive: true })
         .toFile(`_site/photos/${out}`);
-      photos.set(file, { src: `photos/${out}`, width, height });
+      const thumb = `photos/small-${out}`;
+      await sharp(`src/photos/${file}`).rotate().resize(144, 144, { position: "attention" }).jpeg({ quality: 78 }).toFile(`_site/${thumb}`);
+      photos.set(file, { src: `photos/${out}`, thumb, width, height });
     }
   });
   cfg.addFilter("photo", (p) => {
