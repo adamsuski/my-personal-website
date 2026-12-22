@@ -1,6 +1,6 @@
 ---
 title: "Research and road trips in Australia"
-date: 2026-12-22
+date: 2025-12-31
 lang: en
 summary: "On St Kilda, the ocean and kangaroos in no hurry at all."
 pair: badania-i-podroze-po-australii

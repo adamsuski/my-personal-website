@@ -1,6 +1,6 @@
 ---
 title: "Two months in Chile"
-date: 2026-12-22
+date: 2026-09-30
 lang: en
 summary: "On good people, Barrio Italia and three volcanoes."
 pair: dwa-miesiace-w-chile

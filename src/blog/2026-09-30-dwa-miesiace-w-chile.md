@@ -1,6 +1,6 @@
 ---
 title: "Dwa miesiące w Chile"
-date: 2026-12-22
+date: 2026-09-30
 lang: pl
 summary: "O dobrych ludziach, Barrio Italia i trzech wulkanach."
 pair: two-months-in-chile

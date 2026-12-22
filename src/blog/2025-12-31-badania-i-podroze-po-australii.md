@@ -1,6 +1,6 @@
 ---
 title: "Australia między pracą a oceanem"
-date: 2026-12-22
+date: 2025-12-31
 lang: pl
 summary: "O St Kilda, oceanie i kangurach, które nigdzie się nie spieszą."
 pair: research-and-road-trips-in-australia
