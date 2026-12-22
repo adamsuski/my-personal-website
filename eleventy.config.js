@@ -126,7 +126,12 @@ export default function (cfg) {
   cfg.addFilter("span", (d, code) => {
     const names = code === "pl" ? MONTHS_PL : MONTHS;
     const [y, m, day] = String(d.date).split("-");
-    if (d.to) return d.to === "now" ? `${code === "pl" ? "od" : "since"} ${y}` : `${y} – ${d.to}`;
+    if (d.to === "now") return `${code === "pl" ? "od" : "since"} ${y}`;
+    if (d.to) {
+      const [y2, m2] = String(d.to).split("-");
+      if (!m || !m2) return `${y} – ${y2}`;
+      return y === y2 ? `${names[m - 1]} – ${names[m2 - 1]} ${y}` : `${names[m - 1]} ${y} – ${names[m2 - 1]} ${y2}`;
+    }
     if (d.until) return `${names[m - 1]} – ${names[MONTHS.indexOf(d.until)]} ${y}`;
     if (!m) return y;
     const month = (n) => names[n - 1];
