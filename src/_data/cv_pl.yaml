@@ -21,7 +21,7 @@
         - "Praca we współpracy z Polską Akademią Nauk: „Optimization of hybrid energy systems using linear programming approach”"
         - "Średnia 4,71/5,00, odpowiednik First Class. Dyplom z wyróżnieniem. Trzykrotne Stypendium Prezydenta dla najlepszych studentów"
         - "Główne przedmioty: technologie OZE, systemy przesyłowe, zarządzanie energią, analiza i projektowanie systemów energetycznych, systemy i instalacje elektroenergetyczne, technologie i maszyny energetyczne, wymiana ciepła"
-- heading: Wyjazdy badawcze
+- heading: Pobyty badawcze
   items:
     - dates: Jul – Sep 2026
       title: "Pontificia Universidad Católica de Chile i Universidad Adolfo Ibáñez"
@@ -83,13 +83,13 @@
     - {dates: "2023", title: "International Energy Workshop i ETSAP Workshop, Denver", text: "Wystąpienie: Long-term decarbonization pathways in emerging economies: Insights from 12 modeling case studies"}
     - {dates: "2022", title: "IEEE PES General Meeting, Denver", text: "Poster: A game-theoretic analysis of the Ukraine day-ahead electricity market"}
     - {dates: "2022", title: "Scenarios Forum, IIASA, Wiedeń", text: "Poster: Power system expansion planning in the presence of uncertainty and climate change: The case study of Ecuador", url: "https://scenariosforum.org/wp-content/uploads/sites/3/2022/06/SF22_Agenda.pdf"}
-- heading: Szkoły i popularyzacja
+- heading: Szkoły, wydarzenia i popularyzacja
   items:
     - {dates: Dec 2026, title: "Szkoła zimowa z ekonomii energii i środowiska", text: "DIW Berlin i CentraleSupélec, Paris-Saclay."}
     - {dates: Dec 2026, title: "Seminarium zimowe EPRG", text: "Energy Policy Research Group, Uniwersytet w Cambridge."}
     - {dates: Nov 2025, title: "Seminar for the Next Generation of Researchers in Power Systems", text: "Udział w gronie 25 wybranych osób, Uniwersytet w Melbourne."}
     - {dates: Jul 2025, title: "FERC Software Conference, Waszyngton", text: "Konferencja techniczna amerykańskiego regulatora energii o oprogramowaniu dla rynków i planowania."}
-    - {dates: "2024", title: "FSR Loyola Autumn Research School"}
+    - {dates: "2024", title: "Loyola Autumn Research School (LARS), Florencja"}
     - {dates: Nov 2023, title: "Student Energy Summit 2023, Abu Zabi", text: "Udział w szczycie oraz w pierwszym dniu konferencji klimatycznej ONZ w Dubaju."}
     - {dates: Jun 2023, title: "Blog Banku Światowego: Solutions to mitigate the impacts of e-mobility on power systems in developing countries", url: "https://blogs.worldbank.org/energy/solutions-mitigate-impacts-e-mobility-power-systems-developing-countries"}
     - {dates: Nov 2022, title: "Blog Banku Światowego: Could better designed electricity markets help drive decarbonization?", url: "https://blogs.worldbank.org/developmenttalk/could-better-designed-electricity-markets-help-drive-decarbonization"}
@@ -100,7 +100,7 @@
     - {dates: Jul 2019, title: "Student Energy Summit 2019, Imperial College London", text: "Wystąpienie: Exploring the potential of hybrid energy system in rural areas: The case study of Ecuador"}
 - heading: Działalność organizacyjna
   items:
-    - {dates: Dec 2018 – Jun 2020, title: "Założenie i kierowanie Student Energy Chapter, DTU", text: "Organizacja łącząca osoby zainteresowane zrównoważonym rozwojem. Wydarzenia takie jak Energy Access Event."}
+    - {dates: Dec 2018 – Jun 2020, title: "Założenie i kierowanie Student Energy Chapter, DTU", text: "Zrzeszanie osób zainteresowanych zrównoważonym rozwojem i organizacja wydarzeń, m.in. Energy Access Event."}
     - {dates: Jun 2018 – Nov 2019, title: "Współkierowanie studencką sekcją Polskiego Stowarzyszenia Ekonomiki Energetyki", text: "Założenie i prowadzenie polskiej sekcji studenckiej IAEE, funkcja wiceprezesa. Wydarzenia takie jak wykład prof. Athanasiosa Dagoumasa „European energy policy: Establishing an energy union”."}
 - heading: Umiejętności
   items:

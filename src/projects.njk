@@ -8,6 +8,7 @@ permalink: "{{ L.dir }}projects.html"
 {% set t = ui[code] %}
 {% import "parts.njk" as m %}
 <h1>{{ t[nav] }}</h1>
+<p class="intro">{{ t.projectsintro }}</p>
 {{ m.filters(projects, t, code, root) }}
 <ul class="grid two">{% for p in projects %}
   <li data-type="{{ p.type }}">

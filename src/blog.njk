@@ -12,7 +12,7 @@ permalink: "{{ L.dir }}blog.html"
   <li data-type="{{ p.data.type }}">
     <span class="soft">{{ p.date | when(code) }}</span>
     <div><h3><a href="{{ p.data.external or (root + p.url.slice(1)) }}">{{ p.data.title }}</a></h3>
-    {% if p.data.where or p.data.summary %}<p class="soft">{{ p.data.where or p.data.summary }}</p>{% endif %}</div>
+    {% if p.data.where %}<p class="soft">{{ p.data | tr("where", code) }}</p>{% endif %}{% if p.data.summary %}<p class="sum">{{ p.data | tr("summary", code) }}</p>{% endif %}</div>
     <span class="tag">{{ t.types[p.data.type] or p.data.type }}</span>
   </li>{% endfor %}
 </ol>

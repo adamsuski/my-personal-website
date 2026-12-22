@@ -20,9 +20,9 @@ English pages are at the top level and Polish pages are in `pl/`. Fixed words ar
 
 You never edit this list. Each build picks the six newest items from publications, the diary and the blog. Give new publications and diary entries a `date` such as `"2026-12"` so they sort correctly. Future publications stay hidden until their date.
 
-## Where I’ll be
+## Upcoming
 
-Add a diary entry with a future date, such as `date: "2027-03-10"` and, for several days, `end: "2027-03-12"`. It appears under “Where I’ll be” on the home page and in the diary. Once it is over, the nightly build moves it to the diary’s past entries and to “Latest”. The section is hidden when nothing is planned. GitHub pauses nightly builds after 60 days without changes to the repository; any new change, or the Enable button under Actions, restarts them.
+Add a diary entry with a future date, such as `date: "2027-03-10"` and, for several days, `end: "2027-03-12"`. It appears under “Upcoming” on the home page and in the diary. Once it is over, the nightly build moves it to the diary’s past entries and to “Latest”. The section is hidden when nothing is planned. GitHub pauses nightly builds after 60 days without changes to the repository; any new change, or the Enable button under Actions, restarts them.
 
 ## The map
 

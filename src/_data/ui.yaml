@@ -2,40 +2,42 @@
 en:
   skip: Skip to content
   menu: Main
-  description: Adam Suski researches net-zero electricity market design at Imperial College London, supporting regulation, policy-making and decision-making.
-  about: About me
+  description: "Adam Suski researches net-zero electricity market design at Imperial College London, to support regulation, policy-making and decision-making."
+  about: "About"
   publications: Publications
   projects: Projects
   blog: Blog
   diary: Diary
   cv: CV
   switch: Polski
-  headline: I research <span class="nb">net-zero</span> electricity market design to inform regulation, policy and decisions.
-  intro: "I am a researcher at Imperial College London. I build models that support regulation, policy-making and decision-making in electricity markets. Before that I spent three years at the World Bank, planning power systems and testing market reforms in emerging economies."
+  headline: "I research how to design electricity markets for <span class=\"nb\">net zero</span>, to support regulation, <span class=\"nb\">policy-making</span> and decisions."
+  intro: "I am a researcher at Imperial College London. My models show how market rules and contracts affect investment, reliability and cost, so that regulators and governments can compare their options before they commit. Before that, I spent more than three years at the World Bank, working on power system planning and market reform in emerging economies."
   photo: Adam Suski outdoors in a green jacket, with mountains behind
-  expertise: What I can work on
-  contact: Get in touch
-  see: See
-  tools: Tools I use
+  expertise: "Expertise"
+  contact: "Contact"
+  see: "Example:"
+  tools: "Tools"
   toollist: Python, Julia, GAMS, MATLAB, Linopy and Gurobi
-  ahead: Where I’ll be
-  past: Earlier
-  map: On the map
-  been: Where I’ve been
-  worked: Countries I’ve worked on
+  ahead: "Upcoming"
+  past: "Past"
+  map: "Where my work has taken me"
+  been: "Visits and events"
+  worked: "Project countries"
   project: Project country
   world: World map
   europe: Map of Europe
   latest: Latest
-  allpubs: All publications
-  diaryintro: Talks, visits, awards and events.
-  blogintro: Articles and short notes on electricity markets and energy policy.
-  footer: Working on something related? Get in touch.
+  allpubs: "All publications"
+  diaryintro: "Talks, research visits, awards and events, with a few personal notes. Select an entry to read more."
+  blogintro: "Articles on electricity markets and energy policy, written for a wider audience."
+  footer: "If you work on electricity markets, storage or energy policy, I would be glad to hear from you."
   filter: Filter by type
   photos: Photos
   close: Close
   readmore: Read more
   all: All
+  pubsintro: "Journal articles, conference papers, working papers and World Bank reports. Some come with a short summary of the main finding."
+  projectsintro: "Research, policy studies and modelling tools from Imperial, the World Bank and my earlier work."
   types: {}
   plurals:
     Working paper: Working papers
@@ -45,7 +47,7 @@ en:
 pl:
   skip: Przejdź do treści
   menu: Główne
-  description: Adam Suski bada projektowanie zeroemisyjnego rynku energii w Imperial College London, wspierając regulacje, politykę energetyczną i podejmowanie decyzji.
+  description: "Adam Suski bada projektowanie rynku energii dla systemu zeroemisyjnego w Imperial College London, wspierając regulacje, politykę energetyczną i podejmowanie decyzji."
   about: O mnie
   publications: Publikacje
   projects: Projekty
@@ -53,41 +55,43 @@ pl:
   diary: Dziennik
   cv: CV
   switch: English
-  headline: Badam, jak projektować zeroemisyjny rynek energii, by wspierać regulacje, politykę i decyzje.
-  intro: "Prowadzę badania w Imperial College London. Buduję modele, które wspierają regulacje, tworzenie polityki energetycznej i podejmowanie decyzji na rynku energii. Wcześniej, przez trzy lata pracy dla Banku Światowego, zajmowały mnie planowanie systemów elektroenergetycznych i analiza reform rynku w gospodarkach wschodzących."
+  headline: "Badam, jak projektować rynek energii dla systemu zeroemisyjnego, by wspierać regulacje, politykę i podejmowanie decyzji."
+  intro: "Prowadzę badania w Imperial College London. Moje modele pokazują, jak zasady rynku i kontrakty wpływają na inwestycje, niezawodność i koszty, dzięki czemu regulatorzy i rządy mogą porównać możliwości przed podjęciem decyzji. Wcześniej, przez ponad trzy lata pracy dla Banku Światowego, zajmowały mnie planowanie systemów elektroenergetycznych i reformy rynku w gospodarkach wschodzących."
   photo: Adam Suski w zielonej kurtce na tle gór
-  expertise: W czym mogę pomóc
+  expertise: "Czym się zajmuję"
   contact: Kontakt
-  see: "Zobacz:"
+  see: "Przykład:"
   tools: Narzędzia
   toollist: Python, Julia, GAMS, MATLAB, Linopy i Gurobi
-  ahead: Gdzie będę
-  past: Wcześniej
-  map: Na mapie
-  been: Dotychczasowe miejsca
-  worked: Kraje moich projektów
+  ahead: "Najbliższe wydarzenia"
+  past: "Minione wydarzenia"
+  map: "Moja praca na mapie"
+  been: "Pobyty i wydarzenia"
+  worked: "Kraje objęte projektami"
   project: Kraj objęty projektem
   world: Mapa świata
   europe: Mapa Europy
   latest: Aktualności
   allpubs: Wszystkie publikacje
-  diaryintro: Wystąpienia, wyjazdy badawcze, nagrody i wydarzenia.
-  blogintro: Artykuły i krótkie notatki o rynkach energii i polityce energetycznej.
-  footer: Pracujesz nad czymś podobnym? Napisz do mnie.
+  diaryintro: "Wystąpienia, pobyty badawcze, nagrody i wydarzenia, z kilkoma osobistymi notatkami. Wybierz wpis, aby przeczytać więcej."
+  blogintro: "Artykuły o rynkach energii i polityce energetycznej, napisane dla szerszego grona odbiorców."
+  footer: "Jeśli zajmujesz się rynkami energii, magazynowaniem lub polityką energetyczną, napisz do mnie."
   filter: Filtruj według rodzaju
   photos: Zdjęcia
   close: Zamknij
   readmore: Czytaj więcej
   all: Wszystkie
+  pubsintro: "Artykuły naukowe, referaty konferencyjne, artykuły robocze i raporty Banku Światowego. Niektórym towarzyszy krótkie streszczenie głównego wniosku."
+  projectsintro: "Badania, analizy dla polityki energetycznej i narzędzia modelowe z Imperial College London, Banku Światowego i wcześniejszych lat."
   types:
-    Working paper: Working paper
+    Working paper: Artykuł roboczy
     Journal article: Artykuł naukowy
     Conference paper: Referat konferencyjny
     Report: Raport
     Research: Badania
     Policy: Polityka energetyczna
     Modelling tool: Narzędzie modelowe
-    Research visit: Wyjazd badawczy
+    Research visit: Pobyt badawczy
     Award: Nagroda
     Talk: Wystąpienie
     Event: Wydarzenie
@@ -95,7 +99,7 @@ pl:
     Article: Artykuł
     Note: Notatka
   plurals:
-    Working paper: Working papers
+    Working paper: Artykuły robocze
     Journal article: Artykuły naukowe
     Conference paper: Referaty konferencyjne
     Report: Raporty

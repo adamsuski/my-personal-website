@@ -8,5 +8,6 @@ permalink: "{{ L.dir }}publications.html"
 {% set t = ui[code] %}
 {% import "parts.njk" as m %}
 <h1>{{ t[nav] }}</h1>
+<p class="intro">{{ t.pubsintro }}</p>
 {{ m.filters(publications, t, code, root) }}
 <ol class="rows">{% for p in publications %}{{ m.pub(p, t, code, root) }}{% endfor %}</ol>

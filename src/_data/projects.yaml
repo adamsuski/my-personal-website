@@ -1,11 +1,11 @@
 # Newest first. "type" creates the filter buttons.
 - title: Market design for long-duration storage
-  title_pl: "Rynek dla długoterminowego magazynowania energii"
+  title_pl: "Zasady rynku dla długoterminowych magazynów energii"
   type: Research
   dates: 2024 – present
   place: Imperial College London
-  text: Research on which contracts and market rules make long-duration storage investable in a net-zero electricity system, and who should carry the risk.
-  text_pl: "Badam, jakie kontrakty i zasady rynkowe sprawią, że w długoterminowe magazyny opłaci się inwestować w systemie zeroemisyjnym, i kto powinien ponosić ryzyko."
+  text: "I study which contracts and market rules make long-duration storage worth investing in as electricity systems move to net zero, and who should carry the risk."
+  text_pl: "Badam, jakie kontrakty i zasady rynkowe sprawiają, że w systemie zeroemisyjnym opłaca się inwestować w długoterminowe magazyny energii, i kto powinien ponosić ryzyko."
   links:
     - {label: Contracting paper, label_pl: "Artykuł o kontraktach", url: "https://arxiv.org/abs/2607.13744"}
     - {label: The British experience, label_pl: "Doświadczenia brytyjskie", url: "https://link.springer.com/article/10.1007/s40518-026-00287-y"}
@@ -15,16 +15,16 @@
   dates: 2021 – 2024
   place: World Bank
   place_pl: "Bank Światowy"
-  text: A long-term planning model for power systems, co-developed at the World Bank and applied to country studies including Poland, Ukraine, the Maldives and West Africa. In my three years with the team I saw it quietly support power planning across the developing world. It is now open source.
-  text_pl: "Model długoterminowego planowania systemów elektroenergetycznych, współtworzony w Banku Światowym i zastosowany m.in. w analizach dla Polski, Ukrainy, Malediwów i Afryki Zachodniej. Po trzech latach w zespole wiem, jak po cichu wspiera planowanie energetyki w krajach rozwijających się. Dziś jest otwartoźródłowy."
+  text: "A model for long-term power system planning. I helped develop it at the World Bank and used it in studies of Poland, Ukraine, the Maldives and West Africa, among others. It supports power planning across the developing world and is now open source."
+  text_pl: "Model do długoterminowego planowania systemów elektroenergetycznych, rozwijany w Banku Światowym z moim udziałem i wykorzystany m.in. w analizach dla Polski, Ukrainy, Malediwów i Afryki Zachodniej. Wspiera planowanie energetyki w krajach rozwijających się i jest dziś dostępny na otwartej licencji."
 - title: Testing electricity market reforms
   title_pl: "Testowanie reform rynku energii"
   type: Policy
   dates: 2021 – 2024
   place: World Bank
   place_pl: "Bank Światowy"
-  text: Equilibrium models that compare market designs before they are adopted, for regulators in Georgia, India and Ukraine. Includes a study of Ukraine’s day-ahead market.
-  text_pl: "Modele równowagi, które porównują projekty rynku przed ich wdrożeniem, na potrzeby regulatorów w Gruzji, Indiach i Ukrainie. Obejmują analizę rynku dnia następnego w Ukrainie."
+  text: "Models that let regulators in Georgia, India and Ukraine compare market designs before adopting them. The work includes a study of Ukraine’s day-ahead market."
+  text_pl: "Modele, dzięki którym regulatorzy w Gruzji, Indiach i Ukrainie mogli porównać projekty rynku przed ich wdrożeniem. Praca objęła też analizę ukraińskiego rynku dnia następnego."
   links:
     - {label: Method and case study, label_pl: "Metoda i studium przypadku", url: "https://ieeexplore.ieee.org/document/10465256"}
     - {label: Ukraine study, label_pl: "Analiza dla Ukrainy", url: "https://ieeexplore.ieee.org/document/9916729"}
@@ -34,8 +34,8 @@
   dates: 2021 – 2024
   place: World Bank
   place_pl: "Bank Światowy"
-  text: A market-based comparison of how profitable pumped hydro, storage hydro and batteries are.
-  text_pl: "Rynkowe porównanie opłacalności elektrowni szczytowo-pompowych, zbiornikowych i baterii."
+  text: "A comparison of how profitable pumped hydro, storage hydro and batteries are under market conditions."
+  text_pl: "Porównanie opłacalności elektrowni szczytowo-pompowych, zbiornikowych i baterii w warunkach rynkowych."
   links:
     - {label: Paper, label_pl: "Artykuł", url: "https://www.sciencedirect.com/science/article/pii/S2352152X25045177"}
 - title: Electric vehicles and the grid
@@ -44,8 +44,8 @@
   dates: 2021 – 2023
   place: World Bank, ESMAP
   place_pl: "Bank Światowy, ESMAP"
-  text: How charging affects power systems in developing countries and what limits the damage. Main author of the ESMAP report, with a case study for Maldives.
-  text_pl: "Jak ładowanie wpływa na systemy elektroenergetyczne w krajach rozwijających się i jak ograniczyć jego skutki. Główne autorstwo raportu ESMAP oraz studium przypadku Malediwów."
+  text: "How electric vehicle charging affects power systems in developing countries, and how to limit the strain. I was the main author of the ESMAP report and first author of a paper on the Maldives."
+  text_pl: "Jak ładowanie samochodów elektrycznych wpływa na systemy elektroenergetyczne w krajach rozwijających się i jak ograniczyć obciążenie sieci. Mój wkład to główne autorstwo raportu ESMAP i artykuł o Malediwach."
   links:
     - {label: Report, label_pl: "Raport", url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
     - {label: Maldives paper, label_pl: "Artykuł o Malediwach", url: "https://ieeexplore.ieee.org/document/9530709"}
@@ -55,8 +55,8 @@
   dates: "2022"
   place: World Bank
   place_pl: "Bank Światowy"
-  text: Power system modelling behind the World Bank’s Country Economic Memorandum for Poland. I was proud to work on the green transition of my home country.
-  text_pl: "Modelowanie systemu elektroenergetycznego na potrzeby raportu Banku Światowego o polskiej gospodarce. To dla mnie powód do dumy: praca nad zieloną transformacją własnego kraju."
+  text: "Power system modelling for the World Bank’s Country Economic Memorandum on Poland. I was proud to contribute to the green transition of my home country."
+  text_pl: "Modelowanie systemu elektroenergetycznego na potrzeby raportu Banku Światowego o polskiej gospodarce. Udział w pracach nad zieloną transformacją własnego kraju to dla mnie powód do dumy."
   links:
     - {label: Report, label_pl: "Raport", url: "https://www.worldbank.org/en/country/poland/publication/poland-cem"}
 - title: Stranded costs of coal plants
@@ -65,8 +65,8 @@
   dates: "2022"
   place: World Bank
   place_pl: "Bank Światowy"
-  text: An optimization tool that estimates the cost of retiring coal plants early along different decarbonization pathways, with a case study of the Philippines.
-  text_pl: "Narzędzie optymalizacyjne, które szacuje koszt wcześniejszego zamykania elektrowni węglowych przy różnych ścieżkach dekarbonizacji, ze studium przypadku Filipin."
+  text: "An optimization tool that estimates what it costs to retire coal plants early under different decarbonization pathways, with a case study of the Philippines."
+  text_pl: "Narzędzie optymalizacyjne, które szacuje koszt wcześniejszego zamykania elektrowni węglowych w różnych scenariuszach dekarbonizacji, ze studium przypadku Filipin."
   links:
     - {label: Paper, label_pl: "Artykuł", url: "https://www.sciencedirect.com/science/article/pii/S0973082622002022"}
 - title: FlexSUS
@@ -75,22 +75,22 @@
   dates: 2020 – 2021
   place: Technical University of Denmark
   place_pl: "Duński Uniwersytet Techniczny (DTU)"
-  text: A decision-support tool for energy planning in Danish municipalities.
-  text_pl: "Narzędzie wspierające planowanie energetyczne w duńskich gminach."
+  text: "A tool that helps Danish municipalities make energy planning decisions."
+  text_pl: "Narzędzie, które pomaga duńskim gminom podejmować decyzje w planowaniu energetycznym."
 - title: Copenhagen heat and power model
-  title_pl: "Model ciepła i energii dla Kopenhagi"
+  title_pl: "Model ciepła i energii elektrycznej dla Kopenhagi"
   type: Modelling tool
   dates: "2020"
   place: HOFOR
-  text: An optimization model of the city’s integrated district heating and power systems, used to assess proposed investments.
-  text_pl: "Model optymalizacyjny połączonych systemów ciepłowniczego i elektroenergetycznego miasta, używany do oceny planowanych inwestycji."
+  text: "An optimization model of the city’s combined district heating and power system, used to assess proposed investments."
+  text_pl: "Model optymalizacyjny połączonego systemu ciepłowniczego i elektroenergetycznego miasta, używany do oceny planowanych inwestycji."
 - title: Hybrid energy systems for remote areas
   title_pl: "Hybrydowe systemy energetyczne dla odległych obszarów"
   type: Research
   dates: 2018 – 2019
   place: Polish Academy of Sciences
   place_pl: "Polska Akademia Nauk"
-  text: Sizing and scheduling of small power systems, with case studies in the Ecuadorian Amazon and the Galapagos Islands.
-  text_pl: "Dobór wielkości i harmonogram pracy małych systemów energetycznych, z analizami dla ekwadorskiej Amazonii i wysp Galapagos."
+  text: "Finding the right size and operating schedule for small power systems, with case studies in the Ecuadorian Amazon and the Galapagos Islands."
+  text_pl: "Dobór wielkości i planowanie pracy małych systemów energetycznych, ze studiami przypadku z ekwadorskiej Amazonii i wysp Galapagos."
   links:
     - {label: Paper, label_pl: "Artykuł", url: "https://www.mdpi.com/1996-1073/13/15/3933"}
