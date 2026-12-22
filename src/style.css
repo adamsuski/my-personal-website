@@ -5,7 +5,7 @@
   color-scheme:light dark;
   --bg:light-dark(#fff,#111213); --ink:light-dark(#16181a,#eceeef);
   --soft:light-dark(#5d6368,#a0a6ab); --line:light-dark(#e4e6e8,#2a2d30); --rule:light-dark(#b9bfc4,#5a6065);
-  --orange:#ff4f00; --accent:light-dark(#cf3f00,#ff7a3d); --fill:light-dark(#f2f4f5,#1d1f21); --tint:light-dark(#ffc3a3,#7a3413);
+  --underline:light-dark(#8d9499,#7d8489); --orange:#ff4f00; --accent:light-dark(#cf3f00,#ff7a3d); --fill:light-dark(#f2f4f5,#1d1f21); --tint:light-dark(#ffc3a3,#7a3413);
 }
 @view-transition{navigation:auto}
 *{box-sizing:border-box;margin:0;min-width:0}
@@ -13,8 +13,9 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:400 1.0625rem/1.6 Geist,system-ui,sans-serif;background:var(--bg);color:var(--ink);max-width:70rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem);-webkit-font-smoothing:antialiased}
 ul,ol{list-style:none;padding:0}
-a{color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:1px;text-underline-offset:.22em;transition:color .15s,text-decoration-color .15s}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--underline);text-decoration-thickness:1px;text-underline-offset:.22em;transition:color .15s,text-decoration-color .15s}
 a:hover{color:var(--accent);text-decoration-color:currentColor}
+:is(.soft,.intro,.hero p) a:not(:hover){color:var(--ink)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 h1,h2,h3,h4{font-weight:500;text-wrap:balance}
 h1{font-size:clamp(2rem,4.2vw,3.125rem);line-height:1.12;letter-spacing:-.032em}
