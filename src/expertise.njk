@@ -46,7 +46,7 @@ permalink: "{{ L.dir }}expertise.html"
   <h2>{{ s.backing }}</h2>
   <ul class="rows facts">
     {%- for x in s.degrees %}
-    <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p></li>
+    <li><h3><a href="{{ x.url }}">{{ x.title }}</a></h3><p>{{ x.text | links | safe }}</p></li>
     {%- endfor %}
   </ul>
   <p class="links more"><a href="cv.html">{{ t.cv }}</a> <a href="projects.html">{{ t.projects }}</a> <a href="publications.html">{{ t.publications }}</a></p>

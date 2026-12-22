@@ -3,12 +3,14 @@
   items:
     - dates: 2024 – 2027
       title: "PhD, Electrical and Electronic Engineering, Imperial College London"
+      url: "https://www.imperial.ac.uk/electrical-engineering/"
       points:
         - "Thesis: “Net-zero electricity market designs for long-duration energy storage”"
         - "Supervisors: Dr Elina Spyrou and Prof. Richard Green"
-        - "Affiliated with the Grantham Institute, Energy Futures Lab and the Electric Power Innovation for a Carbon-free Society (EPICS) Center"
+        - "Affiliated with the [Grantham Institute](https://www.imperial.ac.uk/grantham/), Energy Futures Lab and the Electric Power Innovation for a Carbon-free Society (EPICS) Center"
     - dates: 2019 – 2022
       title: "MSc, Sustainable Energy Engineering, Technical University of Denmark"
+      url: "https://www.dtu.dk/english"
       points:
         - "Specialization: Energy System Analysis"
         - "Thesis with the World Bank: “Game-theoretic analysis of the Ukraine day-ahead electricity market”, supervised by Deb Chattopadhyay and Jalal Kazempour"
@@ -16,6 +18,7 @@
         - "Main courses: energy economics, decision-making under uncertainty, feasibility studies of energy projects, renewables in electricity markets, decision support and strategic assessment, advanced optimization and game theory"
     - dates: 2015 – 2019
       title: "BSc, Power Engineering, Cracow University of Technology"
+      url: "https://www.pk.edu.pl/index.php?lang=en"
       points:
         - "Specialization: Renewable Energy"
         - "Thesis with the Polish Academy of Sciences: “Optimization of hybrid energy systems using linear programming approach”"
@@ -25,17 +28,21 @@
   items:
     - dates: Jul – Sep 2026
       title: "Pontificia Universidad Católica de Chile and Universidad Adolfo Ibáñez"
+      url: "https://www.uc.cl/en"
       text: "Hosted by Prof. Enzo Sauma and Prof. Rodrigo Moreno. Moral hazard in energy storage operation and resilience with long-duration energy storage."
     - dates: Nov – Dec 2025
       title: "University of Melbourne, Energy Institute"
+      url: "https://energy.unimelb.edu.au/"
       text: "Hosted by Prof. Pierluigi Mancarella. Energy storage operation in the context of resource adequacy."
     - dates: May – Aug 2025
       title: "Cornell University, School of Civil and Environmental Engineering"
+      url: "https://www.duffield.cornell.edu/cee/"
       text: "Hosted by Prof. Jacob Mays. Contracts and market incompleteness with long-duration energy storage."
 - heading: Experience
   items:
     - dates: Feb 2021 – Jun 2024
       title: "Consultant, Power Systems Planning and Markets Team, World Bank (ESMAP)"
+      url: "https://www.esmap.org/"
       points:
         - "Supported regulators and stakeholders in Georgia, India and Ukraine on electricity market reform, using equilibrium and game-theoretic models to test alternative market designs"
         - "Co-developed the [Electricity Planning Model](projects.html#electricity-planning-model) for long-term capacity expansion and applied it to country studies including Poland, the Maldives and West Africa"
@@ -44,16 +51,19 @@
         - "Worked across the Power Systems Planning Group and the Energy Markets, Connectivity and Regional Trade Program"
     - dates: Sep 2020 – Jan 2021
       title: "Research and Teaching Assistant, Energy Economics and Regulation Group, DTU Management"
+      url: "https://www.dtu.dk/english"
       points:
         - "Contributed to [FlexSUS](projects.html#flexsus), developing a decision-support tool for energy planning in Danish municipalities"
         - "Taught exercise sessions, marked assignments and supported 160 students in the Energy Economics course"
     - dates: Feb – Aug 2020
       title: "Project Support, Energy Analysis Team, HOFOR (Greater Copenhagen Utility)"
+      url: "https://www.hofor.dk/english/about-hofor"
       points:
         - "Developed an optimization model of Copenhagen’s integrated district heating and power system"
         - "Assessed the economic, technical and environmental feasibility of proposed investments"
     - dates: May 2018 – Sep 2019
       title: "Research Assistant, Energy Economics Division, Polish Academy of Sciences"
+      url: "https://min-pan.krakow.pl/en/"
       points:
         - "Developed optimization models for the sizing and scheduling of hybrid energy systems in Poland and developing countries"
         - "Built frameworks for analysing hybrid energy systems, with case studies in Ecuador that led to two journal publications"
@@ -62,7 +72,7 @@
     - {dates: "2026", title: "Winner, Student Poster Session, IAEE Global Conference, Santiago"}
     - {dates: "2025", title: "First Prize, Graduate Poster Competition, IEEE PES General Meeting, Austin", url: "https://www.imperial.ac.uk/news/267133/adam-suski-wins-first-prize-ieee/"}
     - {dates: "2025", title: "Imperial Global Fellows Grant for an exchange at Cornell University"}
-    - {dates: "2023", title: "Taylor Scholarship for Doctoral Research, Imperial College London"}
+    - {dates: "2023", title: "Taylor Scholarship for Doctoral Research, Imperial College London", url: "https://imperial.ac.uk/grantham/education/taylor-phds"}
     - {dates: "2022", title: "EIT Climate-KIC Master School Label, Technical University of Denmark"}
     - {dates: "2020", title: "Second Place, Nordic Energy Challenge: “Flexibility in the Nordics”"}
     - {dates: "2019", title: "Winner, Student Session, Polish Conference of IAEE: “Optimization of Stand-Alone Hybrid Energy System”"}

@@ -62,12 +62,14 @@ en:
     - title: Engineering questions
       from: "Power engineering, Cracow University of Technology"
       text: "Grids, heat, power plants and renewable technologies. I can read the technical side of a project and talk to the engineers building it."
-  backing: "Education and experience"
+  backing: "Experience and education"
   degrees:
-    - {title: "PhD, Imperial College London", text: "Electricity market design for long-duration storage, 2024 to 2027"}
-    - {title: "MSc, Technical University of Denmark", text: "Sustainable Energy Engineering, energy system analysis. GPA 11.75 out of 12"}
-    - {title: "BSc, Cracow University of Technology", text: "Power Engineering, renewable energy. Graduated with distinction"}
-    - {title: World Bank, text: "More than three years as a consultant in power system planning and markets"}
+    - {title: "PhD, Imperial College London", url: "https://www.imperial.ac.uk/electrical-engineering/", text: "Electricity market design for long-duration storage, 2024 to 2027. Funded by the [Taylor Scholarship](https://imperial.ac.uk/grantham/education/taylor-phds)"}
+    - {title: World Bank, url: "https://www.worldbank.org/en/topic/energy", text: "Consultant for more than three years, on [power system planning](projects.html#electricity-planning-model) and [market reform](projects.html#testing-electricity-market-reforms)"}
+    - {title: Technical University of Denmark, url: "https://www.dtu.dk/english", text: "MSc in Sustainable Energy Engineering, GPA 11.75 out of 12. Also research and teaching assistant: helped build [FlexSUS](projects.html#flexsus), a decision-support tool for municipalities, and supported 160 students in Energy Economics"}
+    - {title: "HOFOR, Greater Copenhagen Utility", url: "https://www.hofor.dk/english/about-hofor", text: "Built an [optimization model of the city’s heat and power system](projects.html#copenhagen-heat-and-power-model) and assessed whether proposed investments made economic, technical and environmental sense"}
+    - {title: Polish Academy of Sciences, url: "https://min-pan.krakow.pl/en/", text: "Research assistant for over a year. Built models for [sizing and running hybrid energy systems](projects.html#hybrid-energy-systems-for-remote-areas), which led to two journal papers"}
+    - {title: "BSc, Cracow University of Technology", url: "https://www.pk.edu.pl/index.php?lang=en", text: "Power Engineering, renewable energy. Graduated with distinction"}
   contactheading: Have something in mind?
   contacttext: "Tell me in a few sentences what you are trying to decide. I will let you know whether I can help, and how I would approach it."
 pl:
@@ -133,11 +135,13 @@ pl:
     - title: Zagadnienia inżynierskie
       from: "Energetyka, Politechnika Krakowska"
       text: "Sieci, ciepło, elektrownie i technologie OZE. Rozumiem techniczną stronę projektu i potrafię rozmawiać z inżynierami, którzy go budują."
-  backing: "Wykształcenie i doświadczenie"
+  backing: "Doświadczenie i wykształcenie"
   degrees:
-    - {title: "Doktorat, Imperial College London", text: "Projektowanie rynku energii dla długoterminowych magazynów, 2024–2027"}
-    - {title: "Studia magisterskie, DTU w Danii", text: "Sustainable Energy Engineering, analiza systemów energetycznych. Średnia 11,75 na 12"}
-    - {title: "Studia inżynierskie, Politechnika Krakowska", text: "Energetyka, odnawialne źródła energii. Dyplom z wyróżnieniem"}
-    - {title: Bank Światowy, text: "Ponad trzy lata jako konsultant ds. planowania systemów i rynków energii"}
+    - {title: "Doktorat, Imperial College London", url: "https://www.imperial.ac.uk/electrical-engineering/", text: "Projektowanie rynku energii dla długoterminowych magazynów, 2024–2027. Finansowanie: [Taylor Scholarship](https://imperial.ac.uk/grantham/education/taylor-phds)"}
+    - {title: Bank Światowy, url: "https://www.worldbank.org/en/topic/energy", text: "Ponad trzy lata jako konsultant: [planowanie systemów](projects.html#electricity-planning-model) i [reformy rynku](projects.html#testing-electricity-market-reforms)"}
+    - {title: Duński Uniwersytet Techniczny (DTU), url: "https://www.dtu.dk/english", text: "Studia magisterskie Sustainable Energy Engineering, średnia 11,75 na 12. Byłem też asystentem: współtworzyłem [FlexSUS](projects.html#flexsus), narzędzie wspierające decyzje gmin, i pomagałem prowadzić kurs ekonomii energii dla 160 studentów"}
+    - {title: "HOFOR, Kopenhaga", url: "https://www.hofor.dk/english/about-hofor", text: "Zbudowałem [model optymalizacyjny miejskiego systemu ciepła i energii](projects.html#copenhagen-heat-and-power-model) i oceniałem planowane inwestycje pod kątem ekonomicznym, technicznym i środowiskowym"}
+    - {title: Polska Akademia Nauk, url: "https://min-pan.krakow.pl/", text: "Ponad rok jako asystent badawczy. Budowałem modele do [doboru i pracy hybrydowych systemów energetycznych](projects.html#hybrid-energy-systems-for-remote-areas), z czego powstały dwa artykuły naukowe"}
+    - {title: "Studia inżynierskie, Politechnika Krakowska", url: "https://www.pk.edu.pl/", text: "Energetyka, odnawialne źródła energii. Dyplom z wyróżnieniem"}
   contactheading: Masz coś do policzenia?
   contacttext: "Napisz w kilku zdaniach, jaką decyzję chcesz podjąć. Odpowiem, czy mogę pomóc i jak bym się do tego zabrał."

@@ -3,12 +3,14 @@
   items:
     - dates: 2024 – 2027
       title: "Doktorat, Electrical and Electronic Engineering, Imperial College London"
+      url: "https://www.imperial.ac.uk/electrical-engineering/"
       points:
         - "Rozprawa: „Net-zero electricity market designs for long-duration energy storage”"
         - "Opieka naukowa: dr Elina Spyrou i prof. Richard Green"
-        - "Afiliacje: Grantham Institute, Energy Futures Lab i Electric Power Innovation for a Carbon-free Society (EPICS) Center"
+        - "Afiliacje: [Grantham Institute](https://www.imperial.ac.uk/grantham/), Energy Futures Lab i Electric Power Innovation for a Carbon-free Society (EPICS) Center"
     - dates: 2019 – 2022
       title: "Studia magisterskie, Sustainable Energy Engineering, Duński Uniwersytet Techniczny (DTU)"
+      url: "https://www.dtu.dk/english"
       points:
         - "Specjalizacja: analiza systemów energetycznych"
         - "Praca we współpracy z Bankiem Światowym: „Game-theoretic analysis of the Ukraine day-ahead electricity market”, opieka: Deb Chattopadhyay i Jalal Kazempour"
@@ -16,6 +18,7 @@
         - "Główne przedmioty: ekonomia energii, podejmowanie decyzji w warunkach niepewności, studia wykonalności projektów energetycznych, OZE na rynkach energii, wspomaganie decyzji i ocena strategiczna, zaawansowana optymalizacja i teoria gier"
     - dates: 2015 – 2019
       title: "Studia inżynierskie, energetyka, Politechnika Krakowska"
+      url: "https://www.pk.edu.pl/"
       points:
         - "Specjalizacja: energetyka odnawialna"
         - "Praca we współpracy z Polską Akademią Nauk: „Optimization of hybrid energy systems using linear programming approach”"
@@ -25,17 +28,21 @@
   items:
     - dates: Jul – Sep 2026
       title: "Pontificia Universidad Católica de Chile i Universidad Adolfo Ibáñez"
+      url: "https://www.uc.cl/en"
       text: "Na zaproszenie prof. Enzo Saumy i prof. Rodrigo Moreno. Pokusa nadużycia w pracy magazynów energii oraz odporność systemu z długoterminowym magazynowaniem."
     - dates: Nov – Dec 2025
       title: "Uniwersytet w Melbourne, Energy Institute"
+      url: "https://energy.unimelb.edu.au/"
       text: "Na zaproszenie prof. Pierluigiego Mancarelli. Praca magazynów energii w kontekście wystarczalności zasobów."
     - dates: May – Aug 2025
       title: "Uniwersytet Cornella, School of Civil and Environmental Engineering"
+      url: "https://www.duffield.cornell.edu/cee/"
       text: "Na zaproszenie prof. Jacoba Maysa. Kontrakty i niekompletność rynków przy długoterminowym magazynowaniu energii."
 - heading: Doświadczenie
   items:
     - dates: Feb 2021 – Jun 2024
       title: "Konsultant, zespół planowania systemów i rynków energii, Bank Światowy (ESMAP)"
+      url: "https://www.esmap.org/"
       points:
         - "Wsparcie regulatorów i interesariuszy w Gruzji, Indiach i Ukrainie przy reformach rynku energii, z użyciem modeli równowagi i teorii gier do testowania różnych projektów rynku"
         - "Współtworzenie modelu [Electricity Planning Model](projects.html#electricity-planning-model) do długoterminowej rozbudowy mocy i jego zastosowanie w analizach krajowych, m.in. dla Polski, Malediwów i Afryki Zachodniej"
@@ -44,16 +51,19 @@
         - "Praca w zespole planowania systemów (Power Systems Planning Group) i w programie Energy Markets, Connectivity and Regional Trade"
     - dates: Sep 2020 – Jan 2021
       title: "Asystent badawczy i dydaktyczny, Energy Economics and Regulation Group, DTU Management"
+      url: "https://www.dtu.dk/english"
       points:
         - "Udział w projekcie [FlexSUS](projects.html#flexsus) i rozwój narzędzia wspomagającego decyzje w planowaniu energetycznym w duńskich gminach"
         - "Prowadzenie ćwiczeń, ocena prac i wsparcie 160 osób na kursie ekonomii energii"
     - dates: Feb – Aug 2020
       title: "Wsparcie projektów, zespół analiz energetycznych, HOFOR, Kopenhaga"
+      url: "https://www.hofor.dk/english/about-hofor"
       points:
         - "Budowa modelu optymalizacyjnego połączonego systemu ciepłowniczego i elektroenergetycznego Kopenhagi"
         - "Ocena ekonomicznej, technicznej i środowiskowej wykonalności planowanych inwestycji"
     - dates: May 2018 – Sep 2019
       title: "Asystent badawczy, zespół ekonomii energii, Polska Akademia Nauk"
+      url: "https://min-pan.krakow.pl/"
       points:
         - "Budowa modeli optymalizacyjnych do doboru wielkości i harmonogramu pracy hybrydowych systemów energetycznych w Polsce i krajach rozwijających się"
         - "Opracowanie metod analizy hybrydowych systemów energetycznych i studia przypadków z Ekwadoru, których wynikiem są dwie publikacje w czasopismach"
@@ -62,7 +72,7 @@
     - {dates: "2026", title: "Pierwsze miejsce w studenckiej sesji posterowej, światowa konferencja IAEE, Santiago"}
     - {dates: "2025", title: "Pierwsza nagroda w konkursie posterów doktoranckich, IEEE PES General Meeting, Austin", url: "https://www.imperial.ac.uk/news/267133/adam-suski-wins-first-prize-ieee/"}
     - {dates: "2025", title: "Grant Imperial Global Fellows na wyjazd do Uniwersytetu Cornella"}
-    - {dates: "2023", title: "Stypendium doktoranckie Taylor Scholarship, Imperial College London"}
+    - {dates: "2023", title: "Stypendium doktoranckie Taylor Scholarship, Imperial College London", url: "https://imperial.ac.uk/grantham/education/taylor-phds"}
     - {dates: "2022", title: "EIT Climate-KIC Master School Label, Duński Uniwersytet Techniczny"}
     - {dates: "2020", title: "Drugie miejsce, Nordic Energy Challenge: „Flexibility in the Nordics”"}
     - {dates: "2019", title: "Pierwsze miejsce w sesji studenckiej, polska konferencja IAEE: „Optimization of Stand-Alone Hybrid Energy System”"}
