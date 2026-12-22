@@ -6,7 +6,6 @@ permalink: "{{ L.dir }}index.html"
 ---
 {% set t = ui[code] %}
 {% import "parts.njk" as m %}
-{% from "marks.njk" import mark %}
 <section class="hero">
   <div>
     <h1>{{ t.headline | safe }}</h1>
@@ -16,11 +15,12 @@ permalink: "{{ L.dir }}index.html"
   <img src="{{ root }}adam-suski.jpg" width="960" height="1200" alt="{{ t.photo }}">
 </section>
 
+<div class="lines" aria-hidden="true"></div>
 <section id="expertise">
   <h2>{{ t.expertise }}</h2>
-  <ul class="grid">
+  <ul class="grid lined">
     {%- for x in expertise %}
-    <li>{{ mark(x.mark) }}<h3>{{ x | tr("title", code) }}</h3><p>{{ x | tr("text", code) }}</p><p class="soft">{{ t.see }} <a href="{{ x.proof.url }}">{{ x.proof | tr("label", code) }}</a></p></li>
+    <li><h3>{{ x | tr("title", code) }}</h3><p>{{ x | tr("text", code) }}</p><p class="soft">{{ t.see }} <a href="{{ x.proof.url }}">{{ x.proof | tr("label", code) }}</a></p></li>
     {%- endfor %}
   </ul>
   <p class="tools"><b>{{ t.tools }}</b> {{ t.toollist }}</p>
@@ -29,7 +29,7 @@ permalink: "{{ L.dir }}index.html"
 
 <section>
   <h2>{{ t.record }}</h2>
-  <ol class="rows">{% for r in record %}
+  <ol class="rows lined">{% for r in record %}
     <li><h3>{{ r | tr("title", code) }}</h3><div><p>{{ r | tr("text", code) | links | safe }}</p></div><a href="{{ r.link.url }}">{{ r.link | tr("label", code) }}</a></li>{% endfor %}
   </ol>
 </section>

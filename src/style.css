@@ -131,7 +131,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;
 }
 @media (max-width:640px){.cv .rows>li{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.photos{grid-template-columns:minmax(0,1fr)}}
-@media print{.sun{display:none}.top nav,.filters,footer,.skip{display:none}main{padding:0}.rows>li{break-inside:avoid}}
+@media print{.lines,.horizon{display:none}.top nav,.filters,footer,.skip{display:none}main{padding:0}.rows>li{break-inside:avoid}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}@view-transition{navigation:none}}
 .nb{white-space:nowrap}
 footer .links a{padding-top:0}
@@ -230,10 +230,19 @@ dialog form button:focus-visible{border-radius:50%}
 .logo svg{width:auto;height:.68em;margin:0 .14em 0 .06em;fill:var(--ink);transition:opacity .15s}
 .logo:hover svg{opacity:.65}
 
-/* Small geometric details */
-.mark{display:block;margin-bottom:1rem}
-.sun{display:block;margin-left:auto}
-.cut{fill:var(--bg)}
-.k{fill:var(--ink)}
+/* Coloured lines: each set gets thinner in equal steps */
+:root{--sea:light-dark(#14337d,#6d92e6);--sky:light-dark(#9cc3dc,#3f6d8a)}
+.lines{height:2.625rem;margin-top:clamp(3rem,7vw,5rem);background:linear-gradient(var(--orange) 0 10px,#0000 0 16px,var(--tint) 0 23px,#0000 0 29px,var(--sky) 0 33px,#0000 0 39px,var(--sea) 0 41px,#0000 0)}
+.lines+section{margin-top:clamp(3rem,6vw,4.5rem)}
+.grid.lined>li{border-top:3px solid var(--c);padding-top:1rem}
+.rows.lined>li{position:relative}
+.rows.lined>li::before{content:"";position:absolute;left:0;top:-2px;width:4rem;height:3px;background:var(--c)}
+.lined>li{--c:var(--orange)}
+.lined>li:nth-child(4n+2){--c:var(--sea)}
+.lined>li:nth-child(4n+3){--c:var(--sky)}
+.lined>li:nth-child(4n){--c:var(--tint)}
+.horizon{padding-bottom:26px;background:linear-gradient(var(--sea) 0 7px,#0000 0 12px,var(--sky) 0 17px,#0000 0 22px,var(--tint) 0 25px,#0000 0) bottom/100% 26px no-repeat}
+.horizon svg{display:block;margin:0 clamp(1rem,6vw,4rem) 0 auto}
+.horizon+footer{border:0}
 .o{fill:var(--orange)}
-.t{fill:var(--tint)}
+.cut{fill:var(--bg)}

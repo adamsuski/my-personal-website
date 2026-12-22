@@ -1,9 +1,0 @@
-{# One small geometric drawing for each area of expertise. #}
-{% macro mark(name) %}<svg class="mark" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
-{%- if name == "market" %}<path class="t" d="M0 0a48 48 0 0 1 48 48H0z"/><path class="k" d="M48 0A48 48 0 0 0 0 48h48z"/><path class="o" d="M24 6.4A48 48 0 0 1 48 48H0A48 48 0 0 1 24 6.4z"/>
-{%- elif name == "rules" %}<path class="k" d="M0 0h48v9H0zM0 39h48v9H0z"/><circle class="o" cx="12" cy="24" r="12"/><path class="t" d="M24 24a12 12 0 0 1 24 0z"/><path class="k" d="M24 24a12 12 0 0 0 24 0z"/>
-{%- elif name == "models" %}{% for y in [0, 1, 2, 3] %}{% for x in [0, 1, 2, 3] %}<circle class="{{ "o" if x == 2 and y == 1 else "k" }}" cx="{{ 6 + x * 12 }}" cy="{{ 6 + y * 12 }}" r="{{ [[2, 3, 3.5, 2.5], [2.5, 4.5, 6, 4], [2, 3.5, 4.5, 3], [1.5, 2, 2.5, 2]][y][x] }}"/>{% endfor %}{% endfor %}
-{%- elif name == "storage" %}<path class="o" d="M4 24a20 20 0 0 1 40 0z"/><path class="k" d="M4 27h40v5H4zM4 35h40v4H4zM4 42h40v2.5H4z"/>
-{%- elif name == "contracts" %}<path class="k" d="M24 0a16 16 0 0 0 0 32z"/><path class="o" d="M24 16a16 16 0 0 1 0 32z"/><path class="t" d="M24 0a16 16 0 0 1 16 16H24zM24 48a16 16 0 0 1-16-16h16z"/>
-{%- elif name == "adequacy" %}<path class="k" d="M0 4h9v44H0zM13 14h9v34h-9zM26 24h9v24h-9zM39 34h9v14h-9z"/><circle class="o" cx="38" cy="11" r="8"/>
-{%- endif %}</svg>{% endmacro %}
