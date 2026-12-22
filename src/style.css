@@ -1,7 +1,5 @@
 @font-face{font-family:Geist;src:url(fonts/geist-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 @font-face{font-family:Geist;src:url(fonts/geist-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF}
-@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
-@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF}
 
 :root{
   color-scheme:light dark;
@@ -19,9 +17,8 @@ a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text
 a:hover{color:var(--accent);text-decoration-color:currentColor}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 h1,h2,h3,h4{font-weight:500;text-wrap:balance}
-h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
-h1{font-size:clamp(2.625rem,1.6rem + 4vw,4.25rem);line-height:1.02;letter-spacing:-.018em}
-h2{font-size:2.125rem;line-height:1.12;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,4.2vw,3.125rem);line-height:1.12;letter-spacing:-.032em}
+h2{font-size:1.5rem;line-height:1.25;letter-spacing:-.02em}
 h3,h4{font-size:1.0625rem;line-height:1.45;text-wrap:pretty}
 .soft{color:var(--soft);font-size:.9375rem;font-variant-numeric:tabular-nums}
 .soft b{color:var(--ink);font-weight:500}
@@ -75,7 +72,7 @@ section+section{margin-top:clamp(4.5rem,10vw,7.5rem)}
 .cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3.6fr);gap:1rem 2.5rem}
 h1+.cv{margin-top:3rem}
 .cv+.cv{margin-top:4rem}
-.cv h2{font-size:1.75rem;padding-top:.75rem}
+.cv h2{padding-top:.75rem}
 .cv .rows{margin-top:0}
 .cv .rows>li{grid-template-columns:11rem minmax(0,1fr)}
 .cv ul{list-style:disc;padding-left:1.1rem;margin-top:.375rem}
@@ -92,7 +89,7 @@ dialog::backdrop{background:rgb(10 12 14/.55)}
 dialog form{position:sticky;top:0;z-index:1;display:flex;justify-content:flex-end;height:0}
 dialog form button{flex:none;width:2.75rem;height:2.75rem;margin:-.5rem -.5rem 0 0;display:grid;place-items:center;border:0;border-radius:50%;background:var(--fill);color:var(--ink);cursor:pointer}
 dialog .meta{display:flex;align-items:center;gap:.75rem;margin:0;padding-right:3rem}
-dialog h2{font-size:clamp(2rem,1.5rem + 2vw,2.875rem);margin-top:1rem;padding-right:2rem}
+dialog h2{font-size:clamp(1.5rem,1.2rem + 1.5vw,2.125rem);margin-top:1rem;padding-right:2rem}
 .rows dialog p:not(.meta){margin-top:1rem}
 .photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2rem;align-items:start}
 .photos figure:first-child:nth-last-child(odd){grid-column:1/-1}
@@ -136,3 +133,6 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;
 footer .links a{padding-top:0}
 dialog:focus-visible{outline:none;border-radius:1rem}
 dialog form button:focus-visible{border-radius:50%}
+
+.part{margin-top:3rem}
+.part:not(:has(>ol>li:not([hidden]))){display:none}

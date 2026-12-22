@@ -10,4 +10,12 @@ permalink: "{{ L.dir }}diary.html"
 <h1>{{ t[nav] }}</h1>
 <p class="intro">{{ t.diaryintro }}</p>
 {{ m.filters(diary, t, code, root) }}
-<ol class="rows">{% for d in diary %}{{ m.diaryEntry(d, t, code, root) }}{% endfor %}</ol>
+{% set ahead = diary | ahead %}
+{% if ahead.length %}<section class="part">
+  <h2>{{ t.ahead }}</h2>
+  <ol class="rows">{% for d in ahead %}{{ m.diaryEntry(d, t, code, root) }}{% endfor %}</ol>
+</section>
+<section class="part">
+  <h2>{{ t.past }}</h2>
+  <ol class="rows">{% for d in diary | past %}{{ m.diaryEntry(d, t, code, root) }}{% endfor %}</ol>
+</section>{% else %}<ol class="rows">{% for d in diary | past %}{{ m.diaryEntry(d, t, code, root) }}{% endfor %}</ol>{% endif %}

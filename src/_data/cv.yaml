@@ -1,7 +1,7 @@
 # Everything on the CV page except publications, which come from publications.yaml.
 - heading: Education
   items:
-    - dates: 2024 – present
+    - dates: 2024 – 2027
       title: "PhD, Electrical and Electronic Engineering, Imperial College London"
       points:
         - "Thesis: “Net-zero electricity market designs for long-duration energy storage”"
@@ -13,12 +13,14 @@
         - "Specialization: Energy System Analysis"
         - "Thesis with the World Bank: “Game-theoretic analysis of the Ukraine day-ahead electricity market”, supervised by Deb Chattopadhyay and Jalal Kazempour"
         - "GPA 11.75/12.00, equivalent to First Class. EIT Climate-KIC Master School Label"
+        - "Main courses: energy economics, decision-making under uncertainty, feasibility studies of energy projects, renewables in electricity markets, decision support and strategic assessment, advanced optimization and game theory"
     - dates: 2015 – 2019
       title: "BSc, Power Engineering, Cracow University of Technology"
       points:
         - "Specialization: Renewable Energy"
         - "Thesis with the Polish Academy of Sciences: “Optimization of hybrid energy systems using linear programming approach”"
-        - "GPA 4.71/5.00, equivalent to First Class. Graduated with distinction"
+        - "GPA 4.71/5.00, equivalent to First Class. Graduated with distinction. President’s Scholarship for the best students, three times"
+        - "Main courses: renewable energy technologies, power transmission systems, energy management, analysis and design of energy systems, power systems and installations, power technology and machinery, heat transfer"
 - heading: Research visits
   items:
     - dates: Jul – Sep 2026
@@ -33,27 +35,28 @@
 - heading: Experience
   items:
     - dates: Feb 2021 – Jun 2024
-      title: "Consultant, Power Systems Planning and Market Team, World Bank (ESMAP)"
+      title: "Consultant, Power Systems Planning and Markets Team, World Bank (ESMAP)"
       points:
-        - "Developed the Electricity Planning Model for long-term energy planning and applied it across several country cases"
-        - "Led market analytics using equilibrium methods to study electricity market reforms in emerging markets"
-        - "Developed optimization tools for stranded costs, electric vehicles and hydro storage profitability"
-        - "Delivered 8 peer-reviewed articles, 3 conference presentations and 3 blogs, and contributed to 4 major World Bank reports"
+        - "Supported regulators and stakeholders in Georgia, India and Ukraine on electricity market reform, using equilibrium and game-theoretic models to test alternative market designs"
+        - "Co-developed the Electricity Planning Model for long-term capacity expansion and applied it to country studies including Poland, the Maldives and West Africa"
+        - "Built optimization tools to assess coal plant stranded costs, the power system impacts of electric vehicles, and the profitability of hydro and battery storage"
+        - "Delivered 8 peer-reviewed articles, 3 conference presentations and 3 blogs, and contributed to 4 flagship World Bank reports, including as main author of an ESMAP report on e-mobility"
+        - "Worked across the Power Systems Planning Group and the Energy Markets, Connectivity and Regional Trade Program"
     - dates: Sep 2020 – Jan 2021
       title: "Research and Teaching Assistant, Energy Economics and Regulation Group, DTU Management"
       points:
-        - "Supported FlexSUS, a decision-support tool for energy planning in Danish municipalities"
-        - "Taught exercises and marked assignments in Energy Economics, a course of 160 students"
+        - "Contributed to FlexSUS, developing a decision-support tool for energy planning in Danish municipalities"
+        - "Taught exercise sessions, marked assignments and supported 160 students in the Energy Economics course"
     - dates: Feb – Aug 2020
-      title: "Project Support, Energy Analysis Team, HOFOR Copenhagen Utility"
+      title: "Project Support, Energy Analysis Team, HOFOR (Greater Copenhagen Utility)"
       points:
-        - "Developed and deployed an optimization model of Copenhagen’s integrated district heating and power systems"
+        - "Developed an optimization model of Copenhagen’s integrated district heating and power system"
         - "Used it to assess the economic, technical and environmental feasibility of proposed investments"
     - dates: May 2018 – Sep 2019
       title: "Research Assistant, Energy Economics Division, Polish Academy of Sciences"
       points:
-        - "Developed optimization models for sizing and scheduling power systems in Poland and developing countries"
-        - "Built frameworks for analysing hybrid energy systems, with case studies in Ecuador"
+        - "Developed optimization models for the sizing and scheduling of hybrid energy systems in Poland and developing countries"
+        - "Built frameworks for analysing hybrid energy systems, with case studies in Ecuador that led to two journal publications"
 - heading: Awards
   items:
     - {dates: "2026", title: "Winner, Student Poster Session, IAEE Global Conference, Santiago"}
@@ -62,7 +65,7 @@
     - {dates: "2023", title: "Taylor Scholarship for Doctoral Research, Imperial College London"}
     - {dates: "2022", title: "EIT Climate-KIC Master School Label, Technical University of Denmark"}
     - {dates: "2020", title: "Second Place, Nordic Energy Challenge: “Flexibility in the Nordics”"}
-    - {dates: "2019", title: "Winner, Student Session, Polish Conference of IAEE"}
+    - {dates: "2019", title: "Winner, Student Session, Polish Conference of IAEE: “Optimization of Stand-Alone Hybrid Energy System”"}
     - {dates: 2016 – 2018, title: "President’s Scholarship for Best Students, Cracow University of Technology"}
 - heading: Publications
   publications: true
@@ -82,23 +85,28 @@
     - {dates: "2022", title: "Scenarios Forum, IIASA, Vienna", text: "Poster: Power system expansion planning in the presence of uncertainty and climate change: The case study of Ecuador", url: "https://scenariosforum.org/wp-content/uploads/sites/3/2022/06/SF22_Agenda.pdf"}
 - heading: Schools and outreach
   items:
+    - {dates: Dec 2026, title: "PhD Winter School in Economics of Energy and Environment", text: "DIW Berlin and CentraleSupélec, Paris-Saclay."}
+    - {dates: Dec 2026, title: "EPRG Winter Seminar", text: "Energy Policy Research Group, University of Cambridge."}
     - {dates: Nov 2025, title: "Seminar for the Next Generation of Researchers in Power Systems", text: "One of 25 participants selected, University of Melbourne."}
     - {dates: "2024", title: "FSR Loyola Autumn Research School"}
     - {dates: Nov 2023, title: "Student Energy Summit 2023, Abu Dhabi", text: "Delegate. Also attended the first day of the UN climate conference in Dubai."}
     - {dates: Jun 2023, title: "World Bank Blog: Solutions to mitigate the impacts of e-mobility on power systems in developing countries", url: "https://blogs.worldbank.org/energy/solutions-mitigate-impacts-e-mobility-power-systems-developing-countries"}
     - {dates: Nov 2022, title: "World Bank Blog: Could better designed electricity markets help drive decarbonization?", url: "https://blogs.worldbank.org/developmenttalk/could-better-designed-electricity-markets-help-drive-decarbonization"}
-    - {dates: Oct 2021, title: "COP26, Glasgow", text: "Met the President of the UN General Assembly, Abdulla Shahid, with a group of youth delegates."}
-    - {dates: Oct 2021, title: "Energize: 1 Day Student Energy Summit, online", text: "Presented on how electric vehicles affect power systems in developing countries."}
-    - {dates: "2020", title: "MIT EnergyHack", text: "36-hour hackathon on a Florida household’s carbon emissions, set by NextEra."}
-    - {dates: Jul – Aug 2020, title: "EIT Climate-KIC Journey", text: "Four-week programme on climate action and innovation. Team project on consumer finance for rural electrification."}
+    - {dates: Oct 2021, title: "COP26, Glasgow", text: "Met the President of the UN General Assembly, Abdulla Shahid, with a group of youth climate activists and delegates. Discussed policy-making, finance, biodiversity and education.", url: "https://www.linkedin.com/posts/adam-suski_coy16-cop26-unfccc-activity-6861703080350691328-TMlG"}
+    - {dates: Oct 2021, title: "Energize: 1 Day Student Energy Summit, online", text: "Presented on how electric vehicles affect power systems in developing countries.", url: "https://www.linkedin.com/posts/adam-suski_energize-2021-international-student-energy-activity-6851866815535099904-RdKU"}
+    - {dates: "2020", title: "MIT EnergyHack", text: "36-hour hackathon on a Florida household’s carbon emissions, set by NextEra.", url: "https://www.linkedin.com/posts/ioannis-kountouris-071a03a1_next-tracker-activity-6732229291410497538-cWpH"}
+    - {dates: Jul – Aug 2020, title: "EIT Climate-KIC Journey", text: "Four-week programme on climate action and innovation. Team project on consumer finance for rural electrification.", url: "https://www.linkedin.com/posts/adam-suski_sustainability-climatechange-journey-activity-6697780124491796480-_rnO"}
     - {dates: Jul 2019, title: "Student Energy Summit 2019, Imperial College London", text: "Talk: Exploring the potential of hybrid energy system in rural areas: The case study of Ecuador"}
 - heading: Leadership
   items:
     - {dates: Dec 2018 – Jun 2020, title: "Founder and President, Student Energy Chapter at DTU", text: "Connected students interested in sustainability and ran events such as the Energy Access Event."}
-    - {dates: Jun 2018 – Nov 2019, title: "Founder and Vice-President, Student Chapter of the Polish Association for Energy Economics", text: "Founded and ran the Polish student chapter of IAEE."}
+    - {dates: Jun 2018 – Nov 2019, title: "Founder and Vice-President, Student Chapter of the Polish Association for Energy Economics", text: "Founded and ran the Polish student chapter of IAEE. Events included a lecture by Prof. Athanasios Dagoumas, “European energy policy: Establishing an energy union”."}
 - heading: Skills
   items:
     - {dates: Software, text: "Python, Julia, MATLAB, GAMS, GAMSPy, Linopy, Gurobi, LaTeX"}
     - {dates: Optimization, text: "Linear, mixed-integer, stochastic, convex and bilevel optimization, decomposition methods, ADMM and Gauss-Seidel algorithms"}
     - {dates: Modelling, text: "Equilibrium and game-theoretic models, capacity expansion, electricity markets, risk"}
     - {dates: Analysis, text: "Techno-economic, cost-benefit, investment, policy and market analysis, data analysis and visualization"}
+    - {dates: Markets and policy, text: "Electricity market design, economics and policy, power market reform, wholesale and ancillary services markets, capacity mechanisms, market-based resource adequacy, reliability, strategic behaviour in electricity markets"}
+    - {dates: Storage and risk, text: "Long-duration energy storage, storage business models, valuation, operation and dispatch, hedging and storage contract design, investment under uncertainty, incomplete risk markets"}
+    - {dates: Energy transition, text: "Renewable energy integration, decarbonization pathways, energy transition policy, energy and power system economics"}

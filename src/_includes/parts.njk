@@ -14,11 +14,19 @@
   <span class="tag">{{ t.types[p.type] or p.type }}</span>
 </li>
 {% endmacro %}
-{% macro when(d, code) %}{% if d.until %}{{ (d.date | when(code)).slice(0,3) }} – {{ d.until | dates(code) }} {{ d.date | year }}{% else %}{{ d.date | when(code) }}{% endif %}{% endmacro %}
+{% macro when(d, code) %}{{ d | span(code) }}{% endmacro %}
 {% macro entry(d, t, code, root) %}
 <li data-type="{{ d.type }}">
   <span class="soft">{{ when(d, code) }}</span>
   <div><h3>{% if d.url %}<a href="{{ root if d.local }}{{ d.url }}">{{ d | tr("title", code) }}</a>{% else %}{{ d | tr("title", code) }}{% endif %}</h3>
+  {% if d.text %}<p class="soft">{{ d | tr("text", code) }}</p>{% endif %}</div>
+  <span class="tag">{{ t.types[d.type] or d.type }}</span>
+</li>
+{% endmacro %}
+{% macro aheadEntry(d, t, code) %}
+<li>
+  <span class="soft">{{ when(d, code) }}</span>
+  <div><h3><a href="diary.html#{{ d | entryId }}">{{ d | tr("title", code) }}</a></h3>
   {% if d.text %}<p class="soft">{{ d | tr("text", code) }}</p>{% endif %}</div>
   <span class="tag">{{ t.types[d.type] or d.type }}</span>
 </li>

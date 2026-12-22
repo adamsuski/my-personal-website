@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  schedule:
+    - cron: "15 3 * * *" # moves finished events out of "Where I'll be"
+  workflow_dispatch:
 
 permissions:
   contents: read

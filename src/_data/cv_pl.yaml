@@ -1,7 +1,7 @@
 # Polish version of cv.yaml. When you change one, change the other.
 - heading: Wykształcenie
   items:
-    - dates: 2024 – present
+    - dates: 2024 – 2027
       title: "Doktorat, Electrical and Electronic Engineering, Imperial College London"
       points:
         - "Rozprawa: „Net-zero electricity market designs for long-duration energy storage”"
@@ -13,12 +13,14 @@
         - "Specjalizacja: analiza systemów energetycznych"
         - "Praca we współpracy z Bankiem Światowym: „Game-theoretic analysis of the Ukraine day-ahead electricity market”, opieka: Deb Chattopadhyay i Jalal Kazempour"
         - "Średnia 11,75/12,00, odpowiednik First Class. EIT Climate-KIC Master School Label"
+        - "Główne przedmioty: ekonomia energii, podejmowanie decyzji w warunkach niepewności, studia wykonalności projektów energetycznych, OZE na rynkach energii, wspomaganie decyzji i ocena strategiczna, zaawansowana optymalizacja i teoria gier"
     - dates: 2015 – 2019
       title: "Studia inżynierskie, energetyka, Politechnika Krakowska"
       points:
         - "Specjalizacja: energetyka odnawialna"
         - "Praca we współpracy z Polską Akademią Nauk: „Optimization of hybrid energy systems using linear programming approach”"
-        - "Średnia 4,71/5,00, odpowiednik First Class. Dyplom z wyróżnieniem"
+        - "Średnia 4,71/5,00, odpowiednik First Class. Dyplom z wyróżnieniem. Trzykrotne Stypendium Prezydenta dla najlepszych studentów"
+        - "Główne przedmioty: technologie OZE, systemy przesyłowe, zarządzanie energią, analiza i projektowanie systemów energetycznych, systemy i instalacje elektroenergetyczne, technologie i maszyny energetyczne, wymiana ciepła"
 - heading: Wyjazdy badawcze
   items:
     - dates: Jul – Sep 2026
@@ -35,25 +37,26 @@
     - dates: Feb 2021 – Jun 2024
       title: "Konsulting, zespół planowania systemów i rynków energii, Bank Światowy (ESMAP)"
       points:
-        - "Rozwój modelu Electricity Planning Model do długoterminowego planowania i jego zastosowanie w analizach dla kilku krajów"
-        - "Prowadzenie analiz reform rynku energii w gospodarkach wschodzących metodami równowagi"
-        - "Budowa narzędzi optymalizacyjnych do analizy kosztów osieroconych, samochodów elektrycznych i opłacalności magazynów wodnych"
-        - "8 recenzowanych artykułów, 3 wystąpienia konferencyjne, 3 wpisy na blogu i wkład w 4 duże raporty Banku Światowego"
+        - "Wsparcie regulatorów i interesariuszy w Gruzji, Indiach i Ukrainie przy reformach rynku energii, z użyciem modeli równowagi i teorii gier do testowania różnych projektów rynku"
+        - "Współtworzenie modelu Electricity Planning Model do długoterminowej rozbudowy mocy i jego zastosowanie w analizach krajowych, m.in. dla Polski, Malediwów i Afryki Zachodniej"
+        - "Budowa narzędzi optymalizacyjnych do oceny kosztów osieroconych elektrowni węglowych, wpływu samochodów elektrycznych na system oraz opłacalności magazynów wodnych i bateryjnych"
+        - "8 recenzowanych artykułów, 3 wystąpienia konferencyjne, 3 wpisy na blogu i wkład w 4 kluczowe raporty Banku Światowego, w tym główne autorstwo raportu ESMAP o elektromobilności"
+        - "Praca w zespole planowania systemów (Power Systems Planning Group) i w programie Energy Markets, Connectivity and Regional Trade"
     - dates: Sep 2020 – Jan 2021
       title: "Asystentura badawcza i dydaktyczna, Energy Economics and Regulation Group, DTU Management"
       points:
-        - "Wsparcie projektu FlexSUS, narzędzia do planowania energetycznego w duńskich gminach"
-        - "Prowadzenie ćwiczeń i ocena prac na kursie ekonomii energii dla 160 osób"
+        - "Udział w projekcie FlexSUS i rozwój narzędzia wspomagającego decyzje w planowaniu energetycznym w duńskich gminach"
+        - "Prowadzenie ćwiczeń, ocena prac i wsparcie 160 osób na kursie ekonomii energii"
     - dates: Feb – Aug 2020
       title: "Wsparcie projektów, zespół analiz energetycznych, HOFOR, Kopenhaga"
       points:
-        - "Budowa i wdrożenie modelu optymalizacyjnego połączonych systemów ciepłowniczego i elektroenergetycznego Kopenhagi"
+        - "Budowa modelu optymalizacyjnego połączonego systemu ciepłowniczego i elektroenergetycznego Kopenhagi"
         - "Ocena ekonomicznej, technicznej i środowiskowej wykonalności planowanych inwestycji"
     - dates: May 2018 – Sep 2019
       title: "Asystentura badawcza, zespół ekonomii energii, Polska Akademia Nauk"
       points:
-        - "Budowa modeli optymalizacyjnych do doboru wielkości i harmonogramu pracy systemów energetycznych w Polsce i krajach rozwijających się"
-        - "Opracowanie metod analizy hybrydowych systemów energetycznych i studia przypadków z Ekwadoru"
+        - "Budowa modeli optymalizacyjnych do doboru wielkości i harmonogramu pracy hybrydowych systemów energetycznych w Polsce i krajach rozwijających się"
+        - "Opracowanie metod analizy hybrydowych systemów energetycznych i studia przypadków z Ekwadoru, których wynikiem są dwie publikacje w czasopismach"
 - heading: Nagrody
   items:
     - {dates: "2026", title: "Pierwsze miejsce w studenckiej sesji posterowej, światowa konferencja IAEE, Santiago"}
@@ -62,7 +65,7 @@
     - {dates: "2023", title: "Stypendium doktoranckie Taylor Scholarship, Imperial College London"}
     - {dates: "2022", title: "EIT Climate-KIC Master School Label, Duński Uniwersytet Techniczny"}
     - {dates: "2020", title: "Drugie miejsce, Nordic Energy Challenge: „Flexibility in the Nordics”"}
-    - {dates: "2019", title: "Pierwsze miejsce w sesji studenckiej, polska konferencja IAEE"}
+    - {dates: "2019", title: "Pierwsze miejsce w sesji studenckiej, polska konferencja IAEE: „Optimization of Stand-Alone Hybrid Energy System”"}
     - {dates: 2016 – 2018, title: "Stypendium Prezydenta dla najlepszych studentów, Politechnika Krakowska"}
 - heading: Publikacje
   publications: true
@@ -82,23 +85,28 @@
     - {dates: "2022", title: "Scenarios Forum, IIASA, Wiedeń", text: "Poster: Power system expansion planning in the presence of uncertainty and climate change: The case study of Ecuador", url: "https://scenariosforum.org/wp-content/uploads/sites/3/2022/06/SF22_Agenda.pdf"}
 - heading: Szkoły i popularyzacja
   items:
+    - {dates: Dec 2026, title: "Szkoła zimowa z ekonomii energii i środowiska", text: "DIW Berlin i CentraleSupélec, Paris-Saclay."}
+    - {dates: Dec 2026, title: "Seminarium zimowe EPRG", text: "Energy Policy Research Group, Uniwersytet w Cambridge."}
     - {dates: Nov 2025, title: "Seminar for the Next Generation of Researchers in Power Systems", text: "Udział w gronie 25 wybranych osób, Uniwersytet w Melbourne."}
     - {dates: "2024", title: "FSR Loyola Autumn Research School"}
     - {dates: Nov 2023, title: "Student Energy Summit 2023, Abu Zabi", text: "Udział w szczycie oraz w pierwszym dniu konferencji klimatycznej ONZ w Dubaju."}
     - {dates: Jun 2023, title: "Blog Banku Światowego: Solutions to mitigate the impacts of e-mobility on power systems in developing countries", url: "https://blogs.worldbank.org/energy/solutions-mitigate-impacts-e-mobility-power-systems-developing-countries"}
     - {dates: Nov 2022, title: "Blog Banku Światowego: Could better designed electricity markets help drive decarbonization?", url: "https://blogs.worldbank.org/developmenttalk/could-better-designed-electricity-markets-help-drive-decarbonization"}
-    - {dates: Oct 2021, title: "COP26, Glasgow", text: "Spotkanie grupy młodych delegatów z przewodniczącym Zgromadzenia Ogólnego ONZ, Abdullą Shahidem."}
-    - {dates: Oct 2021, title: "Energize: 1 Day Student Energy Summit, online", text: "Wystąpienie o wpływie samochodów elektrycznych na systemy elektroenergetyczne w krajach rozwijających się."}
-    - {dates: "2020", title: "MIT EnergyHack", text: "36-godzinny hackathon o emisjach gospodarstwa domowego na Florydzie, zadanie firmy NextEra."}
-    - {dates: Jul – Aug 2020, title: "EIT Climate-KIC Journey", text: "Czterotygodniowy program o działaniach na rzecz klimatu i innowacjach. Projekt zespołowy o finansowaniu elektryfikacji obszarów wiejskich."}
+    - {dates: Oct 2021, title: "COP26, Glasgow", text: "Spotkanie grupy młodych aktywistów klimatycznych i delegatów z przewodniczącym Zgromadzenia Ogólnego ONZ, Abdullą Shahidem. Rozmowa o polityce, finansach, bioróżnorodności i edukacji.", url: "https://www.linkedin.com/posts/adam-suski_coy16-cop26-unfccc-activity-6861703080350691328-TMlG"}
+    - {dates: Oct 2021, title: "Energize: 1 Day Student Energy Summit, online", text: "Wystąpienie o wpływie samochodów elektrycznych na systemy elektroenergetyczne w krajach rozwijających się.", url: "https://www.linkedin.com/posts/adam-suski_energize-2021-international-student-energy-activity-6851866815535099904-RdKU"}
+    - {dates: "2020", title: "MIT EnergyHack", text: "36-godzinny hackathon o emisjach gospodarstwa domowego na Florydzie, zadanie firmy NextEra.", url: "https://www.linkedin.com/posts/ioannis-kountouris-071a03a1_next-tracker-activity-6732229291410497538-cWpH"}
+    - {dates: Jul – Aug 2020, title: "EIT Climate-KIC Journey", text: "Czterotygodniowy program o działaniach na rzecz klimatu i innowacjach. Projekt zespołowy o finansowaniu elektryfikacji obszarów wiejskich.", url: "https://www.linkedin.com/posts/adam-suski_sustainability-climatechange-journey-activity-6697780124491796480-_rnO"}
     - {dates: Jul 2019, title: "Student Energy Summit 2019, Imperial College London", text: "Wystąpienie: Exploring the potential of hybrid energy system in rural areas: The case study of Ecuador"}
 - heading: Działalność organizacyjna
   items:
     - {dates: Dec 2018 – Jun 2020, title: "Założenie i kierowanie Student Energy Chapter, DTU", text: "Organizacja łącząca osoby zainteresowane zrównoważonym rozwojem. Wydarzenia takie jak Energy Access Event."}
-    - {dates: Jun 2018 – Nov 2019, title: "Współkierowanie studencką sekcją Polskiego Stowarzyszenia Ekonomiki Energetyki", text: "Założenie i prowadzenie polskiej sekcji studenckiej IAEE, funkcja wiceprezesa."}
+    - {dates: Jun 2018 – Nov 2019, title: "Współkierowanie studencką sekcją Polskiego Stowarzyszenia Ekonomiki Energetyki", text: "Założenie i prowadzenie polskiej sekcji studenckiej IAEE, funkcja wiceprezesa. Wydarzenia takie jak wykład prof. Athanasiosa Dagoumasa „European energy policy: Establishing an energy union”."}
 - heading: Umiejętności
   items:
     - {dates: Programy, text: "Python, Julia, MATLAB, GAMS, GAMSPy, Linopy, Gurobi, LaTeX"}
     - {dates: Optymalizacja, text: "Liniowa, całkowitoliczbowa mieszana, stochastyczna, wypukła i dwupoziomowa, metody dekompozycji, algorytmy ADMM i Gaussa-Seidla"}
     - {dates: Modelowanie, text: "Modele równowagi i teorii gier, rozbudowa mocy, rynki energii, ryzyko"}
     - {dates: Analiza, text: "Techniczno-ekonomiczna, kosztów i korzyści, inwestycyjna, regulacyjna i rynkowa, analiza i wizualizacja danych"}
+    - {dates: Rynki i regulacje, text: "Projektowanie, ekonomia i regulacja rynków energii, reformy rynku, rynki hurtowe i usług systemowych, mechanizmy mocy, rynkowa wystarczalność zasobów, niezawodność, zachowania strategiczne na rynkach energii"}
+    - {dates: Magazyny i ryzyko, text: "Długoterminowe magazynowanie energii, modele biznesowe, wycena i praca magazynów, kontrakty zabezpieczające i kontrakty dla magazynów, inwestycje w warunkach niepewności, niekompletne rynki ryzyka"}
+    - {dates: Transformacja, text: "Integracja OZE, ścieżki dekarbonizacji, polityka transformacji energetycznej, ekonomia energii i systemów elektroenergetycznych"}

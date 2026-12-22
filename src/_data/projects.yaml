@@ -15,16 +15,16 @@
   dates: 2021 – 2024
   place: World Bank
   place_pl: "Bank Światowy"
-  text: A long-term planning model for power systems, developed at the World Bank and applied across several country cases.
-  text_pl: "Model długoterminowego planowania systemów elektroenergetycznych, rozwijany w Banku Światowym i zastosowany w analizach dla kilku krajów."
+  text: A long-term planning model for power systems, co-developed at the World Bank and applied to country studies including Poland, the Maldives and West Africa.
+  text_pl: "Model długoterminowego planowania systemów elektroenergetycznych, współtworzony w Banku Światowym i zastosowany m.in. w analizach dla Polski, Malediwów i Afryki Zachodniej."
 - title: Testing electricity market reforms
   title_pl: "Testowanie reform rynku energii"
   type: Policy
   dates: 2021 – 2024
   place: World Bank
   place_pl: "Bank Światowy"
-  text: Equilibrium models that compare market designs before they are adopted, for emerging markets. Includes a study of Ukraine’s day-ahead market.
-  text_pl: "Modele równowagi, które porównują projekty rynku przed ich wdrożeniem w gospodarkach wschodzących. Obejmują analizę rynku dnia następnego w Ukrainie."
+  text: Equilibrium models that compare market designs before they are adopted, for regulators in Georgia, India and Ukraine. Includes a study of Ukraine’s day-ahead market.
+  text_pl: "Modele równowagi, które porównują projekty rynku przed ich wdrożeniem, na potrzeby regulatorów w Gruzji, Indiach i Ukrainie. Obejmują analizę rynku dnia następnego w Ukrainie."
   links:
     - {label: Method and case study, label_pl: "Metoda i studium przypadku", url: "https://ieeexplore.ieee.org/document/10465256"}
     - {label: Ukraine study, label_pl: "Analiza dla Ukrainy", url: "https://ieeexplore.ieee.org/document/9916729"}

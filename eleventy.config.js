@@ -9,6 +9,17 @@ const MONTHS_PL = ["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź",
 // Address of a diary entry, such as diary.html#2026-07-santiago-chile
 const entryId = (d) => `${d.date} ${d.title}`.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+// When an entry ends: "2026-12-18", or "2026-12" when no day is given. A visit counts from the month in "until".
+const pad = (n) => String(n).padStart(2, "0");
+const ends = (d) => String(d.end || (d.until ? `${String(d.date).slice(0, 4)}-${pad(MONTHS.indexOf(d.until) + 1)}` : d.date));
+// An entry is ahead until its last day has passed. Without a day, a visit stays ahead through its last month and other entries leave when their month starts.
+const isAhead = (d) => {
+  const today = new Date().toISOString().slice(0, 10);
+  const end = ends(d);
+  if (end.length === 10) return end >= today;
+  return d.until ? end >= today.slice(0, 7) : end > today.slice(0, end.length);
+};
+
 const photos = new Map();
 
 export default function (cfg) {
@@ -47,6 +58,21 @@ export default function (cfg) {
     const [y, m] = s.split("-");
     return m ? `${(code === "pl" ? MONTHS_PL : MONTHS)[m - 1]} ${y}` : y;
   });
+  // Dates of a diary entry: "Jul – Sep 2026", "16 – 18 Dec 2026", "10 Dec 2026" or "Jul 2026".
+  cfg.addFilter("span", (d, code) => {
+    const names = code === "pl" ? MONTHS_PL : MONTHS;
+    const [y, m, day] = String(d.date).split("-");
+    if (d.until) return `${names[m - 1]} – ${names[MONTHS.indexOf(d.until)]} ${y}`;
+    if (!m) return y;
+    const month = (n) => names[n - 1];
+    if (!day) return `${month(m)} ${y}`;
+    if (!d.end) return `${+day} ${month(m)} ${y}`;
+    const [y2, m2, day2] = String(d.end).split("-");
+    if (y !== y2) return `${+day} ${month(m)} ${y} – ${+day2} ${month(m2)} ${y2}`;
+    return m === m2 ? `${+day} – ${+day2} ${month(m)} ${y}` : `${+day} ${month(m)} – ${+day2} ${month(m2)} ${y}`;
+  });
+  cfg.addFilter("ahead", (items) => items.filter(isAhead).sort((a, b) => String(a.date).localeCompare(String(b.date))));
+  cfg.addFilter("past", (items) => items.filter((d) => !isAhead(d)));
   // Translates the months inside a written date, such as "Feb 2021 – Jun 2024".
   cfg.addFilter("dates", (s, code) => code !== "pl" ? s : String(s)
     .replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, (m) => MONTHS_PL[MONTHS.indexOf(m)])
@@ -67,9 +93,8 @@ export default function (cfg) {
   // "Latest" on the home page: the newest publications, diary entries and blog posts together.
   cfg.addCollection("latest", (api) => {
     const load = (f) => yaml.load(fs.readFileSync(`src/_data/${f}.yaml`, "utf8"));
-    const pad = (m) => String(m).padStart(2, "0");
     const items = [
-      ...load("diary").map((d) => ({ ...d, date: String(d.date), url: `diary.html#${entryId(d)}` })),
+      ...load("diary").filter((d) => !isAhead(d)).map((d) => ({ ...d, date: String(d.date), url: `diary.html#${entryId(d)}` })),
       ...load("publications").map((p) => ({ ...p, date: String(p.date || p.year), text: p.venue, text_pl: p.venue_pl })),
       ...api.getFilteredByGlob("src/blog/*.md").map((b) => ({
         date: b.date.toISOString().slice(0, 7),
@@ -81,9 +106,8 @@ export default function (cfg) {
       })),
     ];
     // A visit counts from the month it ended. Items with only a year go last within that year.
-    const key = (i) => (i.until ? `${i.date.slice(0, 4)}-${pad(MONTHS.indexOf(i.until) + 1)}` : i.date);
-    const now = new Date().toISOString().slice(0, 7);
-    return items.filter((i) => key(i) <= now).sort((a, b) => key(b).localeCompare(key(a))).slice(0, LATEST);
+    const now = new Date().toISOString().slice(0, 10);
+    return items.filter((i) => ends(i) <= now).sort((a, b) => ends(b).localeCompare(ends(a))).slice(0, LATEST);
   });
 
   return { dir: { input: "src", output: "_site" }, markdownTemplateEngine: "njk", htmlTemplateEngine: "njk" };
