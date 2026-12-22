@@ -9,15 +9,16 @@ permalink: "{{ L.dir }}expertise.html"
 {% set s = services[code] %}
 <h1 class="support">{{ t.support | safe }}</h1>
 <p class="intro wide">{{ s.lead }}</p>
+<div class="lines" aria-hidden="true"></div>
 <section>
   <h2>{{ s.offerheading }}</h2>
-  <ul class="grid pair">
+  <ul class="grid pair lined">
     {%- for x in s.offer %}
     <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p><p class="soft links">{% for l in x.links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</p></li>
     {%- endfor %}
   </ul>
 </section>
-<section>
+<section class="band">
   <h2>{{ s.howheading }}</h2>
   <p class="how">{{ s.howtext }}</p>
 </section>
@@ -32,7 +33,7 @@ permalink: "{{ L.dir }}expertise.html"
 <section>
   <h2>{{ s.beyondheading }}</h2>
   <p class="intro wide">{{ s.beyondintro }}</p>
-  <ul class="grid pair">
+  <ul class="grid pair lined">
     {%- for x in s.beyond %}
     <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p><p class="soft">{{ x.from }}</p></li>
     {%- endfor %}

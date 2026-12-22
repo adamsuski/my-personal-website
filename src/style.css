@@ -201,6 +201,7 @@ dialog form button:focus-visible{border-radius:50%}
 
 /* Expertise page */
 .how{margin-top:1rem;max-width:36em;font-size:1.25rem;line-height:1.5;text-wrap:pretty}
+.band{padding:clamp(1.75rem,4vw,3rem);border-radius:.75rem;background:#14337d;color:#fff}
 .wide{max-width:60ch;text-wrap:pretty}
 .pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.75rem clamp(2rem,6vw,5rem)}
 .pair h3{font-size:1.25rem;letter-spacing:-.01em}
