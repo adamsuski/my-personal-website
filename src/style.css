@@ -128,7 +128,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;
 @media (max-width:640px){.cv .rows>li{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.photos{grid-template-columns:minmax(0,1fr)}}
 @media print{.top nav,.filters,footer,.skip{display:none}main{padding:0}.rows>li{break-inside:avoid}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}@view-transition{navigation:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}@view-transition{navigation:none}}
 .nb{white-space:nowrap}
 footer .links a{padding-top:0}
 dialog:focus-visible{outline:none;border-radius:1rem}
@@ -139,28 +139,37 @@ dialog form button:focus-visible{border-radius:50%}
 
 .views{display:grid;grid-template-columns:720fr 340fr;gap:1.25rem;margin-top:1.5rem}
 .views svg{display:block;width:100%;height:auto;border-radius:.75rem;background:var(--fill)}
-.views path:first-child{fill:light-dark(#d3d8dc,#34393e)}
+.views svg>path{fill:light-dark(#d3d8dc,#34393e)}
 .dot{cursor:pointer}
 .dot circle:first-child{fill:transparent}
 .dot circle:nth-child(2){fill:var(--accent);stroke:var(--bg);stroke-width:1.25;transition:r .15s}
 .dot.next circle:nth-child(2){fill:var(--bg);stroke:var(--accent);stroke-width:2.5}
-.dot:hover circle:nth-child(2){r:6px}
+.dot.hover circle:nth-child(2){r:6px}
 .dot.on circle:first-child{fill:var(--accent);fill-opacity:.25}
 .dot.on circle:nth-child(2){r:6px}
-.views .worked{fill:light-dark(#9db6f3,#3f5da8)}
+.views .worked :is(path,circle){fill:light-dark(#9db6f3,#3f5da8)}
 .key .land::before{border:0;border-radius:.1875rem;background:light-dark(#9db6f3,#3f5da8)}
-.worklist{margin-top:.5rem}
+.worked{cursor:pointer}
+.worked:is(:hover,.hover,.on) :is(path,circle){fill:light-dark(#6f92ec,#6485d6)}
 .key{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:.75rem}
 .key span::before{content:"";display:inline-block;width:.625rem;height:.625rem;border-radius:50%;border:2px solid var(--accent);margin-right:.5rem}
 .key .been::before{background:var(--accent)}
-.places{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem clamp(2rem,6vw,5rem);margin-top:2rem}
-.names{display:flex;flex-wrap:wrap;gap:0 1.25rem;align-content:start}
-.names button{font:inherit;color:var(--soft);background:none;border:0;padding:.5rem 0;cursor:pointer}
-.names button:hover{color:var(--accent)}
-.names button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.3em}
-.place{padding-top:.5rem}
-.place li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;align-items:baseline;margin-top:.625rem}
+.views{position:relative}
+.pop,.window{border:1px solid var(--line);border-radius:.75rem;background:var(--bg)}
+.pop{position:absolute;z-index:2;width:max-content;max-width:min(20rem,100%);padding:.75rem 1rem;font-size:.9375rem;line-height:1.45;pointer-events:none;box-shadow:0 .5rem 1.5rem rgb(10 12 14/.14)}
+.pop a{text-decoration:none}
+.pop li{margin-top:.375rem}
+.pop li .soft{display:block;font-size:.8125rem}
+.window{position:relative;margin-top:1.25rem;padding:1.5rem clamp(1.25rem,3vw,2rem) 1.75rem;scroll-margin:1.5rem;animation:drop .25s ease-out}
+@keyframes drop{from{opacity:0;transform:translateY(-.75rem)}}
+.window>button{position:absolute;top:.75rem;right:.75rem;width:2.75rem;height:2.75rem;display:grid;place-items:center;border:0;border-radius:50%;background:var(--fill);color:var(--ink);cursor:pointer}
+.window h3{font-size:1.25rem;padding-right:3rem}
+.window ul{margin-top:.75rem}
+.window li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;align-items:baseline;margin-top:.625rem}
 .place a{text-decoration-color:var(--rule)}
-@media (max-width:860px){.views,.places{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.place li{grid-template-columns:minmax(0,1fr);gap:0}.world .dot circle:nth-child(2){r:7px;stroke-width:2}.world .dot.on circle:nth-child(2){r:9px}.world .dot circle:first-child{r:17px}}
-.place li>:only-child{grid-column:1/-1;justify-self:start}
+@media (max-width:860px){.views{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.window li{grid-template-columns:minmax(0,1fr);gap:0}.world .dot circle:nth-child(2){r:7px;stroke-width:2}.world .dot.on circle:nth-child(2){r:9px}.world .dot circle:first-child{r:17px}}
+.window li>:only-child{grid-column:1/-1;justify-self:start}
+.views g{outline:none}
+.dot:focus-visible circle:first-child{fill:var(--accent);fill-opacity:.25}
+.worked:focus-visible :is(path,circle){stroke:var(--accent);stroke-width:1.5}

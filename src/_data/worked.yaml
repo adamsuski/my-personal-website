@@ -1,13 +1,15 @@
 # Countries shaded on the home page map because a project covered them. "codes" are ISO country numbers.
 # A country too small to shade needs "at" (latitude, longitude) and gets a small dot in the same colour.
-- {name: Denmark, name_pl: Dania, codes: ["208"]}
-- {name: Ecuador, name_pl: Ekwador, codes: ["218"]}
-- {name: Georgia, name_pl: Gruzja, codes: ["268"]}
-- {name: India, name_pl: Indie, codes: ["356"]}
-- {name: Malawi, codes: ["454"]}
-- {name: Maldives, name_pl: Malediwy, at: [4.18, 73.51]}
-- {name: Philippines, name_pl: Filipiny, codes: ["608"]}
-- {name: Poland, name_pl: Polska, codes: ["616"]}
-- {name: Ukraine, name_pl: Ukraina, codes: ["804"]}
+# "work" is what the pop-up and the window show. "url" is optional.
+- {id: denmark, name: Denmark, name_pl: Dania, codes: ["208"], work: [{title: "FlexSUS, energy planning for municipalities", title_pl: "FlexSUS, planowanie energetyczne w gminach", url: projects.html}, {title: "Copenhagen heat and power model", title_pl: "Model ciepła i energii dla Kopenhagi", url: projects.html}]}
+- {id: ecuador, name: Ecuador, name_pl: Ekwador, codes: ["218"], work: [{title: "Hybrid energy systems for the Amazon and the Galapagos", title_pl: "Hybrydowe systemy energetyczne dla Amazonii i Galapagos", url: "https://www.mdpi.com/1996-1073/13/15/3933"}]}
+- {id: georgia, name: Georgia, name_pl: Gruzja, codes: ["268"], work: [{title: "Electricity market reform, World Bank", title_pl: "Reforma rynku energii, Bank Światowy", url: projects.html}]}
+- {id: india, name: India, name_pl: Indie, codes: ["356"], work: [{title: "Profitability of hydro and battery storage", title_pl: "Opłacalność elektrowni wodnych i baterii", url: "https://www.sciencedirect.com/science/article/pii/S2352152X25045177"}, {title: "Electricity market reform, World Bank", title_pl: "Reforma rynku energii, Bank Światowy", url: projects.html}]}
+# Malawi and the Philippines: no project details from Adam yet.
+- {id: malawi, name: Malawi, codes: ["454"]}
+- {id: maldives, name: Maldives, name_pl: Malediwy, at: [4.18, 73.51], work: [{title: "Electric vehicles and the power system", title_pl: "Samochody elektryczne a system elektroenergetyczny", url: "https://ieeexplore.ieee.org/document/9530709"}]}
+- {id: philippines, name: Philippines, name_pl: Filipiny, codes: ["608"]}
+- {id: poland, name: Poland, name_pl: Polska, codes: ["616"], work: [{title: "Power system planning for the Poland country economic memorandum", title_pl: "Planowanie systemu na potrzeby Poland country economic memorandum", url: "https://www.worldbank.org/en/country/poland/publication/poland-cem"}]}
+- {id: ukraine, name: Ukraine, name_pl: Ukraina, codes: ["804"], work: [{title: "Game-theoretic analysis of the day-ahead market", title_pl: "Analiza rynku dnia następnego metodami teorii gier", url: "https://ieeexplore.ieee.org/document/9916729"}, {title: "Electricity market reform, World Bank", title_pl: "Reforma rynku energii, Bank Światowy", url: projects.html}]}
 # The 15 countries in the World Bank report "Accelerating Liquid Fuel Reduction in West Africa".
-- {name: West Africa, name_pl: Afryka Zachodnia, codes: ["204", "854", "384", "270", "288", "324", "624", "430", "466", "478", "562", "566", "686", "694", "768"]}
+- {id: west-africa, name: West Africa, name_pl: Afryka Zachodnia, codes: ["204", "854", "384", "270", "288", "324", "624", "430", "466", "478", "562", "566", "686", "694", "768"], work: [{title: "Accelerating liquid fuel reduction in West Africa", url: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099040225105013579/null"}]}

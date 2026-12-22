@@ -22,6 +22,9 @@ en:
   map: On the map
   been: Where I’ve been
   worked: Countries I’ve worked on
+  project: Project country
+  world: World map
+  europe: Map of Europe
   latest: Latest
   allpubs: All publications
   diaryintro: Talks, visits, awards and events.
@@ -60,7 +63,10 @@ pl:
   past: Wcześniej
   map: Na mapie
   been: Dotychczasowe miejsca
-  worked: Kraje, których dotyczyły moje projekty
+  worked: Kraje moich projektów
+  project: Kraj objęty projektem
+  world: Mapa świata
+  europe: Mapa Europy
   latest: Aktualności
   allpubs: Wszystkie publikacje
   diaryintro: Wystąpienia, wyjazdy badawcze, nagrody i wydarzenia.

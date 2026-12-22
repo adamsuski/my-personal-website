@@ -38,27 +38,30 @@ permalink: "{{ L.dir }}index.html"
 </section>
 
 {% set places = diary | onMap(places) %}
+{% macro line(e) %}<li>{% if e.date %}<span class="soft">{{ e | span(code) }}</span> {% endif %}{% if e.url %}<a href="{{ e.url }}">{{ e | tr("title", code) }}</a>{% else %}<span>{{ e | tr("title", code) }}</span>{% endif %}</li>{% endmacro %}
 <section class="map">
   <h2>{{ t.map }}</h2>
-  <div class="views" aria-hidden="true">
+  <div class="views">
     {%- for v in maps %}
-    <svg viewBox="0 0 {{ v.width }} {{ v.height }}" class="{{ v.id }}"><path d="{{ v.land }}"/>
+    <svg viewBox="0 0 {{ v.width }} {{ v.height }}" class="{{ v.id }}" role="group" aria-label="{{ t[v.id] }}"><path d="{{ v.land }}"/>
       {%- for c in v | shaded(worked) %}
-      {% if c.path %}<path class="worked" d="{{ c.path }}">{% else %}<circle class="worked" cx="{{ c.xy[0] | round(1) }}" cy="{{ c.xy[1] | round(1) }}" r="3.5">{% endif %}<title>{{ c | tr("name", code) }}</title>{% if c.path %}</path>{% else %}</circle>{% endif %}
+      <g data-place="{{ c.id }}" class="worked" role="button" tabindex="0" aria-label="{{ c | tr("name", code) }}">{% if c.path %}<path d="{{ c.path }}"/>{% else %}<circle cx="{{ c.xy[0] | round(1) }}" cy="{{ c.xy[1] | round(1) }}" r="3.5"/>{% endif %}</g>
       {%- endfor %}
       {%- for p in places %}{% for d in p.dots %}{% if d.view == v.id %}
-      <g data-place="{{ p.id }}" class="dot{{ " next" if p.next }}" transform="translate({{ d.xy[0] | round(1) }} {{ d.xy[1] | round(1) }})"><circle r="11"/><circle r="4.5"/><title>{{ p | tr("name", code) }}</title></g>
+      <g data-place="{{ p.id }}" class="dot{{ " next" if p.next }}" transform="translate({{ d.xy[0] | round(1) }} {{ d.xy[1] | round(1) }})" {% if p.dots.length > 1 and v.id == "world" %}aria-hidden="true"{% else %}role="button" tabindex="0" aria-label="{{ p | tr("name", code) }}"{% endif %}><circle r="11"/><circle r="4.5"/></g>
       {%- endif %}{% endfor %}{% endfor %}
     </svg>
     {%- endfor %}
+    <div class="pop" hidden aria-hidden="true"></div>
   </div>
-  <p class="key soft" aria-hidden="true"><span class="been">{{ t.been }}</span> <span class="next">{{ t.ahead }}</span></p>
-  <p class="soft key worklist"><span class="land"><b>{{ t.worked }}:</b> {% for c in worked %}{{ c | tr("name", code) }}{{ ", " if not loop.last }}{% endfor %}</span></p>
-  <div class="places">
-    <div class="names" role="group" aria-label="{{ t.map }}">{% for p in places %}<button type="button" data-place="{{ p.id }}" aria-pressed="false" aria-controls="place-{{ p.id }}">{{ p | tr("name", code) }}</button>{% endfor %}</div>
-    <div aria-live="polite">{% for p in places %}
-      <div id="place-{{ p.id }}" class="place"{% if not loop.first %} hidden{% endif %}><h3>{{ p | tr("name", code) }}</h3>{% if p.events.length %}
-        <ul>{% for e in p.events %}<li>{% if e.date %}<span class="soft">{{ e | span(code) }}</span> {% endif %}{% if e.url %}<a href="{{ e.url }}">{{ e | tr("title", code) }}</a>{% else %}<span>{{ e | tr("title", code) }}</span>{% endif %}</li>{% endfor %}</ul>{% endif %}</div>{% endfor %}
-    </div>
+  <p class="key soft"><span class="been">{{ t.been }}</span> <span class="next">{{ t.ahead }}</span> <span class="land">{{ t.worked }}</span></p>
+  <div class="window" hidden aria-live="polite">
+    <button type="button" aria-label="{{ t.close }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    {%- for p in places %}
+    <div id="place-{{ p.id }}" class="place" hidden><h3>{{ p | tr("name", code) }}</h3>{% if p.events.length %}<ul>{% for e in p.events %}{{ line(e) }}{% endfor %}</ul>{% endif %}</div>
+    {%- endfor %}
+    {%- for c in worked %}
+    <div id="place-{{ c.id }}" class="place" hidden><h3>{{ c | tr("name", code) }}</h3><p class="soft">{{ t.project }}</p>{% if c.work %}<ul>{% for e in c.work %}{{ line(e) }}{% endfor %}</ul>{% endif %}</div>
+    {%- endfor %}
   </div>
 </section>
