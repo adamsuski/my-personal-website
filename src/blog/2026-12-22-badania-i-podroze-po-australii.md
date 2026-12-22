@@ -1,8 +1,8 @@
 ---
-title: "Badania i podróże po Australii"
+title: "Australia między pracą a oceanem"
 date: 2026-12-22
 lang: pl
-summary: "Wymiana badawcza w Melbourne, od wystarczalności zasobów po kangury."
+summary: "O St Kilda, oceanie i kangurach, które nigdzie się nie spieszą."
 pair: research-and-road-trips-in-australia
 photos:
   - file: /photos/blog/2025-australia-university.jpg
@@ -34,8 +34,10 @@ photos:
   - file: /photos/blog/2025-australia-beach-huts.jpg
     caption: "Domki plażowe na półwyspie Mornington"
 ---
-W listopadzie i grudniu 2025 roku byłem na wymianie badawczej na Uniwersytecie w Melbourne. Odwiedziłem grupę, którą kieruje [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). Współpracujemy z nią także w ramach [centrum EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people). Zajmowałem się tam wystarczalnością zasobów, czyli tym, by energii elektrycznej nigdy nie zabrakło. Sprawdzałem, jak powinien pracować magazyn energii, którego głównym zadaniem jest zapewnienie ciągłości dostaw prądu.
+W Londynie dni robiły się coraz krótsze, a ja wysiadłem w Melbourne, gdzie wiosna właśnie przechodziła w lato. Zamieszkałem w St Kilda, tuż nad zatoką. Wieczorami niebo robiło się tam różowe, palmy ciemniały, a całe molo patrzyło na zachód słońca. Było wspaniale.
 
-Był to też dobry czas na wymianę pomysłów. [Wystąpiłem](../pl/diary.html#2025-12-03-mei-symposium-university-of-melbourne) na dorocznym sympozjum Melbourne Energy Institute i wziąłem udział w [seminarium dla młodych badaczy systemów elektroenergetycznych](../pl/diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
+Za dnia czekał uniwersytet i grupa, którą prowadzi [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). Łączy nas [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), wspólny projekt prowadzony ponad oceanami. Zajmowałem się pytaniem prostym tylko z pozoru: skąd mieć pewność, że prądu wystarczy dla wszystkich, także w najtrudniejszy dzień? I jak powinien pracować magazyn energii, jeśli jego najważniejszym zadaniem jest to, żeby światło nie zgasło? O swojej pracy opowiadałem [na sympozjum](../pl/diary.html#2025-12-03-mei-symposium-university-of-melbourne), byłem też na [seminarium dla młodych badaczy](../pl/diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
 
-Mieszkałem w St Kilda, tuż nad zatoką, i było wspaniale. W wolne dni pojechałem na Great Ocean Road zobaczyć Dwunastu Apostołów, a po drugiej stronie Melbourne odwiedziłem [park narodowy Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), gdzie kangury i emu chodzą swobodnie. Dotarłem też do Sydney. Świetnie spędziłem ten czas, w pracy i poza nią.
+W wolne dni ruszałem za miasto. Najpierw na Great Ocean Road, gdzie wiatr i fale od wieków rzeźbią Dwunastu Apostołów. Potem w drugą stronę, do [parku Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park). Tam kangur wyleguje się na trawie, jakby miał cały czas świata, a emu przechodzi obok i nawet się nie obejrzy. Po drodze było jeszcze Sydney i opera, którą każdy zna ze zdjęć, a i tak robi wrażenie.
+
+Dobra praca, dobrzy ludzie i ocean za rogiem. Trudno chcieć więcej.

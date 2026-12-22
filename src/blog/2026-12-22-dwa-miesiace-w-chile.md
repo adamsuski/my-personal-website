@@ -2,7 +2,7 @@
 title: "Dwa miesiące w Chile"
 date: 2026-12-22
 lang: pl
-summary: "Wymiana badawcza w Santiago, od rynków magazynowania po wulkany."
+summary: "O dobrych ludziach, Barrio Italia i trzech wulkanach."
 pair: two-months-in-chile
 photos:
   - file: /photos/blog/2026-chile-guanacos.jpg
@@ -28,8 +28,12 @@ photos:
   - file: /photos/blog/2026-chile-villarrica.jpg
     caption: "Przy kraterze wulkanu Villarrica"
 ---
-Od lipca do września 2026 roku byłem na wymianie badawczej w Santiago w Chile. Pracowałem z [Enzo Saumą](https://investigadores.anid.cl/en/public_search/researcher?id=6357) na Pontificia Universidad Católica de Chile i z [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) na Universidad Adolfo Ibáñez. Sprawdzaliśmy, czy właściciele magazynów energii z gwarantowanym przychodem nadal mają powód, by dobrze nimi zarządzać, oraz jak długoterminowe magazyny mogą pomóc systemowi w sytuacjach awaryjnych. Oba pytania są częścią moich [badań nad zasadami rynku dla magazynów](../pl/projects.html#market-design-for-long-duration-storage).
+W lipcu, kiedy w Europie trwało lato, poleciałem w sam środek chilijskiej zimy. Zamieszkałem w Barrio Italia w Santiago i świetnie mi się tam mieszkało.
 
-W lipcu w Santiago odbyła się też [konferencja IAEE](https://iaee.org/events/2026-chile-international-conference). Świetnie spędziłem ten czas, poznałem nowych ludzi i spotkałem starych znajomych, a nasz poster [wygrał sesję studencką](../pl/diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago).
+Przyjechałem do pracy, i to do dobrej pracy. Na Pontificia Universidad Católica de Chile czekał na mnie [Enzo Sauma](https://investigadores.anid.cl/en/public_search/researcher?id=6357), a na Universidad Adolfo Ibáñez [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645). Razem szukaliśmy odpowiedzi na dwa pytania. Czy ktoś, kto ma zagwarantowany zarobek, wciąż będzie dbał o swój magazyn energii? I czy taki magazyn pomoże nam wtedy, gdy w systemie wszystko idzie nie tak? To kolejny kawałek układanki, nad którą [pracuję od dawna](../pl/projects.html#market-design-for-long-duration-storage).
 
-Mieszkałem w Barrio Italia i bardzo dobrze wspominam ten czas. Wymiana pozwoliła mi nie tylko prowadzić ciekawe badania, ale też lepiej poznać tę część świata. Podróżowałem przez Atakamę i Patagonię i wszedłem na trzy wulkany: Osorno, Llaima i Villarrica.
+W tym samym miesiącu do Santiago zjechała [konferencja IAEE](https://iaee.org/events/2026-chile-international-conference). Były nowe znajomości, starzy przyjaciele i rozmowy, których nie chciało się kończyć. A na deser: nasz poster [wygrał sesję studencką](../pl/diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago).
+
+A potem wołała droga. Na Atakamie flamingi brodziły w wodzie, w której odbijały się ośnieżone góry. W Patagonii granitowe wieże wyrastały prosto ze śniegu, a lodowiec świecił na niebiesko. Na koniec zostały wulkany: Osorno, Llaima i Villarrica. Wszedłem na wszystkie trzy, a z krateru Villarriki unosił się dym.
+
+Pojechałem tam po badania. Wróciłem z czymś więcej. ¡Gracias, Chile!
