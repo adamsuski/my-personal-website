@@ -72,6 +72,8 @@ export default function (cfg) {
     return photos.get(file);
   });
   cfg.addFilter("entryId", entryId);
+  // Shows the Imperial logo in place of the linked name. Screen readers still hear the name.
+  cfg.addFilter("logo", (html, path) => String(html).replace(/>Imperial College London<\/a>/g, ` class="logo"><svg viewBox="0 0 727 80" role="img" aria-label="Imperial College London"><path d="${path}"/></svg></a>`));
   // Links to a publication get a preview: its title page if src/covers has one, otherwise a card with its details.
   let papers;
   cfg.on("eleventy.before", async () => {

@@ -9,7 +9,7 @@ permalink: "{{ L.dir }}index.html"
 <section class="hero">
   <div>
     <h1>{{ t.headline | safe }}</h1>
-    <p>{{ t.intro | links | safe }}</p>
+    <p>{{ t.intro | links | logo(logos.imperial) | safe }}</p>
     <p class="links"><a href="about.html">{{ t.about }}</a> <a href="expertise.html">{{ t.expertise }}</a> <a href="#contact">{{ t.contact }}</a></p>
   </div>
   <img src="{{ root }}adam-suski.jpg" width="960" height="1200" alt="{{ t.photo }}">
