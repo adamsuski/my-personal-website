@@ -16,11 +16,10 @@ en:
   expertise: "Expertise"
   expertiseintro: "What Adam Suski can do: energy system and market models, decision-support tools, market design, investment studies and contracts."
   hire: "What I can do for you"
+  hiretext: "Models, decision-support tools, market design studies and contracts"
   write: Write to me
   contact: "Contact"
   see: "Example:"
-  tools: "Tools"
-  toollist: Python, Julia, GAMS, MATLAB, Linopy and Gurobi
   ahead: "Upcoming"
   past: "Past"
   map: "Where my work has taken me"
@@ -43,7 +42,6 @@ en:
   all: All
   pubsintro: "Journal articles, conference papers, working papers and World Bank reports. Some come with a short summary of the main finding."
   projectsintro: "Research, policy studies and modelling tools from Imperial, the World Bank and my earlier work."
-  record: "Track record"
   cvintro: "Researcher in electricity market design, regulation and modelling. Experience spans research at Imperial College London, market reform and power system planning at the World Bank, and optimization models for a Copenhagen utility and Danish municipalities."
   types: {}
   plurals:
@@ -68,11 +66,10 @@ pl:
   expertise: "Specjalizacja"
   expertiseintro: "Czym zajmuje się Adam Suski: modele systemów i rynków energii, narzędzia wspierające decyzje, projektowanie rynku, analizy inwestycji i kontrakty."
   hire: "Co mogę dla Ciebie zrobić"
+  hiretext: "Modele, narzędzia wspierające decyzje, analizy rynku i kontrakty"
   write: Napisz do mnie
   contact: Kontakt
   see: "Przykład:"
-  tools: Narzędzia
-  toollist: Python, Julia, GAMS, MATLAB, Linopy i Gurobi
   ahead: "Najbliższe wydarzenia"
   past: "Minione wydarzenia"
   map: "Moja praca na mapie"
@@ -95,7 +92,6 @@ pl:
   all: Wszystkie
   pubsintro: "Artykuły naukowe, referaty konferencyjne, artykuły robocze i raporty Banku Światowego. Niektórym towarzyszy krótkie streszczenie głównego wniosku."
   projectsintro: "Badania, analizy dla polityki energetycznej i narzędzia modelowe z Imperial College London, Banku Światowego i wcześniejszych lat."
-  record: "Dorobek"
   cvintro: "Projektowanie rynku energii, regulacje i modelowanie. Doświadczenie obejmuje badania w Imperial College London, reformy rynku i planowanie systemów w Banku Światowym oraz modele optymalizacyjne dla kopenhaskiego przedsiębiorstwa energetycznego i duńskich gmin."
   types:
     Working paper: Artykuł roboczy

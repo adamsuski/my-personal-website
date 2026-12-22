@@ -5,7 +5,6 @@ Built with [Eleventy](https://www.11ty.dev/). Text lives in simple files, so you
 | To change | Edit |
 | --- | --- |
 | Expertise | `src/_data/expertise.yaml` |
-| Track record on the home page | `src/_data/record.yaml` |
 | CV | `src/_data/cv.yaml` (publications come from their own file) |
 | Publications, projects | `src/_data/publications.yaml`, `src/_data/projects.yaml` |
 | About me | `src/_data/aboutme.yaml` |
@@ -16,7 +15,7 @@ Built with [Eleventy](https://www.11ty.dev/). Text lives in simple files, so you
 
 ## Links inside a text
 
-In the diary, projects, track record, About page and CV points, write a link as `[words](https://address)`. A link to a page of this site is just its name, such as `projects.html#flexsus`.
+In the diary, projects, About page and CV points, write a link as `[words](https://address)`. A link to a page of this site is just its name, such as `projects.html#flexsus`.
 
 ## Two languages
 

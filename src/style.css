@@ -59,8 +59,6 @@ section+section{margin-top:clamp(4.5rem,10vw,7.5rem)}
 .two{grid-template-columns:repeat(2,minmax(0,1fr));gap:3.5rem clamp(2rem,6vw,5rem);margin-top:3rem}
 .two h2{font-size:1.75rem;margin-top:.75rem}
 .two .meta{display:flex;align-items:center;gap:.75rem;margin:0}
-.tools{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--soft)}
-.tools b{font-weight:500;color:var(--ink);margin-right:1rem}
 
 .rows{margin-top:1.5rem}
 .rows>li{display:grid;grid-template-columns:9rem minmax(0,1fr) auto;gap:.25rem 1.5rem;align-items:baseline;padding:1.125rem 0;border-top:1px solid var(--line)}
@@ -236,8 +234,6 @@ dialog form button:focus-visible{border-radius:50%}
 .lines{height:2.625rem;margin-top:clamp(3rem,7vw,5rem);background:linear-gradient(var(--orange) 0 10px,#0000 0 16px,var(--tint) 0 23px,#0000 0 29px,var(--sky) 0 33px,#0000 0 39px,var(--sea) 0 41px,#0000 0)}
 .lines+section{margin-top:clamp(3rem,6vw,4.5rem)}
 .grid.lined>li{border-top:3px solid var(--c);padding-top:1rem}
-.rows.lined>li{position:relative}
-.rows.lined>li::before{content:"";position:absolute;left:0;top:-2px;width:4rem;height:3px;background:var(--c)}
 .lined>li{--c:var(--orange)}
 .lined>li:nth-child(4n+2){--c:var(--sea)}
 .lined>li:nth-child(4n+3){--c:var(--sky)}
@@ -245,3 +241,15 @@ dialog form button:focus-visible{border-radius:50%}
 .horizon{padding-bottom:26px;background:linear-gradient(var(--sea) 0 7px,#0000 0 12px,var(--sky) 0 17px,#0000 0 22px,var(--tint) 0 25px,#0000 0) bottom/100% 26px no-repeat}
 .horizon svg{display:block;margin:0 clamp(1rem,6vw,4rem) 0 auto}
 .horizon+footer{border:0}
+
+/* The sign that leads to the Expertise page */
+.sign{position:relative;display:grid;gap:.75rem;justify-items:start;margin-top:3.5rem;padding:clamp(1.75rem,4.5vw,3.25rem);padding-right:min(42%,24rem);min-height:clamp(15rem,28vw,20rem);align-content:space-between;overflow:hidden;border-radius:.75rem;background:#14337d;color:#fff;text-decoration:none}
+.sign:hover{color:#fff}
+.sign .big{font-size:clamp(2.125rem,5.6vw,4rem);font-weight:500;line-height:1.05;letter-spacing:-.035em;text-wrap:balance}
+.sign span:not(.big){max-width:34ch;font-size:1.125rem;line-height:1.45}
+.go{box-sizing:content-box;padding:.75rem;border-radius:50%;background:#fff;color:#14337d;transition:transform .3s}
+.arcs{position:absolute;right:0;bottom:0;width:auto;height:92%;max-width:60%;transform-origin:100% 100%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.sign:hover .arcs{transform:scale(1.1)}
+.sign:hover .go{transform:translateX(.375rem)}
+@media (max-width:640px){.sign{padding-right:1.75rem;padding-bottom:1.75rem;min-height:25rem;align-content:start}.arcs{height:46%}.go{position:absolute;left:1.75rem;bottom:1.75rem}}
+@media (prefers-reduced-motion:reduce){.arcs,.go{transition:none}}
