@@ -85,7 +85,7 @@ export default function (cfg) {
       if (p.cover) {
         if (!fs.existsSync(`src/covers/${p.cover}`)) throw new Error(`publications.yaml uses the cover "${p.cover}", but src/covers does not have it.`);
         paper.file = `covers/${p.cover.replace(/\.\w+$/, "")}.webp`;
-        const { width, height } = await sharp(`src/covers/${p.cover}`).resize({ width: 640 }).webp({ quality: 80 }).toFile(`_site/${paper.file}`);
+        const { width, height } = await sharp(`src/covers/${p.cover}`).resize({ width: 960, withoutEnlargement: true }).webp({ quality: 80 }).toFile(`_site/${paper.file}`);
         paper.size = `${width}x${height}`;
       }
       papers.set(p.url, paper);

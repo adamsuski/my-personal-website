@@ -10,8 +10,11 @@ let timer;
 
 const fill = ({ cover, size, paper, authors, venue }) => {
   sheet.classList.toggle("card", !cover);
+  // A page cut off after its abstract is wider than a full cover, so that the abstract can be read.
+  const [width, height] = (size || "").split("x");
+  sheet.classList.toggle("wide", height / width < 1.2);
   if (cover) {
-    const img = new Image(...size.split("x"));
+    const img = new Image(width, height);
     img.src = cover;
     img.alt = "";
     sheet.replaceChildren(img);
