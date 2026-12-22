@@ -17,8 +17,7 @@ permalink: "{{ L.dir }}index.html"
 
 <div class="lines" aria-hidden="true"></div>
 <section id="expertise">
-  <h2>{{ t.expertise }}</h2>
-  <p class="support">{{ t.support | safe }}</p>
+  <h2 class="support">{{ t.support | safe }}</h2>
   <ul class="grid lined">
     {%- for x in expertise %}
     <li><h3>{{ x | tr("title", code) }}</h3><p>{{ x | tr("text", code) }}</p><p class="soft">{{ t.see }} <a href="{{ x.proof.url }}">{{ x.proof | tr("label", code) }}</a></p></li>
