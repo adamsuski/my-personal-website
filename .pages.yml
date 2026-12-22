@@ -31,6 +31,15 @@ content:
       - { name: summary, label: Summary, type: text, description: One or two sentences shown in the blog list. }
       - { name: draft, label: Draft, type: boolean, default: false, description: Turn on to keep the post off the site. }
       - { name: body, label: Text, type: rich-text }
+      - name: photos
+        label: Photo gallery
+        description: Shown under the text, one photo at a time.
+        type: object
+        list: true
+        fields:
+          - { name: file, label: Photo, type: image, required: true }
+          - { name: caption, label: Caption, type: string }
+      - { name: pair, label: Translation, type: string, description: "Optional. The file name of the same post in the other language, without the date and .md. Fill it in on both posts." }
 
 # Keeps details the form does not show, such as links to articles on other sites.
 settings:

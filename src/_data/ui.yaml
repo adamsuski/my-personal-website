@@ -33,6 +33,8 @@ en:
   footer: "If you work on electricity markets, storage or energy policy, I would be glad to hear from you."
   filter: Filter by type
   photos: Photos
+  previous: Previous photo
+  next: Next photo
   close: Close
   readmore: Read more
   all: All
@@ -80,6 +82,8 @@ pl:
   footer: "Jeśli zajmujesz się rynkami energii, magazynowaniem lub polityką energetyczną, napisz do mnie."
   filter: Filtruj według rodzaju
   photos: Zdjęcia
+  previous: Poprzednie zdjęcie
+  next: Następne zdjęcie
   close: Zamknij
   readmore: Czytaj więcej
   all: Wszystkie

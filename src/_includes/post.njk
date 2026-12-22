@@ -6,4 +6,10 @@ nav: blog
   <h1>{{ title }}</h1>
   <p class="soft">{{ ui[code].types[type] or type }}, {{ date | when(code) }}</p>
   {{ content | postphotos | safe }}
+  {% if photos %}{% set t = ui[code] %}<section class="gallery" aria-label="{{ t.photos }}">
+    <ol tabindex="0">{% for p in photos %}{% set s = p.file | size %}
+      <li><figure><img src="..{{ p.file }}" width="{{ s.width }}" height="{{ s.height }}"{% if not loop.first %} loading="lazy"{% endif %} alt="{{ p.caption }}"><figcaption class="soft">{{ p.caption }}</figcaption></figure></li>{% endfor %}
+    </ol>
+    <p class="turn" hidden><button type="button" aria-label="{{ t.previous }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button> <span class="soft" aria-live="polite">1 / {{ photos.length }}</span> <button type="button" aria-label="{{ t.next }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></p>
+  </section>{% endif %}
 </article>

@@ -189,3 +189,14 @@ dialog form button:focus-visible{border-radius:50%}
 .about figcaption{margin-top:.5rem;font-size:.9375rem}
 .about .links{margin-top:3rem;font-size:1.0625rem}
 .photos figure:only-child img{width:auto;max-width:100%;max-height:75vh}
+
+/* Photo gallery of a blog post: one photo at a time, swiped or turned with the buttons. */
+.post>.gallery{margin-top:2.5rem}
+.gallery ol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0;list-style:none;border-radius:.75rem}
+.gallery ol::-webkit-scrollbar{display:none}
+.gallery li{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:var(--fill);border-radius:.75rem}
+.gallery figcaption{margin-top:.75rem}
+.turn{display:flex;align-items:center;gap:.75rem;margin-top:.75rem}
+.turn button{width:2.75rem;height:2.75rem;display:grid;place-items:center;border:0;border-radius:50%;background:var(--fill);color:var(--ink);cursor:pointer;transition:background .15s,color .15s}
+.turn button:hover{background:var(--orange);color:#16181a}

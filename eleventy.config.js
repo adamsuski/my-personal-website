@@ -22,6 +22,7 @@ const isAhead = (d) => {
 };
 
 const photos = new Map();
+const gallery = new Map();
 const BLOG_PHOTOS = "src/photos/blog";
 
 export default function (cfg) {
@@ -43,16 +44,26 @@ export default function (cfg) {
   });
   // Photos added to blog posts: the same, in their own folder.
   cfg.on("eleventy.before", async () => {
+    gallery.clear();
     if (!fs.existsSync(BLOG_PHOTOS)) return;
     fs.mkdirSync("_site/photos/blog", { recursive: true });
-    for (const file of fs.readdirSync(BLOG_PHOTOS).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)))
-      await sharp(`${BLOG_PHOTOS}/${file}`)
+    for (const file of fs.readdirSync(BLOG_PHOTOS).filter((f) => /\.(jpe?g|png|webp)$/i.test(f))) {
+      const { width, height } = await sharp(`${BLOG_PHOTOS}/${file}`)
         .rotate()
         .resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true })
         .toFile(`_site/photos/blog/${file}`);
+      gallery.set(`/photos/blog/${file}`, { width, height });
+    }
   });
   // The editor writes photo addresses from the root of the site. Posts sit one folder down, so this makes them relative.
   cfg.addFilter("postphotos", (html) => html.replace(/(<img[^>]* src=")\/photos\//g, "$1../photos/"));
+  // Size of a photo in the gallery of a post.
+  cfg.addFilter("size", (file) => {
+    if (!gallery.has(file)) throw new Error(`A blog post uses the photo "${file}", but ${BLOG_PHOTOS} does not have it.`);
+    return gallery.get(file);
+  });
+  // A post written in both languages is two files that name each other under "pair". Each language lists only its own.
+  cfg.addFilter("mine", (items, code) => items.filter((i) => !(i.data || i).pair || ((i.data || i).lang || "en") === code));
   // A post marked as a draft stays off the site.
   cfg.addPreprocessor("drafts", "md", (data) => data.draft ? false : undefined);
   cfg.addFilter("photo", (p) => {
@@ -130,6 +141,7 @@ export default function (cfg) {
   cfg.addCollection("posts", (api) =>
     api.getFilteredByGlob("src/blog/*.md").sort((a, b) => b.date - a.date));
 
+  cfg.addFilter("newest", (items) => items.slice(0, LATEST));
   // "Latest" on the home page: the newest publications, diary entries and blog posts together.
   cfg.addCollection("latest", (api) => {
     const load = (f) => yaml.load(fs.readFileSync(`src/_data/${f}.yaml`, "utf8"));
@@ -143,11 +155,13 @@ export default function (cfg) {
         text: b.data.where || b.data.summary,
         url: b.data.external || b.url.slice(1),
         local: !b.data.external,
+        lang: b.data.lang,
+        pair: b.data.pair,
       })),
     ];
     // A visit counts from the month it ended. Items with only a year go last within that year.
     const now = new Date().toISOString().slice(0, 10);
-    return items.filter((i) => ends(i) <= now).sort((a, b) => ends(b).localeCompare(ends(a))).slice(0, LATEST);
+    return items.filter((i) => ends(i) <= now).sort((a, b) => ends(b).localeCompare(ends(a)));
   });
 
   return { dir: { input: "src", output: "_site" }, markdownTemplateEngine: false, htmlTemplateEngine: "njk" };

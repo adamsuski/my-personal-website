@@ -42,6 +42,28 @@ const fromHash = () => openEntry(location.hash.slice(1));
 addEventListener("hashchange", fromHash);
 fromHash();
 
+// The photo gallery of a blog post: the buttons turn one photo at a time and go round at the ends.
+for (const g of document.querySelectorAll(".gallery")) {
+  const list = g.querySelector("ol");
+  const turn = g.querySelector(".turn");
+  const [back, forth] = turn.querySelectorAll("button");
+  const total = list.children.length;
+  const now = () => Math.round(list.scrollLeft / list.clientWidth);
+  const go = (n) => {
+    const to = (n + total) % total;
+    const calm = matchMedia("(prefers-reduced-motion:reduce)").matches || Math.abs(to - now()) > 1;
+    list.scrollTo({ left: to * list.clientWidth, behavior: calm ? "instant" : "smooth" });
+  };
+  turn.hidden = total < 2;
+  back.addEventListener("click", () => go(now() - 1));
+  forth.addEventListener("click", () => go(now() + 1));
+  list.addEventListener("keydown", (e) => {
+    const step = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (step) { e.preventDefault(); go(now() + step); }
+  });
+  list.addEventListener("scroll", () => { turn.querySelector("span").textContent = `${now() + 1} / ${total}`; }, { passive: true });
+}
+
 // The home page map: pointing at a dot or a shaded country shows a pop-up, a click opens it as a window below the map.
 const map = document.querySelector(".map");
 if (map) {

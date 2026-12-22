@@ -8,7 +8,7 @@ permalink: "{{ L.dir }}blog.html"
 {% set t = ui[code] %}
 <h1>{{ t[nav] }}</h1>
 <p class="intro">{{ t.blogintro }}</p>
-<ol class="rows">{% for p in collections.posts %}
+<ol class="rows">{% for p in collections.posts | mine(code) %}
   <li data-type="{{ p.data.type }}">
     <span class="soft">{{ p.date | when(code) }}</span>
     <div><h3><a href="{{ p.data.external or (root + p.url.slice(1)) }}">{{ p.data.title }}</a></h3>

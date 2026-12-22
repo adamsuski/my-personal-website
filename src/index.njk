@@ -40,7 +40,7 @@ permalink: "{{ L.dir }}index.html"
 
 {% endif %}<section>
   <h2>{{ t.latest }}</h2>
-  <ol class="rows">{% for d in collections.latest %}{{ m.entry(d, t, code, root) }}{% endfor %}</ol>
+  <ol class="rows">{% for d in collections.latest | mine(code) | newest %}{{ m.entry(d, t, code, root) }}{% endfor %}</ol>
   <p class="links more"><a href="publications.html">{{ t.allpubs }}</a> <a href="blog.html">{{ t.blog }}</a> <a href="diary.html">{{ t.diary }}</a></p>
 </section>
 

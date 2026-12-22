@@ -49,6 +49,8 @@ Write it at [app.pagescms.org](https://app.pagescms.org/github/adamsuski/my-pers
 
 Photos added there go to `src/photos/blog/`. The site gets a copy without hidden data, but the original stays in this public repository, so remove the location from a phone photo before you add it.
 
+**Photo gallery** in the form shows photos under the text, one at a time. For a post in both languages, write two posts and put the file name of the other one, without the date and `.md`, under **Translation** in each. Then each language lists its own version.
+
 You can also create `src/blog/my-post.md` by hand:
 
 ```
