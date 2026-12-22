@@ -5,7 +5,7 @@
   dates: 2024 – present
   place: Imperial College London
   text: "I study which contracts and market rules make long-duration storage worth investing in, and who should carry the risk. So far my co-authors and I have looked at [missing money and capacity markets](https://ieeexplore.ieee.org/document/11316365), [contracts when risk cannot be hedged](https://arxiv.org/abs/2607.13744), [four support contracts compared](https://ieeexplore.ieee.org/abstract/document/11589676) and [Britain’s cap-and-floor scheme](https://link.springer.com/article/10.1007/s40518-026-00287-y)."
-  text_pl: "Badam, jakie kontrakty i zasady rynkowe sprawiają, że opłaca się inwestować w długoterminowe magazyny energii, i kto powinien ponosić ryzyko. Dotąd ze współautorami opisaliśmy [missing money i rynki mocy](https://ieeexplore.ieee.org/document/11316365), [kontrakty, gdy ryzyka nie da się zabezpieczyć](https://arxiv.org/abs/2607.13744), [porównanie czterech kontraktów wsparcia](https://ieeexplore.ieee.org/abstract/document/11589676) i [brytyjski mechanizm cap-and-floor](https://link.springer.com/article/10.1007/s40518-026-00287-y)."
+  text_pl: "Badam, jakie kontrakty i zasady rynkowe sprawiają, że opłaca się inwestować w długoterminowe magazyny energii, i kto powinien ponosić ryzyko. Razem ze współautorami opisaliśmy dotąd [problem missing money i rynki mocy](https://ieeexplore.ieee.org/document/11316365), [kontrakty, gdy ryzyka nie da się zabezpieczyć](https://arxiv.org/abs/2607.13744), [porównanie czterech kontraktów wsparcia](https://ieeexplore.ieee.org/abstract/document/11589676) i [brytyjski mechanizm cap-and-floor](https://link.springer.com/article/10.1007/s40518-026-00287-y)."
 - title: Electricity Planning Model
   title_pl: "Electricity Planning Model"
   type: Modelling tool
@@ -13,18 +13,18 @@
   place: World Bank
   place_pl: "Bank Światowy"
   text: "A model that finds the least-cost way to expand and run a power system over decades. I helped develop it at the World Bank and used it in studies of [Poland](https://www.worldbank.org/en/country/poland/publication/poland-cem), Ukraine, [the Maldives](https://ieeexplore.ieee.org/document/9530709) and [West Africa](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099040225105013579/null), among others. It is written in GAMS and is now open source."
-  text_pl: "Model, który wyznacza najtańszy sposób rozbudowy i pracy systemu elektroenergetycznego w perspektywie dekad. Współtworzyłem go w Banku Światowym i stosowałem m.in. w analizach dla [Polski](https://www.worldbank.org/en/country/poland/publication/poland-cem), Ukrainy, [Malediwów](https://ieeexplore.ieee.org/document/9530709) i [Afryki Zachodniej](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099040225105013579/null). Jest napisany w GAMS i dostępny na otwartej licencji."
+  text_pl: "Model, który pokazuje, jak najtaniej rozbudowywać i prowadzić system elektroenergetyczny przez kolejne dekady. Współtworzyłem go w Banku Światowym i stosowałem m.in. w analizach dla [Polski](https://www.worldbank.org/en/country/poland/publication/poland-cem), Ukrainy, [Malediwów](https://ieeexplore.ieee.org/document/9530709) i [Afryki Zachodniej](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099040225105013579/null). Jest napisany w GAMS i udostępniony na otwartej licencji."
   links:
     - {label: Documentation, label_pl: "Dokumentacja", url: "https://esmap-world-bank-group.github.io/EPM/home.html"}
     - {label: Code on GitHub, label_pl: "Kod na GitHubie", url: "https://github.com/worldbank/EPM"}
 - title: Testing electricity market reforms
-  title_pl: "Testowanie reform rynku energii"
+  title_pl: "Analiza reform rynku energii"
   type: Policy
   dates: 2021 – 2024
   place: World Bank
   place_pl: "Bank Światowy"
   text: "Models that let regulators in Georgia, India and Ukraine compare market designs before adopting them. The work includes a [study of Ukraine’s day-ahead market](https://ieeexplore.ieee.org/document/9916729), and a [review of whether today’s designs can deliver decarbonization](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099913410132211313/idu0c1f79d1705d1d049860bfa4049a43015a831)."
-  text_pl: "Modele, dzięki którym regulatorzy w Gruzji, Indiach i Ukrainie mogli porównać projekty rynku przed ich wdrożeniem. Praca objęła też [analizę ukraińskiego rynku dnia następnego](https://ieeexplore.ieee.org/document/9916729) i [przegląd, czy dzisiejsze rynki sprostają dekarbonizacji](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099913410132211313/idu0c1f79d1705d1d049860bfa4049a43015a831)."
+  text_pl: "Modele, dzięki którym regulatorzy w Gruzji, Indiach i Ukrainie mogli porównać różne rozwiązania rynkowe przed ich wdrożeniem. W ramach tej pracy powstały też [analiza ukraińskiego rynku dnia następnego](https://ieeexplore.ieee.org/document/9916729) i [raport o tym, czy dzisiejsze rynki poradzą sobie z dekarbonizacją](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099913410132211313/idu0c1f79d1705d1d049860bfa4049a43015a831)."
   links:
     - {label: Method and case study, label_pl: "Metoda i studium przypadku", url: "https://ieeexplore.ieee.org/document/10465256"}
 - title: Hydro and battery storage in India
@@ -34,7 +34,7 @@
   place: World Bank
   place_pl: "Bank Światowy"
   text: "A comparison of how profitable pumped hydro, storage hydro and batteries are under Indian market conditions. Trading on the Indian Energy Exchange alone usually earned less than a 10% return. Selling grid services and signing contracts improved the case, especially for batteries and pumped hydro."
-  text_pl: "Porównanie opłacalności elektrowni szczytowo-pompowych, zbiornikowych i baterii na rynku indyjskim. Sam handel na giełdzie Indian Energy Exchange zwykle dawał zwrot poniżej 10%. Sytuację poprawiały usługi systemowe i kontrakty, zwłaszcza dla baterii i elektrowni szczytowo-pompowych."
+  text_pl: "Porównanie opłacalności elektrowni szczytowo-pompowych, elektrowni zbiornikowych i baterii na rynku indyjskim. Sam handel na giełdzie Indian Energy Exchange zwykle dawał zwrot poniżej 10%. Sytuację poprawiały usługi systemowe i kontrakty, zwłaszcza dla baterii i elektrowni szczytowo-pompowych."
   links:
     - {label: Paper, label_pl: "Artykuł", url: "https://www.sciencedirect.com/science/article/pii/S2352152X25045177"}
 - title: Electric vehicles and the grid
@@ -55,7 +55,7 @@
   place: World Bank
   place_pl: "Bank Światowy"
   text: "Power system modelling for the World Bank’s report The Green Transformation in Poland. The report puts the cost of a net-zero power sector by 2050 at close to $130 billion, more than twice the baseline. I was proud to contribute to the green transition of my home country."
-  text_pl: "Modelowanie systemu elektroenergetycznego na potrzeby raportu Banku Światowego o zielonej transformacji w Polsce. Raport szacuje koszt zeroemisyjnego sektora energii do 2050 roku na blisko 130 mld dolarów, ponad dwa razy więcej niż w scenariuszu bazowym. Z dumą pracowałem nad zieloną transformacją własnego kraju."
+  text_pl: "Modelowanie systemu elektroenergetycznego na potrzeby raportu Banku Światowego o zielonej transformacji w Polsce. Raport szacuje koszt zeroemisyjnego sektora energii do 2050 roku na blisko 130 mld dolarów, ponad dwa razy więcej niż w scenariuszu bazowym. Cieszę się, że mogłem pracować nad zieloną transformacją własnego kraju."
   links:
     - {label: Report, label_pl: "Raport", url: "https://www.worldbank.org/en/country/poland/publication/poland-cem"}
 - title: Stranded costs of coal plants
@@ -75,7 +75,7 @@
   place: Technical University of Denmark
   place_pl: "Duński Uniwersytet Techniczny (DTU)"
   text: "Flexibility for Smart Urban Energy Systems: a project in Denmark, Sweden and the Netherlands on a tool that helps municipalities make energy planning decisions. I worked on the tool for Danish municipalities."
-  text_pl: "Flexibility for Smart Urban Energy Systems: projekt prowadzony w Danii, Szwecji i Holandii, w którym powstawało narzędzie wspierające gminy w planowaniu energetycznym. Pracowałem nad narzędziem dla duńskich gmin."
+  text_pl: "Flexibility for Smart Urban Energy Systems: projekt prowadzony w Danii, Szwecji i Holandii, w ramach którego powstało narzędzie wspierające gminy w planowaniu energetycznym. Pracowałem nad wersją dla duńskich gmin."
   links:
     - {label: Project page, label_pl: "Strona projektu", url: "https://unepccc.org/project/flexibility-for-smart-urban-energy-systems-flexsus/"}
 - title: Copenhagen heat and power model
@@ -92,7 +92,7 @@
   place: Polish Academy of Sciences
   place_pl: "Polska Akademia Nauk"
   text: "Finding the right size and operating schedule for small power systems, with case studies in Morona Santiago, in the Ecuadorian Amazon, and the Galapagos Islands. A second paper looks at how subsidies change the best design."
-  text_pl: "Dobór wielkości i planowanie pracy małych systemów energetycznych, ze studiami przypadku z prowincji Morona Santiago w ekwadorskiej Amazonii i z wysp Galapagos. Drugi artykuł pokazuje, jak dotacje zmieniają najlepszy projekt."
+  text_pl: "Jak dobrać wielkość małych systemów energetycznych i zaplanować ich pracę, na przykładzie prowincji Morona Santiago w ekwadorskiej Amazonii i wysp Galapagos. Drugi artykuł pokazuje, jak dotacje wpływają na wybór najlepszego rozwiązania."
   links:
     - {label: Paper, label_pl: "Artykuł", url: "https://www.mdpi.com/1996-1073/13/15/3933"}
     - {label: Subsidies paper, label_pl: "Artykuł o dotacjach", url: "https://www.mdpi.com/1996-1073/13/4/955"}

@@ -6,18 +6,18 @@
       url: "https://www.imperial.ac.uk/electrical-engineering/"
       points:
         - "Rozprawa: „Net-zero electricity market designs for long-duration energy storage”"
-        - "Opieka naukowa: dr Elina Spyrou i prof. Richard Green"
+        - "Promotorzy: dr Elina Spyrou i prof. Richard Green"
         - "Afiliacje: [Grantham Institute](https://www.imperial.ac.uk/grantham/), Energy Futures Lab i Electric Power Innovation for a Carbon-free Society (EPICS) Center"
     - dates: 2019 – 2022
       title: "Studia magisterskie, Sustainable Energy Engineering, Duński Uniwersytet Techniczny (DTU)"
       url: "https://www.dtu.dk/english"
       points:
         - "Specjalizacja: analiza systemów energetycznych"
-        - "Praca we współpracy z Bankiem Światowym: „Game-theoretic analysis of the Ukraine day-ahead electricity market”, opieka: Deb Chattopadhyay i Jalal Kazempour"
+        - "Praca we współpracy z Bankiem Światowym: „Game-theoretic analysis of the Ukraine day-ahead electricity market”, opiekunowie: Deb Chattopadhyay i Jalal Kazempour"
         - "Średnia 11,75/12,00, odpowiednik First Class. EIT Climate-KIC Master School Label"
         - "Główne przedmioty: ekonomia energii, podejmowanie decyzji w warunkach niepewności, studia wykonalności projektów energetycznych, OZE na rynkach energii, wspomaganie decyzji i ocena strategiczna, zaawansowana optymalizacja i teoria gier"
     - dates: 2015 – 2019
-      title: "Studia inżynierskie, energetyka, Politechnika Krakowska"
+      title: "Studia inżynierskie na kierunku energetyka, Politechnika Krakowska"
       url: "https://www.pk.edu.pl/"
       points:
         - "Specjalizacja: energetyka odnawialna"
@@ -29,34 +29,34 @@
     - dates: Jul – Sep 2026
       title: "Pontificia Universidad Católica de Chile i Universidad Adolfo Ibáñez"
       url: "https://www.uc.cl/en"
-      text: "Na zaproszenie prof. Enzo Saumy i prof. Rodrigo Moreno. Pokusa nadużycia w pracy magazynów energii oraz odporność systemu z długoterminowym magazynowaniem."
+      text: "Na zaproszenie prof. Enzo Saumy i prof. Rodrigo Moreno. Temat: pokusa nadużycia przy zarządzaniu magazynami energii oraz wpływ długoterminowych magazynów na odporność systemu."
     - dates: Nov – Dec 2025
       title: "Uniwersytet w Melbourne, Energy Institute"
       url: "https://energy.unimelb.edu.au/"
-      text: "Na zaproszenie prof. Pierluigiego Mancarelli. Praca magazynów energii w kontekście wystarczalności zasobów."
+      text: "Na zaproszenie prof. Pierluigiego Mancarelli. Temat: praca magazynów energii a wystarczalność zasobów."
     - dates: May – Aug 2025
       title: "Uniwersytet Cornella, School of Civil and Environmental Engineering"
       url: "https://www.duffield.cornell.edu/cee/"
-      text: "Na zaproszenie prof. Jacoba Maysa. Kontrakty i niekompletność rynków przy długoterminowym magazynowaniu energii."
+      text: "Na zaproszenie prof. Jacoba Maysa. Temat: kontrakty dla długoterminowych magazynów energii na niekompletnych rynkach."
 - heading: Doświadczenie
   items:
     - dates: Feb 2021 – Jun 2024
       title: "Konsultant, zespół planowania systemów i rynków energii, Bank Światowy (ESMAP)"
       url: "https://www.esmap.org/"
       points:
-        - "Wsparcie regulatorów i interesariuszy w Gruzji, Indiach i Ukrainie przy reformach rynku energii, z użyciem modeli równowagi i teorii gier do testowania różnych projektów rynku"
-        - "Współtworzenie modelu [Electricity Planning Model](projects.html#electricity-planning-model) do długoterminowej rozbudowy mocy i jego zastosowanie w analizach krajowych, m.in. dla Polski, Malediwów i Afryki Zachodniej"
+        - "Wsparcie regulatorów i interesariuszy w Gruzji, Indiach i Ukrainie przy reformach rynku energii, z wykorzystaniem modeli równowagi i teorii gier do porównywania różnych rozwiązań rynkowych"
+        - "Współtworzenie modelu [Electricity Planning Model](projects.html#electricity-planning-model) do planowania długoterminowej rozbudowy mocy wytwórczych i jego zastosowanie w analizach krajowych, m.in. dla Polski, Malediwów i Afryki Zachodniej"
         - "Budowa narzędzi optymalizacyjnych do oceny kosztów osieroconych elektrowni węglowych, wpływu samochodów elektrycznych na system oraz opłacalności magazynów wodnych i bateryjnych"
-        - "8 recenzowanych artykułów, 3 wystąpienia konferencyjne, 3 wpisy na blogu i wkład w 4 kluczowe raporty Banku Światowego, w tym raport ESMAP o elektromobilności, którego byłem głównym autorem"
+        - "8 recenzowanych artykułów, 3 wystąpienia konferencyjne, 3 wpisy na blogu i udział w przygotowaniu 4 ważnych raportów Banku Światowego, w tym raport ESMAP o elektromobilności, którego byłem głównym autorem"
         - "Praca w zespole planowania systemów (Power Systems Planning Group) i w programie Energy Markets, Connectivity and Regional Trade"
     - dates: Sep 2020 – Jan 2021
       title: "Asystent badawczy i dydaktyczny, Energy Economics and Regulation Group, DTU Management"
       url: "https://www.dtu.dk/english"
       points:
-        - "Udział w projekcie [FlexSUS](projects.html#flexsus) i rozwój narzędzia wspomagającego decyzje w planowaniu energetycznym w duńskich gminach"
-        - "Prowadzenie ćwiczeń, ocena prac i wsparcie 160 osób na kursie ekonomii energii"
+        - "Udział w projekcie [FlexSUS](projects.html#flexsus) i rozwój narzędzia, które wspomaga planowanie energetyczne w duńskich gminach"
+        - "Prowadzenie ćwiczeń, ocena prac i pomoc 160 studentom na zajęciach z ekonomii energii"
     - dates: Feb – Aug 2020
-      title: "Wsparcie projektów, zespół analiz energetycznych, HOFOR, Kopenhaga"
+      title: "Asystent projektowy, zespół analiz energetycznych, HOFOR, Kopenhaga"
       url: "https://www.hofor.dk/english/about-hofor"
       points:
         - "Budowa modelu optymalizacyjnego połączonego systemu ciepłowniczego i elektroenergetycznego Kopenhagi"
@@ -71,7 +71,7 @@
   items:
     - {dates: "2026", title: "Pierwsze miejsce w studenckiej sesji posterowej, światowa konferencja IAEE, Santiago"}
     - {dates: "2025", title: "Pierwsza nagroda w konkursie posterów doktoranckich, IEEE PES General Meeting, Austin", url: "https://www.imperial.ac.uk/news/267133/adam-suski-wins-first-prize-ieee/"}
-    - {dates: "2025", title: "Grant Imperial Global Fellows na wyjazd do Uniwersytetu Cornella"}
+    - {dates: "2025", title: "Grant Imperial Global Fellows na wyjazd na Uniwersytet Cornella"}
     - {dates: "2023", title: "Stypendium doktoranckie Taylor Scholarship, Imperial College London", url: "https://imperial.ac.uk/grantham/education/taylor-phds"}
     - {dates: "2022", title: "EIT Climate-KIC Master School Label, Duński Uniwersytet Techniczny"}
     - {dates: "2020", title: "Drugie miejsce, Nordic Energy Challenge: „Flexibility in the Nordics”"}
@@ -111,14 +111,14 @@
     - {dates: Jul 2019, title: "Student Energy Summit 2019, Imperial College London", text: "Wystąpienie: Exploring the potential of hybrid energy system in rural areas: The case study of Ecuador"}
 - heading: Działalność organizacyjna
   items:
-    - {dates: Dec 2018 – Jun 2020, title: "Założyciel i prezes, Student Energy Chapter, DTU", text: "Zrzeszanie osób zainteresowanych zrównoważonym rozwojem i organizacja wydarzeń, m.in. Energy Access Event."}
-    - {dates: Jun 2018 – Nov 2019, title: "Założyciel i wiceprezes, studencka sekcja Polskiego Stowarzyszenia Ekonomiki Energetyki", text: "Założyłem i prowadziłem polską sekcję studencką IAEE. Wydarzenia takie jak wykład prof. Athanasiosa Dagoumasa „European energy policy: Establishing an energy union”."}
+    - {dates: Dec 2018 – Jun 2020, title: "Założyciel i prezes, oddział Student Energy na DTU", text: "Budowanie społeczności osób zainteresowanych zrównoważonym rozwojem i organizacja wydarzeń, m.in. Energy Access Event."}
+    - {dates: Jun 2018 – Nov 2019, title: "Założyciel i wiceprezes, studencka sekcja Polskiego Stowarzyszenia Ekonomiki Energetyki", text: "Założyłem i prowadziłem polską sekcję studencką IAEE. Organizowaliśmy m.in. wykład prof. Athanasiosa Dagoumasa „European energy policy: Establishing an energy union”."}
 - heading: Umiejętności
   items:
     - {dates: Programy, text: "Python, Julia, MATLAB, GAMS, GAMSPy, Linopy, Gurobi, LaTeX"}
-    - {dates: Optymalizacja, text: "Liniowa, całkowitoliczbowa mieszana, stochastyczna, wypukła i dwupoziomowa, metody dekompozycji, algorytmy ADMM i Gaussa-Seidla"}
-    - {dates: Modelowanie, text: "Modele równowagi i teorii gier, rozbudowa mocy, rynki energii, ryzyko"}
+    - {dates: Optymalizacja, text: "Liniowa, mieszana całkowitoliczbowa, stochastyczna, wypukła i dwupoziomowa, metody dekompozycji, algorytmy ADMM i Gaussa-Seidla"}
+    - {dates: Modelowanie, text: "Modele równowagi, teoria gier, rozbudowa mocy wytwórczych, rynki energii, ryzyko"}
     - {dates: Analiza, text: "Techniczno-ekonomiczna, kosztów i korzyści, inwestycyjna, regulacyjna i rynkowa, analiza i wizualizacja danych"}
-    - {dates: Rynki i regulacje, text: "Projektowanie, ekonomia i regulacja rynków energii, reformy rynku, rynki hurtowe i usług systemowych, mechanizmy mocy, rynkowa wystarczalność zasobów, niezawodność, zachowania strategiczne na rynkach energii"}
+    - {dates: Rynki i regulacje, text: "Projektowanie, ekonomia i regulacja rynków energii, reformy rynku, rynki hurtowe i usług systemowych, mechanizmy mocowe, wystarczalność zasobów w warunkach rynkowych, niezawodność, zachowania strategiczne na rynkach energii"}
     - {dates: Magazyny i ryzyko, text: "Długoterminowe magazynowanie energii, modele biznesowe, wycena i praca magazynów, kontrakty zabezpieczające i kontrakty dla magazynów, inwestycje w warunkach niepewności, niekompletne rynki ryzyka"}
     - {dates: Transformacja, text: "Integracja OZE, ścieżki dekarbonizacji, polityka transformacji energetycznej, ekonomia energii i systemów elektroenergetycznych"}

@@ -28,9 +28,9 @@ photos:
   - file: /photos/blog/2026-chile-villarrica.jpg
     caption: "Przy kraterze wulkanu Villarrica"
 ---
-Od lipca do września byłem na wymianie badawczej w Santiago. Mieszkałem w Barrio Italia i świetnie mi się tam mieszkało.
+Od lipca do września byłem na wymianie badawczej w Santiago. Mieszkałem w dzielnicy Barrio Italia i bardzo mi się tam podobało.
 
-Pracowałem z dwiema osobami: z [Enzo Saumą](https://investigadores.anid.cl/en/public_search/researcher?id=6357) na Pontificia Universidad Católica de Chile i z [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) na Universidad Adolfo Ibáñez. Zajmowaliśmy się dwoma pytaniami. Czy właściciel magazynu energii, który ma zagwarantowany przychód, nadal będzie się starał, żeby dobrze nim zarządzać? I na ile takie magazyny pomogą, kiedy w systemie wydarzy się coś złego? To część [tego, nad czym pracuję](../pl/projects.html#market-design-for-long-duration-storage) na co dzień.
+Pracowałem z dwiema osobami: z [Enzo Saumą](https://investigadores.anid.cl/en/public_search/researcher?id=6357) na Pontificia Universidad Católica de Chile i z [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) na Universidad Adolfo Ibáñez. Zajmowaliśmy się dwoma pytaniami. Czy właściciel magazynu energii, który ma zagwarantowany przychód, nadal będzie się starał dobrze nim zarządzać? I na ile takie magazyny pomogą, kiedy w systemie dojdzie do awarii? To część [tego, nad czym pracuję](../pl/projects.html#market-design-for-long-duration-storage) na co dzień.
 
 W lipcu w Santiago była też [konferencja IAEE](https://iaee.org/events/2026-chile-international-conference). Poznałem sporo nowych osób, spotkałem starych znajomych, a nasz poster [wygrał sesję studencką](../pl/diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), z czego bardzo się cieszę.
 

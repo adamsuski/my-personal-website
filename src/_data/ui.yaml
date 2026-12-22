@@ -53,7 +53,7 @@ en:
 pl:
   skip: Przejdź do treści
   menu: Główne
-  description: "Adam Suski, Imperial College London: projektowanie rynku energii, regulacje i modelowanie dla systemu zeroemisyjnego."
+  description: "Adam Suski, Imperial College London: projektowanie rynku energii, regulacje i modelowanie dla zeroemisyjnej energetyki."
   about: O mnie
   publications: Publikacje
   projects: Projekty
@@ -61,14 +61,14 @@ pl:
   diary: Dziennik
   cv: CV
   switch: English
-  headline: "Projektowanie rynku energii, regulacje i modelowanie dla systemu zeroemisyjnego."
-  intro: "Prowadzę badania w [Imperial College London](https://www.imperial.ac.uk/electrical-engineering/) jako stypendysta [Taylor Scholarship](https://imperial.ac.uk/grantham/education/taylor-phds) i specjalizuję się w projektowaniu oraz regulacji rynków energii. Buduję modele, które sprawdzają zasady rynku, mechanizmy wsparcia i kontrakty, zanim wejdą w życie. Dzięki temu decydenci widzą ich wpływ na inwestycje, niezawodność i koszty. Wcześniej, przez ponad trzy lata, pracowałem dla [Banku Światowego](https://www.worldbank.org/en/topic/energy), gdzie wspierałem regulatorów przy reformach rynku i rządy przy planowaniu systemów elektroenergetycznych."
+  headline: "Projektowanie rynku energii, regulacje i modelowanie dla zeroemisyjnej energetyki."
+  intro: "Prowadzę badania w [Imperial College London](https://www.imperial.ac.uk/electrical-engineering/) jako stypendysta [Taylor Scholarship](https://imperial.ac.uk/grantham/education/taylor-phds) i specjalizuję się w projektowaniu oraz regulacji rynków energii. Buduję modele, które pozwalają sprawdzić zasady rynku, mechanizmy wsparcia i kontrakty, zanim wejdą w życie. Dzięki temu wiadomo, jak wpłyną na inwestycje, niezawodność dostaw i koszty. Wcześniej przez ponad trzy lata pracowałem dla [Banku Światowego](https://www.worldbank.org/en/topic/energy), gdzie pomagałem regulatorom w reformowaniu rynku, a rządom w planowaniu systemów elektroenergetycznych."
   photo: Adam Suski w zielonej kurtce na tle gór
   expertise: "Specjalizacja"
   expertiseintro: "Czym zajmuje się Adam Suski: modele systemów i rynków energii, narzędzia wspierające decyzje, projektowanie rynku, analizy inwestycji i kontrakty."
-  support: "<b>Wspieram</b> regulatorów, operatorów systemów, decydentów i firmy w podejmowaniu lepszych decyzji dotyczących rynków energii i systemów elektroenergetycznych."
+  support: "<b>Wspieram</b> regulatorów, operatorów systemów, administrację publiczną i firmy w podejmowaniu decyzji dotyczących rynków energii i systemów elektroenergetycznych."
   hire: "Co mogę dla Ciebie zrobić"
-  hiretext: "Modele, narzędzia wspierające decyzje, analizy rynku i kontrakty"
+  hiretext: "Modele, narzędzia wspierające decyzje, analizy rynku i kontraktów"
   write: Napisz do mnie
   contact: Kontakt
   see: "Przykład:"
@@ -76,13 +76,13 @@ pl:
   past: "Minione wydarzenia"
   map: "Moja praca na mapie"
   been: "Praca, pobyty i wydarzenia"
-  worked: "Kraje objęte projektami"
-  project: Kraj objęty projektem
+  worked: "Kraje, których dotyczyły projekty"
+  project: Projekt w tym kraju
   world: Mapa świata
   europe: Mapa Europy
   latest: Aktualności
   allpubs: Wszystkie publikacje
-  diaryintro: "Wystąpienia, pobyty badawcze, nagrody i wydarzenia, z kilkoma osobistymi notatkami. Wybierz wpis, aby przeczytać więcej."
+  diaryintro: "Wystąpienia, pobyty badawcze, nagrody i wydarzenia, a do tego kilka osobistych notatek. Wybierz wpis, aby przeczytać więcej."
   blogintro: "Artykuły o rynkach energii i polityce energetycznej oraz notatki z wyjazdów badawczych."
   footer: "Jeśli zajmujesz się rynkami energii, magazynowaniem lub polityką energetyczną, napisz do mnie."
   filter: Filtruj według rodzaju
@@ -92,8 +92,8 @@ pl:
   close: Zamknij
   readmore: Czytaj więcej
   all: Wszystkie
-  pubsintro: "Artykuły naukowe, referaty konferencyjne, artykuły robocze i raporty Banku Światowego. Niektórym towarzyszy krótkie streszczenie głównego wniosku."
-  projectsintro: "Badania, analizy dla polityki energetycznej i narzędzia modelowe z Imperial College London, Banku Światowego i wcześniejszych lat."
+  pubsintro: "Artykuły naukowe, referaty konferencyjne, artykuły robocze i raporty Banku Światowego. Przy niektórych dodałem krótkie podsumowanie najważniejszych wniosków."
+  projectsintro: "Badania, analizy na potrzeby polityki energetycznej i narzędzia do modelowania. Powstały w Imperial College London, w Banku Światowym i we wcześniejszych latach."
   cvintro: "Projektowanie rynku energii, regulacje i modelowanie. Doświadczenie obejmuje badania w Imperial College London, reformy rynku i planowanie systemów w Banku Światowym oraz modele optymalizacyjne dla kopenhaskiego przedsiębiorstwa energetycznego i duńskich gmin."
   types:
     Working paper: Artykuł roboczy
@@ -102,12 +102,12 @@ pl:
     Report: Raport
     Research: Badania
     Policy: Polityka energetyczna
-    Modelling tool: Narzędzie modelowe
+    Modelling tool: Narzędzie do modelowania
     Research visit: Pobyt badawczy
     Award: Nagroda
     Talk: Wystąpienie
     Event: Wydarzenie
-    Milestone: Nowy etap
+    Milestone: Ważny moment
     Article: Artykuł
     Note: Notatka
     Post: Wpis
