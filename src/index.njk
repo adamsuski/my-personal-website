@@ -25,6 +25,13 @@ permalink: "{{ L.dir }}index.html"
   <p class="tools"><b>{{ t.tools }}</b> {{ t.toollist }}</p>
 </section>
 
+<section>
+  <h2>{{ t.record }}</h2>
+  <ol class="rows">{% for r in record %}
+    <li><h3>{{ r | tr("title", code) }}</h3><div><p>{{ r | tr("text", code) }}</p></div><a href="{{ r.link.url }}">{{ r.link | tr("label", code) }}</a></li>{% endfor %}
+  </ol>
+</section>
+
 {% set ahead = diary | ahead %}
 {% if ahead.length %}<section>
   <h2>{{ t.ahead }}</h2>

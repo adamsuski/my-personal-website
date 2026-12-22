@@ -48,6 +48,7 @@ section+section{margin-top:clamp(4.5rem,10vw,7.5rem)}
 .hero .links a:hover{color:var(--accent)}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 2rem}
 .intro{margin-top:.75rem;color:var(--soft);font-size:1.125rem}
+.intro+.cv{margin-top:3rem}
 
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.75rem clamp(2rem,4vw,3.5rem);margin-top:2rem}
 .grid h3{font-size:1.125rem}

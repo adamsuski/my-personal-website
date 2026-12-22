@@ -2,7 +2,7 @@
 en:
   skip: Skip to content
   menu: Main
-  description: "Adam Suski researches net-zero electricity market design at Imperial College London, to support regulation, policy-making and decision-making."
+  description: "Adam Suski works on electricity market design, regulation and modelling for net-zero power systems at Imperial College London."
   about: "About"
   publications: Publications
   projects: Projects
@@ -10,8 +10,8 @@ en:
   diary: Diary
   cv: CV
   switch: Polski
-  headline: "I research how to design electricity markets for <span class=\"nb\">net zero</span>, to support regulation, <span class=\"nb\">policy-making</span> and decisions."
-  intro: "I am a researcher at Imperial College London. My models show how market rules and contracts affect investment, reliability and cost, so that regulators and governments can compare their options before they commit. Before that, I spent more than three years at the World Bank, working on power system planning and market reform in emerging economies."
+  headline: "Electricity market design, regulation and modelling for a <span class=\"nb\">net-zero</span> power system."
+  intro: "I am a researcher at Imperial College London, specializing in how electricity markets are designed and regulated. I build models that test market rules, support schemes and contracts before they are adopted, so that policymakers can see the effects on investment, reliability and cost. Before that, I spent more than three years at the World Bank, supporting regulators on market reform and governments on power system planning."
   photo: Adam Suski outdoors in a green jacket, with mountains behind
   expertise: "Expertise"
   contact: "Contact"
@@ -38,6 +38,8 @@ en:
   all: All
   pubsintro: "Journal articles, conference papers, working papers and World Bank reports. Some come with a short summary of the main finding."
   projectsintro: "Research, policy studies and modelling tools from Imperial, the World Bank and my earlier work."
+  record: "Track record"
+  cvintro: "Researcher in electricity market design, regulation and modelling. Experience spans research at Imperial College London, market reform and power system planning at the World Bank, and optimization models for a Copenhagen utility and Danish municipalities."
   types: {}
   plurals:
     Working paper: Working papers
@@ -47,7 +49,7 @@ en:
 pl:
   skip: Przejdź do treści
   menu: Główne
-  description: "Adam Suski bada projektowanie rynku energii dla systemu zeroemisyjnego w Imperial College London, wspierając regulacje, politykę energetyczną i podejmowanie decyzji."
+  description: "Adam Suski, Imperial College London: projektowanie rynku energii, regulacje i modelowanie dla systemu zeroemisyjnego."
   about: O mnie
   publications: Publikacje
   projects: Projekty
@@ -55,8 +57,8 @@ pl:
   diary: Dziennik
   cv: CV
   switch: English
-  headline: "Badam, jak projektować rynek energii dla systemu zeroemisyjnego, by wspierać regulacje, politykę i podejmowanie decyzji."
-  intro: "Prowadzę badania w Imperial College London. Moje modele pokazują, jak zasady rynku i kontrakty wpływają na inwestycje, niezawodność i koszty, dzięki czemu regulatorzy i rządy mogą porównać możliwości przed podjęciem decyzji. Wcześniej, przez ponad trzy lata pracy dla Banku Światowego, zajmowały mnie planowanie systemów elektroenergetycznych i reformy rynku w gospodarkach wschodzących."
+  headline: "Projektowanie rynku energii, regulacje i modelowanie dla systemu zeroemisyjnego."
+  intro: "Prowadzę badania w Imperial College London i specjalizuję się w projektowaniu oraz regulacji rynków energii. Buduję modele, które sprawdzają zasady rynku, mechanizmy wsparcia i kontrakty, zanim wejdą w życie. Dzięki temu decydenci widzą ich wpływ na inwestycje, niezawodność i koszty. Wcześniej, przez ponad trzy lata pracy dla Banku Światowego, do moich zadań należało wsparcie regulatorów przy reformach rynku i rządów przy planowaniu systemów elektroenergetycznych."
   photo: Adam Suski w zielonej kurtce na tle gór
   expertise: "Czym się zajmuję"
   contact: Kontakt
@@ -83,6 +85,8 @@ pl:
   all: Wszystkie
   pubsintro: "Artykuły naukowe, referaty konferencyjne, artykuły robocze i raporty Banku Światowego. Niektórym towarzyszy krótkie streszczenie głównego wniosku."
   projectsintro: "Badania, analizy dla polityki energetycznej i narzędzia modelowe z Imperial College London, Banku Światowego i wcześniejszych lat."
+  record: "Dorobek"
+  cvintro: "Projektowanie rynku energii, regulacje i modelowanie. Doświadczenie obejmuje badania w Imperial College London, reformy rynku i planowanie systemów w Banku Światowym oraz modele optymalizacyjne dla kopenhaskiego przedsiębiorstwa energetycznego i duńskich gmin."
   types:
     Working paper: Artykuł roboczy
     Journal article: Artykuł naukowy

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ (title or t[nav]) + " | " if title or nav }}Adam Suski</title>
-<meta name="description" content="{{ description or t[{publications: "pubsintro", projects: "projectsintro", blog: "blogintro", diary: "diaryintro"}[nav]] or t.description }}">
+<meta name="description" content="{{ description or t[{publications: "pubsintro", projects: "projectsintro", blog: "blogintro", diary: "diaryintro", cv: "cvintro"}[nav]] or t.description }}">
 <!-- Remove the next line when the site is ready to appear in Google. -->
 <meta name="robots" content="noindex">
 <link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
