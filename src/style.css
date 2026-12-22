@@ -180,7 +180,6 @@ dialog form button:focus-visible{border-radius:50%}
 
 .about{max-width:42rem;margin-top:1.75rem}
 .about p{margin-top:1.125rem;font-size:1.125rem;text-wrap:pretty}
-.about .lead{font-size:clamp(1.25rem,1.1rem + .8vw,1.5rem);line-height:1.45;letter-spacing:-.01em}
 .about h2{margin-top:3rem}
 .about figure{margin-top:1.25rem}
 .about figure img{display:block;width:auto;height:auto;max-width:100%;max-height:28rem;border-radius:.75rem}
