@@ -5,10 +5,17 @@ en:
     - text:
         - "Most of what I do comes back to one question: how should we design electricity markets, and the rules around them, so that power is secure, affordable and clean?"
         - "My expertise lies where market design, regulation and modelling meet. I turn a policy question into a model, test the options, and explain what the results mean for the people who have to decide."
+    - heading: Current position
+      photo: {file: imperial-queens-tower.jpg, alt: "The Queen’s Tower at Imperial College London, with the London skyline behind it", caption: "The Queen’s Tower at Imperial. Photo: Thomas Angus, Imperial College London"}
+      text:
+        - "I am a researcher in the Department of Electrical and Electronic Engineering at Imperial College London, where I work with <a href=\"https://profiles.imperial.ac.uk/evangelia.spyrou\">Dr Elina Spyrou</a> in the <a href=\"https://www.imperial.ac.uk/electrical-engineering/research/control-and-power/\">Control and Power Research Group</a>."
+        - "I have two supervisors, one in engineering and one in economics. Elina Spyrou’s team builds optimization models that support hard decisions in the electricity sector, from long-term investment to market design. <a href=\"https://profiles.imperial.ac.uk/r.green/about\">Prof. Richard Green</a> heads the Department of Economics and Public Policy at the Business School and has studied the economics and regulation of electricity for more than 35 years. My own work sits between the two fields."
+        - "I am also part of <a href=\"https://www.imperial.ac.uk/uk-electric-power-innovation/people\">EPICS</a>, the Electric Power Innovation for a Carbon-free Society Center. It is a global research centre working towards an emissions-free power grid, led by Johns Hopkins University in the US, Imperial in the UK and the University of Melbourne in Australia. It brings together engineering, economics and policy, and my focus is on market design and long-duration storage."
+        - "At Imperial, I am affiliated with the Grantham Institute and the Energy Futures Lab as well."
     - heading: Background
       text:
         - "I trained as a power engineer in Kraków, then added optimization and energy economics at the Technical University of Denmark. At the World Bank, I spent more than three years working with governments and regulators on power system planning and market reform. Georgia, India and Ukraine showed me how differently reform unfolds from one country to the next."
-        - "I now do research at Imperial College London. Engineering, economics and policy each offer a different view of the same problem, and I try to keep all three in sight."
+        - "Engineering, economics and policy each offer a different view of the same problem, and I try to keep all three in sight."
     - heading: Current research
       text:
         - "A net-zero power system needs storage that can last for many hours or even days, and today’s markets were not built with that in mind. I study whether the market alone will pay for that storage, how Britain’s cap-and-floor scheme will work in practice, and what keeps owners operating their storage well once their revenues are guaranteed."
@@ -27,10 +34,17 @@ pl:
     - text:
         - "Większość tego, co robię, sprowadza się do jednego pytania: jak projektować rynki energii i rządzące nimi zasady, żeby prąd był pewny, przystępny cenowo i czysty?"
         - "Specjalizuję się w tym, co łączy projektowanie rynku, regulacje i modelowanie. Przekładam pytanie z zakresu polityki energetycznej na model, sprawdzam możliwe rozwiązania i wyjaśniam, co wyniki oznaczają dla osób podejmujących decyzje."
+    - heading: Gdzie teraz pracuję
+      photo: {file: imperial-queens-tower.jpg, alt: "Queen’s Tower na kampusie Imperial College London, w tle panorama Londynu", caption: "Queen’s Tower na kampusie Imperial. Zdjęcie: Thomas Angus, Imperial College London"}
+      text:
+        - "Prowadzę badania na Wydziale Inżynierii Elektrycznej i Elektronicznej Imperial College London. Pracuję z <a href=\"https://profiles.imperial.ac.uk/evangelia.spyrou\">dr Eliną Spyrou</a> w grupie badawczej <a href=\"https://www.imperial.ac.uk/electrical-engineering/research/control-and-power/\">Control and Power</a>."
+        - "Mam dwoje opiekunów naukowych, z inżynierii i z ekonomii. Zespół Eliny Spyrou buduje modele optymalizacyjne, które wspierają trudne decyzje w elektroenergetyce, od długoterminowych inwestycji po projektowanie rynku. <a href=\"https://profiles.imperial.ac.uk/r.green/about\">Prof. Richard Green</a> kieruje katedrą ekonomii i polityki publicznej w szkole biznesu Imperial, a ekonomią i regulacją elektroenergetyki zajmuje się od ponad 35 lat. Moje badania łączą obie te dziedziny."
+        - "Należę też do zespołu <a href=\"https://www.imperial.ac.uk/uk-electric-power-innovation/people\">EPICS</a> (Electric Power Innovation for a Carbon-free Society Center). To globalne centrum badawcze, które pracuje nad bezemisyjną siecią elektroenergetyczną. Kierują nim Johns Hopkins University w USA, Imperial w Wielkiej Brytanii i Uniwersytet w Melbourne w Australii. Centrum łączy inżynierię, ekonomię i politykę publiczną, a ja skupiam się na projektowaniu rynku i długoterminowym magazynowaniu energii."
+        - "W Imperial mam również afiliacje w Grantham Institute i Energy Futures Lab."
     - heading: Doświadczenie
       text:
         - "Moja droga zaczęła się od studiów energetycznych w Krakowie. Na Duńskim Uniwersytecie Technicznym (DTU) doszły do tego optymalizacja i ekonomia energii. Kolejne ponad trzy lata to Bank Światowy i praca z rządami oraz regulatorami nad planowaniem systemów elektroenergetycznych i reformami rynku. Projekty w Gruzji, Indiach i Ukrainie pokazały mi, jak różnie przebiegają reformy w poszczególnych krajach."
-        - "Dziś prowadzę badania w Imperial College London. Inżynieria, ekonomia i polityka publiczna to trzy spojrzenia na ten sam problem. Staram się nie tracić z oczu żadnego z nich."
+        - "Inżynieria, ekonomia i polityka publiczna to trzy spojrzenia na ten sam problem. Staram się nie tracić z oczu żadnego z nich."
     - heading: Obecne badania
       text:
         - "System zeroemisyjny potrzebuje magazynów, które wystarczą na wiele godzin, a nawet dni. Dzisiejsze rynki nie powstawały z myślą o nich. Badam, czy sam rynek zapłaci za takie magazyny, jak w praktyce zadziała brytyjski mechanizm cap-and-floor i co skłoni właścicieli do efektywnego zarządzania magazynem, gdy ich przychody są już gwarantowane."

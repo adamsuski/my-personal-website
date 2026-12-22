@@ -179,5 +179,8 @@ dialog form button:focus-visible{border-radius:50%}
 .about p{margin-top:1.125rem;font-size:1.125rem;text-wrap:pretty}
 .about .lead{font-size:clamp(1.25rem,1.1rem + .8vw,1.5rem);line-height:1.45;letter-spacing:-.01em}
 .about h2{margin-top:3rem}
+.about figure{margin-top:1.25rem}
+.about figure img{display:block;width:100%;height:auto;border-radius:.75rem}
+.about figcaption{margin-top:.5rem;font-size:.9375rem}
 .about .links{margin-top:3rem;font-size:1.0625rem}
 .photos figure:only-child img{width:auto;max-width:100%;max-height:75vh}
