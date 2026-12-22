@@ -23,6 +23,10 @@ You never edit this list. Each build picks the six newest items from publication
 
 Add a diary entry with a future date, such as `date: "2027-03-10"` and, for several days, `end: "2027-03-12"`. It appears under “Where I’ll be” on the home page and in the diary. Once it is over, the nightly build moves it to the diary’s past entries and to “Latest”. The section is hidden when nothing is planned. GitHub pauses nightly builds after 60 days without changes to the repository; any new change, or the Enable button under Actions, restarts them.
 
+## The map
+
+The home page map fills itself from the diary: add `place: vienna` to an entry. Place names and coordinates are in `src/_data/places.yaml`. A ring marks places still ahead, a full dot the rest.
+
 ## Photos in the diary
 
 1. Put JPG, PNG or WebP files in `src/photos/`.

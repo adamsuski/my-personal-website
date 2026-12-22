@@ -41,3 +41,18 @@ for (const row of document.querySelectorAll(".opens")) {
 const fromHash = () => openEntry(location.hash.slice(1));
 addEventListener("hashchange", fromHash);
 fromHash();
+
+// The home page map: a click on a dot or a name shows what happened there.
+const map = document.querySelector(".map");
+if (map) {
+  const show = (id) => {
+    for (const x of map.querySelectorAll(".dot")) x.classList.toggle("on", x.dataset.place === id);
+    for (const x of map.querySelectorAll(".names button")) x.setAttribute("aria-pressed", x.dataset.place === id);
+    for (const x of map.querySelectorAll(".place")) x.hidden = x.id !== `place-${id}`;
+  };
+  map.addEventListener("click", (e) => {
+    const x = e.target.closest("[data-place]");
+    if (x) show(x.dataset.place);
+  });
+  show(map.querySelector(".names button").dataset.place);
+}
