@@ -18,12 +18,8 @@ permalink: "{{ L.dir }}expertise.html"
   </ul>
 </section>
 <section>
-  <h2>{{ s.stepsheading }}</h2>
-  <ol class="grid steps">
-    {%- for x in s.steps %}
-    <li><h3>{{ x.title }}</h3><p>{{ x.text }}</p></li>
-    {%- endfor %}
-  </ol>
+  <h2>{{ s.howheading }}</h2>
+  <p class="how">{{ s.howtext }}</p>
 </section>
 <section>
   <h2>{{ s.toolsheading }}</h2>

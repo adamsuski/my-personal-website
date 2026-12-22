@@ -33,12 +33,8 @@ en:
       links:
         - {label: Report on electric mobility, url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
         - {label: Talks, url: diary.html}
-  stepsheading: How I work
-  steps:
-    - {title: Start with the decision, text: "We agree what you need to decide, what data exists and how precise the answer has to be."}
-    - {title: Build the model, text: "I choose the simplest method that answers the question, write the code and check it against known results."}
-    - {title: Test the options, text: "Scenarios and sensitivity runs show which conclusions hold and which depend on one assumption."}
-    - {title: Hand it over, text: "You get the findings in plain language, along with the code and documentation if you want to keep using the model."}
+  howheading: How I work
+  howtext: "I use economic models to turn the most pressing questions in energy into quantitative conclusions. Each one comes with a plain explanation of what drives it and how far it holds."
   toolsheading: Technical skills
   tools:
     - {title: Programming, text: "Python, Julia, GAMS, GAMSPy and MATLAB, with Linopy and Gurobi for optimization"}
@@ -106,12 +102,8 @@ pl:
       links:
         - {label: Raport o elektromobilności, url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
         - {label: Wystąpienia, url: diary.html}
-  stepsheading: Jak pracuję
-  steps:
-    - {title: Zaczynam od decyzji, text: "Ustalamy, co trzeba rozstrzygnąć, jakimi danymi dysponujemy i jak dokładna musi być odpowiedź."}
-    - {title: Buduję model, text: "Wybieram najprostszą metodę, która da wiarygodną odpowiedź, piszę kod i sprawdzam go na przykładach o znanym wyniku."}
-    - {title: Porównuję warianty, text: "Scenariusze i analiza wrażliwości pokazują, które wnioski są solidne, a które zależą od pojedynczego założenia."}
-    - {title: Przekazuję wyniki, text: "Dostajesz wnioski napisane prostym językiem, a jeśli chcesz dalej używać modelu, także kod i dokumentację."}
+  howheading: Jak pracuję
+  howtext: "Używam modeli ekonomicznych, żeby na najpilniejsze pytania w energetyce odpowiadać konkretnymi liczbami. Prostym językiem wyjaśniam, skąd się biorą i na ile można na nich polegać."
   toolsheading: Umiejętności techniczne
   tools:
     - {title: Programowanie, text: "Python, Julia, GAMS, GAMSPy i MATLAB, a do optymalizacji Linopy i Gurobi"}
