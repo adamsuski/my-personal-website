@@ -1,0 +1,43 @@
+# The About page, in both languages. When you change one, change the other.
+en:
+  lead: "I grew up in the middle of a national park in Poland. It gave me a strong environmental conscience, and that still drives what I do every day."
+  sections:
+    - text:
+        - "Most of my work comes back to one question: how do we design electricity markets, and the rules around them, so that power is secure, affordable and clean?"
+    - heading: How I got here
+      text:
+        - "I started with power engineering in Kraków. At the Technical University of Denmark I added optimization and energy economics. Then I spent several years at the World Bank, working with governments and regulators on market reform. Georgia, India and Ukraine showed me how differently reform unfolds from one place to the next."
+        - "Today I do research at Imperial College London. Engineering, economics and policy each gave me a different way of looking at the same problem, and I try to keep all three in view."
+    - heading: What is on my mind now
+      text:
+        - "A net-zero power system needs ways to store energy for many hours or days, and today’s markets were not built with that in mind. So I ask whether the market alone will pay for that storage, what Britain’s cap-and-floor scheme will do in practice, and what keeps owners running their storage well once their revenues are guaranteed."
+        - "These are questions regulators face right now."
+    - heading: Working with others
+      text:
+        - "Research tends to pull us into ever narrower topics. I try to push the other way and find out how my work connects with what others do. Research visits to Cornell, Melbourne and Santiago all grew into collaborations that continue."
+        - "Together with my co-authors I have presented this research more than 30 times, including seminars at MIT, Johns Hopkins, Mines Paris and the University of Graz. We also discuss our findings with people who work on policy and in industry, to check that they hold up in practice."
+        - "At conferences I like to connect people with each other, not only with me. If you think I should meet someone, or the other way round, write to me."
+    - heading: Beyond research
+      text:
+        - "I have worked with youth climate organisations for several years and represented young people at the UN climate conference and the Student Energy Summit. At DTU I founded the Student Energy chapter. I have also supervised and mentored students at Imperial and at the World Bank."
+pl:
+  lead: "Dzieciństwo w samym środku parku narodowego w Polsce dało mi silną wrażliwość na przyrodę. To ona do dziś napędza moją codzienną pracę."
+  sections:
+    - text:
+        - "Większość mojej pracy wraca do jednego pytania: jak projektować rynki energii i ich zasady, żeby prąd był pewny, przystępny cenowo i czysty?"
+    - heading: Moja droga
+      text:
+        - "Na początku była energetyka w Krakowie. Duński Uniwersytet Techniczny dołożył do tego optymalizację i ekonomię energii. Potem przyszło kilka lat w Banku Światowym i praca z rządami oraz regulatorami nad reformami rynku. Gruzja, Indie i Ukraina to dla mnie lekcja, jak różnie przebiegają reformy w różnych miejscach."
+        - "Dziś prowadzę badania w Imperial College London. Inżynieria, ekonomia i polityka publiczna to trzy różne spojrzenia na ten sam problem i staram się nie tracić z oczu żadnego z nich."
+    - heading: Nad czym teraz myślę
+      text:
+        - "System zeroemisyjny potrzebuje magazynów, które przechowają energię przez wiele godzin albo dni, a dzisiejsze rynki nie powstawały z myślą o nich. Pytam więc, czy sam rynek za takie magazyny zapłaci, co w praktyce da brytyjski mechanizm cap-and-floor i co skłoni właścicieli do dobrego prowadzenia magazynu, gdy przychody są już gwarantowane."
+        - "Z tymi pytaniami regulatorzy mierzą się właśnie teraz."
+    - heading: Współpraca
+      text:
+        - "Badania wciągają nas w coraz węższe tematy. Próbuję iść w drugą stronę i szukać, jak moja praca łączy się z tym, co robią inni. Wyjazdy badawcze do Cornell, Melbourne i Santiago przerodziły się we współpracę, która trwa do dziś."
+        - "Razem ze współautorami mamy za sobą ponad 30 prezentacji tych badań, w tym seminaria na MIT, Johns Hopkins, Mines Paris i Uniwersytecie w Grazu. Rozmawiamy o wynikach także z osobami z administracji i branży, żeby sprawdzić, czy bronią się w praktyce."
+        - "Na konferencjach lubię poznawać ludzi ze sobą nawzajem, nie tylko ze mną. Jeśli myślisz, że warto mnie z kimś poznać, albo odwrotnie, napisz."
+    - heading: Poza badaniami
+      text:
+        - "Od kilku lat działam w młodzieżowych organizacjach klimatycznych, także jako głos młodych na konferencji klimatycznej ONZ i Student Energy Summit. Na DTU powstał z mojej inicjatywy oddział Student Energy. Do tego dochodzi opieka naukowa i mentoring studentów w Imperial i w Banku Światowym."

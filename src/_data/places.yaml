@@ -21,5 +21,5 @@ denver: {name: Denver, at: [39.74, -104.99], also: [{date: "2022", type: Event, 
 glasgow: {name: Glasgow, at: [55.86, -4.25]}
 krakow: {name: Kraków, at: [50.06, 19.94], also: [{date: "2015", to: "2019", type: Study, title: "Bachelor’s at Cracow University of Technology", title_pl: "Studia inżynierskie na Politechnice Krakowskiej"}]}
 # Two cities in one dot: they sit almost on top of each other on a world map. No dates or details from Adam yet.
-washington: {name: Washington DC and Baltimore, name_pl: Waszyngton i Baltimore, at: [39.05, -76.9], also: [{title: "World Bank", title_pl: "Bank Światowy"}, {title: "Johns Hopkins University", url: ""}]}
+washington: {name: Washington DC and Baltimore, name_pl: Waszyngton i Baltimore, at: [39.05, -76.9], also: [{title: "World Bank", title_pl: "Bank Światowy"}, {title: "Seminar at Johns Hopkins University", title_pl: "Seminarium na Johns Hopkins University", url: ""}]}
 florence: {name: Florence, name_pl: Florencja, at: [43.77, 11.26], also: []}

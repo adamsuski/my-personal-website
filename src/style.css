@@ -114,7 +114,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;
 @media (max-width:640px){
   .top{padding:.75rem 0}
   .lang{width:auto}
-  .top nav{gap:0 1rem;font-size:.9375rem;width:100%;order:3;margin:0;flex-wrap:wrap}
+  .top nav{gap:0 clamp(.5rem,3vw,1rem);font-size:clamp(.8125rem,3.7vw,.9375rem);width:100%;order:3;margin:0;flex-wrap:wrap}
   .hero,.grid{grid-template-columns:minmax(0,1fr)}
   .grid{gap:2.25rem}
   .hero img{aspect-ratio:1;object-fit:cover;object-position:50% 20%}
@@ -173,3 +173,9 @@ dialog form button:focus-visible{border-radius:50%}
 .views g{outline:none}
 .dot:focus-visible circle:first-child{fill:var(--accent);fill-opacity:.25}
 .worked:focus-visible :is(path,circle){stroke:var(--accent);stroke-width:1.5}
+
+.about{max-width:42rem;margin-top:1.75rem}
+.about p{margin-top:1.125rem;font-size:1.125rem;text-wrap:pretty}
+.about .lead{font-size:clamp(1.25rem,1.1rem + .8vw,1.5rem);line-height:1.45;letter-spacing:-.01em}
+.about h2{margin-top:3rem}
+.about .links{margin-top:3rem;font-size:1.0625rem}

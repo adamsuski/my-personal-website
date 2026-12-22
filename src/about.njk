@@ -1,0 +1,20 @@
+---
+layout: base.njk
+nav: about
+file: about.html
+pagination: {data: langs, size: 1, alias: L}
+permalink: "{{ L.dir }}about.html"
+---
+{% set t = ui[code] %}
+{% set a = aboutme[code] %}
+<h1>{{ t[nav] }}</h1>
+<div class="about">
+  <p class="lead">{{ a.lead }}</p>
+  {%- for s in a.sections %}
+  {% if s.heading %}<h2>{{ s.heading }}</h2>{% endif %}
+  {%- for p in s.text %}
+  <p>{{ p }}</p>
+  {%- endfor %}
+  {%- endfor %}
+  <p class="links"><a href="cv.html">{{ t.cv }}</a> <a href="index.html#expertise">{{ t.expertise }}</a> <a href="diary.html">{{ t.diary }}</a></p>
+</div>

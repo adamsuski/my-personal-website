@@ -17,7 +17,7 @@
 <header class="top">
   <a class="name" href="{{ here }}index.html">Adam Suski</a>
   <nav aria-label="{{ t.menu }}">
-    {%- for n in ["publications","projects","blog","diary","cv"] %}
+    {%- for n in ["about","publications","projects","blog","diary","cv"] %}
     <a href="{{ here }}{{ n }}.html"{% if nav == n %} aria-current="page"{% endif %}>{{ t[n] }}</a>
     {%- endfor %}
   </nav>

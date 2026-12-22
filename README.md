@@ -7,6 +7,7 @@ Built with [Eleventy](https://www.11ty.dev/). Text lives in simple files, so you
 | Expertise | `src/_data/expertise.yaml` |
 | CV | `src/_data/cv.yaml` (publications come from their own file) |
 | Publications, projects | `src/_data/publications.yaml`, `src/_data/projects.yaml` |
+| About me | `src/_data/aboutme.yaml` |
 | Diary (talks, visits, awards, events) | `src/_data/diary.yaml` |
 | Blog posts and notes | add a `.md` file in `src/blog/` |
 | Look | `src/style.css` |

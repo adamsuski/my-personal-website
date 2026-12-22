@@ -59,7 +59,7 @@ if (map) {
   const pick = (e, reach) => {
     const svg = e.target.closest(".views > svg");
     if (!svg) return;
-    let best, far = reach;
+    let best, far = e.target.closest(".worked") ? Math.min(reach, 12) : reach;
     for (const d of dots) {
       if (d.ownerSVGElement !== svg) continue;
       const [x, y] = middle(d);
@@ -68,7 +68,7 @@ if (map) {
     }
     if (best) return best;
     // Small countries are hard to hit, above all with a finger, so look a little around the pointer too.
-    for (const r of [0, reach / 3, reach * 0.7]) {
+    for (const r of [0, 2, 4, reach / 3, reach * 0.7]) {
       for (let a = 0; a < 8; a++) {
         const c = document.elementFromPoint(e.clientX + r * Math.cos(a * Math.PI / 4), e.clientY + r * Math.sin(a * Math.PI / 4))?.closest(".worked");
         if (c) return c;
