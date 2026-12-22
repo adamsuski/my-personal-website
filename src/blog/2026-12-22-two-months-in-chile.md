@@ -1,9 +1,9 @@
 ---
-title: "Three months in Santiago"
+title: "Two months in Chile"
 date: 2026-12-22
 lang: en
-summary: "My research exchange in Chile, from storage markets to volcanoes."
-pair: trzy-miesiace-w-santiago
+summary: "My research exchange in Santiago, from storage markets to volcanoes."
+pair: dwa-miesiace-w-chile
 photos:
   - file: /photos/blog/2026-chile-guanacos.jpg
     caption: "Guanacos in the Atacama"

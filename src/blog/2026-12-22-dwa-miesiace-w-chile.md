@@ -1,9 +1,9 @@
 ---
-title: "Trzy miesiące w Santiago"
+title: "Dwa miesiące w Chile"
 date: 2026-12-22
 lang: pl
-summary: "Wymiana badawcza w Chile, od rynków magazynowania po wulkany."
-pair: three-months-in-santiago
+summary: "Wymiana badawcza w Santiago, od rynków magazynowania po wulkany."
+pair: two-months-in-chile
 photos:
   - file: /photos/blog/2026-chile-guanacos.jpg
     caption: "Gwanako na Atakamie"
