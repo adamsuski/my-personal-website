@@ -253,3 +253,9 @@ dialog form button:focus-visible{border-radius:50%}
 .sign:hover .go{transform:translateX(.375rem)}
 @media (max-width:640px){.sign{padding-right:1.75rem;padding-bottom:1.75rem;min-height:25rem;align-content:start}.arcs{height:46%}.go{position:absolute;left:1.75rem;bottom:1.75rem}}
 @media (prefers-reduced-motion:reduce){.arcs,.go{transition:none}}
+
+/* The statement that opens Expertise */
+.support{margin-top:1.25rem;max-width:26em;font-size:clamp(1.625rem,3.7vw,2.625rem);font-weight:500;line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+.support b{font-weight:inherit;color:var(--orange)}
+.support+.grid{margin-top:3.5rem}
+.support+.intro{margin-top:1.75rem}

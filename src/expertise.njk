@@ -8,6 +8,7 @@ permalink: "{{ L.dir }}expertise.html"
 {% set t = ui[code] %}
 {% set s = services[code] %}
 <h1>{{ t[nav] }}</h1>
+<p class="support">{{ t.support | safe }}</p>
 <p class="intro wide">{{ s.lead }}</p>
 <section>
   <h2>{{ s.offerheading }}</h2>
