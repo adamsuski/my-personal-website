@@ -245,5 +245,3 @@ dialog form button:focus-visible{border-radius:50%}
 .horizon{padding-bottom:26px;background:linear-gradient(var(--sea) 0 7px,#0000 0 12px,var(--sky) 0 17px,#0000 0 22px,var(--tint) 0 25px,#0000 0) bottom/100% 26px no-repeat}
 .horizon svg{display:block;margin:0 clamp(1rem,6vw,4rem) 0 auto}
 .horizon+footer{border:0}
-.o{fill:var(--orange)}
-.cut{fill:var(--bg)}

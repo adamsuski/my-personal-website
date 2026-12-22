@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { createHash } from "node:crypto";
 import yaml from "js-yaml";
 import sharp from "sharp";
 import { views } from "./map.js";
@@ -74,6 +75,8 @@ export default function (cfg) {
   cfg.addFilter("entryId", entryId);
   // Shows the Imperial logo in place of the linked name. Screen readers still hear the name.
   cfg.addFilter("logo", (html, path) => String(html).replace(/>Imperial College London<\/a>/g, ` class="logo"><svg viewBox="0 0 727 80" role="img" aria-label="Imperial College London"><path d="${path}"/></svg></a>`));
+  // Adds a version to the address of a style or script file, so that browsers never pair a new page with an old file.
+  cfg.addFilter("fresh", (file) => `${file}?v=${createHash("md5").update(fs.readFileSync(`src/${file}`)).digest("hex").slice(0, 8)}`);
   // Links to a publication get a preview: its title page if src/covers has one, otherwise a card with its details.
   let papers;
   cfg.on("eleventy.before", async () => {

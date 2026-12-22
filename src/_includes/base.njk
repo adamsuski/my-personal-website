@@ -9,9 +9,9 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{{ root }}fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ root }}style.css">
-<script src="{{ root }}filter.js" defer></script>
-<script src="{{ root }}preview.js" defer></script>
+<link rel="stylesheet" href="{{ root }}{{ "style.css" | fresh }}">
+<script src="{{ root }}{{ "filter.js" | fresh }}" defer></script>
+<script src="{{ root }}{{ "preview.js" | fresh }}" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">{{ t.skip }}</a>
@@ -31,7 +31,7 @@
 <main id="content">
 {{ content | safe }}
 </main>
-<div class="horizon" aria-hidden="true"><svg viewBox="0 0 120 60" width="120" height="60"><path class="o" d="M0 60a60 60 0 0 1 120 0z"/><path class="cut" d="M0 30h120v1.5H0zM0 41h120v3H0zM0 52h120v4H0z"/></svg></div>
+<div class="horizon" aria-hidden="true"><svg viewBox="0 0 120 60" width="120" height="60"><path fill="#ff4f00" d="M0 60a60 60 0 0 1 120 0z"/><path style="fill:var(--bg)" d="M0 30h120v1.5H0zM0 41h120v3H0zM0 52h120v4H0z"/></svg></div>
 <footer id="contact">
   <p>{{ t.footer }}</p>
   <p class="links"><a href="mailto:a.suski23@imperial.ac.uk">a.suski23@imperial.ac.uk</a> <a href="https://www.linkedin.com/in/adam-suski/">LinkedIn</a> <a href="https://scholar.google.com/citations?user=0jt5X6cAAAAJ&amp;hl=en">Google Scholar</a></p>
