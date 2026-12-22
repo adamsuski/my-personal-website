@@ -29,8 +29,8 @@ h3,h4{font-size:1.0625rem;line-height:1.45;text-wrap:pretty}
 
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 2rem;padding:1.25rem 0}
 .top a{text-decoration:none;padding:.625rem 0}
-.name{font-weight:500;font-size:1.625rem;line-height:1.2;letter-spacing:-.02em;white-space:nowrap}
-.name::before{content:"";display:inline-block;width:.625rem;height:.625rem;border-radius:50%;background:var(--orange);margin-right:.5rem}
+.name{font-weight:500;font-size:2.25rem;line-height:1.2;letter-spacing:-.02em;white-space:nowrap}
+.name::before{content:"";display:inline-block;width:.8125rem;height:.8125rem;border-radius:50%;background:var(--orange);margin-right:.625rem}
 ::selection{background:var(--orange);color:#16181a}
 nav{display:flex;gap:1.75rem}
 .top nav{margin-left:auto}
@@ -218,4 +218,4 @@ dialog form button:focus-visible{border-radius:50%}
 @media (max-width:640px){.pair,.steps,.facts>li{grid-template-columns:minmax(0,1fr)}.facts>li>:nth-child(2){grid-row:auto}}
 .intro+section{margin-top:clamp(3rem,7vw,5rem)}
 @media (min-width:641px) and (max-width:820px){.top{column-gap:1rem}.top nav{gap:1rem;font-size:.9375rem}}
-@media(min-width:641px) and (max-width:900px){.name{font-size:1.125rem}.name::before{width:.5rem;height:.5rem;margin-right:.375rem}}
+@media(max-width:1000px){.name{font-size:1.875rem}}
