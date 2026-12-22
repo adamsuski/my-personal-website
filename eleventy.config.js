@@ -87,11 +87,9 @@ export default function (cfg) {
     if (unknown) throw new Error(`The diary uses the place "${unknown.place}", but src/_data/places.yaml does not have it.`);
     return Object.entries(places).map(([id, p]) => {
       const entries = diary.filter((d) => d.place === id);
-      // A place with a research visit shows only the visit: its dates and name.
-      const visits = entries.filter((d) => d.type === "Research visit");
-      const events = [...(visits.length ? visits : entries).map((d) => ({ ...d, url: `diary.html#${entryId(d)}` })), ...(p.also || []).map((d) => ({ url: "cv.html", ...d }))]
+      const events = [...entries.map((d) => ({ ...d, ...(d.map && { title: d.map, title_pl: d.map_pl }), url: `diary.html#${entryId(d)}` })), ...(p.also || []).map((d) => ({ url: "cv.html", ...d }))]
         .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
-      return { ...p, id, events, visit: visits.length > 0, next: entries.some(isAhead), dots: views.map((v) => ({ v, view: v.id, xy: v.at(p.at) })).filter((d) => inside(d.v, d.xy)) };
+      return { ...p, id, events, next: entries.some(isAhead), dots: views.map((v) => ({ v, view: v.id, xy: v.at(p.at) })).filter((d) => inside(d.v, d.xy)) };
     }).filter((p) => p.also || p.events.length).sort((a, b) => newest(b).localeCompare(newest(a)));
   });
   cfg.addFilter("past", (items) => items.filter((d) => !isAhead(d)));
