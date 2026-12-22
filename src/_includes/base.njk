@@ -1,0 +1,39 @@
+{% set t = ui[code] %}<!DOCTYPE html>
+<html lang="{{ code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ (title or t[nav]) + " | " if title or nav }}Adam Suski</title>
+<meta name="description" content="{{ description or t.description }}">
+<!-- Remove the next line when the site is ready to appear in Google. -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
+<link rel="preload" href="{{ root }}fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ root }}fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}style.css">
+<script src="{{ root }}filter.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">{{ t.skip }}</a>
+<header class="top">
+  <a class="name" href="{{ here }}index.html">Adam Suski</a>
+  <nav aria-label="{{ t.menu }}">
+    {%- for n in ["publications","projects","blog","diary","cv"] %}
+    <a href="{{ here }}{{ n }}.html"{% if nav == n %} aria-current="page"{% endif %}>{{ t[n] }}</a>
+    {%- endfor %}
+  </nav>
+  <p class="lang">
+    {%- for c in ["en", "pl"] %}
+    {% if c == code %}<span aria-current="true">{{ c | upper }}</span>{% else %}<a href="{{ other }}" lang="{{ c }}" hreflang="{{ c }}" aria-label="{{ t.switch }}">{{ c | upper }}</a>{% endif %}
+    {%- endfor %}
+  </p>
+</header>
+<main id="content">
+{{ content | safe }}
+</main>
+<footer id="contact">
+  <p>{{ t.footer }}</p>
+  <p class="links"><a href="https://www.linkedin.com/in/adam-suski/">LinkedIn</a> <a href="https://scholar.google.com/citations?user=0jt5X6cAAAAJ&amp;hl=en">Google Scholar</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,104 @@
+# Polish version of cv.yaml. When you change one, change the other.
+- heading: Wykształcenie
+  items:
+    - dates: 2024 – present
+      title: "Doktorat, Electrical and Electronic Engineering, Imperial College London"
+      points:
+        - "Rozprawa: „Net-zero electricity market designs for long-duration energy storage”"
+        - "Opieka naukowa: dr Elina Spyrou i prof. Richard Green"
+        - "Afiliacje: Grantham Institute, Energy Futures Lab i Electric Power Innovation for a Carbon-free Society (EPICS) Center"
+    - dates: 2019 – 2022
+      title: "Studia magisterskie, Sustainable Energy Engineering, Duński Uniwersytet Techniczny (DTU)"
+      points:
+        - "Specjalizacja: analiza systemów energetycznych"
+        - "Praca we współpracy z Bankiem Światowym: „Game-theoretic analysis of the Ukraine day-ahead electricity market”, opieka: Deb Chattopadhyay i Jalal Kazempour"
+        - "Średnia 11,75/12,00, odpowiednik First Class. EIT Climate-KIC Master School Label"
+    - dates: 2015 – 2019
+      title: "Studia inżynierskie, energetyka, Politechnika Krakowska"
+      points:
+        - "Specjalizacja: energetyka odnawialna"
+        - "Praca we współpracy z Polską Akademią Nauk: „Optimization of hybrid energy systems using linear programming approach”"
+        - "Średnia 4,71/5,00, odpowiednik First Class. Dyplom z wyróżnieniem"
+- heading: Wyjazdy badawcze
+  items:
+    - dates: Jul – Sep 2026
+      title: "Pontificia Universidad Católica de Chile i Universidad Adolfo Ibáñez"
+      text: "Na zaproszenie prof. Enzo Saumy i prof. Rodrigo Moreno. Pokusa nadużycia w pracy magazynów energii oraz odporność systemu z długoterminowym magazynowaniem."
+    - dates: Nov – Dec 2025
+      title: "Uniwersytet w Melbourne, Energy Institute"
+      text: "Na zaproszenie prof. Pierluigiego Mancarelli. Praca magazynów energii w kontekście wystarczalności zasobów."
+    - dates: May – Aug 2025
+      title: "Uniwersytet Cornella, School of Civil and Environmental Engineering"
+      text: "Na zaproszenie prof. Jacoba Maysa. Kontrakty i niekompletność rynków przy długoterminowym magazynowaniu energii."
+- heading: Doświadczenie
+  items:
+    - dates: Feb 2021 – Jun 2024
+      title: "Konsulting, zespół planowania systemów i rynków energii, Bank Światowy (ESMAP)"
+      points:
+        - "Rozwój modelu Electricity Planning Model do długoterminowego planowania i jego zastosowanie w analizach dla kilku krajów"
+        - "Prowadzenie analiz reform rynku energii w gospodarkach wschodzących metodami równowagi"
+        - "Budowa narzędzi optymalizacyjnych do analizy kosztów osieroconych, samochodów elektrycznych i opłacalności magazynów wodnych"
+        - "8 recenzowanych artykułów, 3 wystąpienia konferencyjne, 3 wpisy na blogu i wkład w 4 duże raporty Banku Światowego"
+    - dates: Sep 2020 – Jan 2021
+      title: "Asystentura badawcza i dydaktyczna, Energy Economics and Regulation Group, DTU Management"
+      points:
+        - "Wsparcie projektu FlexSUS, narzędzia do planowania energetycznego w duńskich gminach"
+        - "Prowadzenie ćwiczeń i ocena prac na kursie ekonomii energii dla 160 osób"
+    - dates: Feb – Aug 2020
+      title: "Wsparcie projektów, zespół analiz energetycznych, HOFOR, Kopenhaga"
+      points:
+        - "Budowa i wdrożenie modelu optymalizacyjnego połączonych systemów ciepłowniczego i elektroenergetycznego Kopenhagi"
+        - "Ocena ekonomicznej, technicznej i środowiskowej wykonalności planowanych inwestycji"
+    - dates: May 2018 – Sep 2019
+      title: "Asystentura badawcza, zespół ekonomii energii, Polska Akademia Nauk"
+      points:
+        - "Budowa modeli optymalizacyjnych do doboru wielkości i harmonogramu pracy systemów energetycznych w Polsce i krajach rozwijających się"
+        - "Opracowanie metod analizy hybrydowych systemów energetycznych i studia przypadków z Ekwadoru"
+- heading: Nagrody
+  items:
+    - {dates: "2026", title: "Pierwsze miejsce w studenckiej sesji posterowej, światowa konferencja IAEE, Santiago"}
+    - {dates: "2025", title: "Pierwsza nagroda w konkursie posterów doktoranckich, IEEE PES General Meeting, Austin"}
+    - {dates: "2025", title: "Grant Imperial Global Fellows na wyjazd do Uniwersytetu Cornella"}
+    - {dates: "2023", title: "Stypendium doktoranckie Taylor Scholarship, Imperial College London"}
+    - {dates: "2022", title: "EIT Climate-KIC Master School Label, Duński Uniwersytet Techniczny"}
+    - {dates: "2020", title: "Drugie miejsce, Nordic Energy Challenge: „Flexibility in the Nordics”"}
+    - {dates: "2019", title: "Pierwsze miejsce w sesji studenckiej, polska konferencja IAEE"}
+    - {dates: 2016 – 2018, title: "Stypendium Prezydenta dla najlepszych studentów, Politechnika Krakowska"}
+- heading: Publikacje
+  publications: true
+- heading: Konferencje
+  items:
+    - {dates: "2026", title: "Konferencja IFORS, Wiedeń", text: "Wystąpienie: Incomplete Risk Markets, Contract Design, and Long-duration Energy Storage Investment in Electricity Markets"}
+    - {dates: "2026", title: "Konferencja IAEE, Santiago", text: "Wystąpienie: Credit Risk and Settlement Frequency in Electricity Markets Hedging Contracts: The Case of Long-Duration Energy Storage"}
+    - {dates: "2026", title: "International Conference on the European Energy Market (EEM), Trondheim", text: "Wystąpienie: Comparing Contract-Based Support Mechanisms for Long-Duration Energy Storage"}
+    - {dates: "2026", title: "UK Energy Storage Conference (UKES), Edynburg", text: "Wystąpienie: Contract Design for Long-Duration Energy Storage: Implications of Cap-and-Floor Schemes on Investment and Market Dynamics"}
+    - {dates: "2025", title: "MEI Symposium, Uniwersytet w Melbourne", text: "Wystąpienie: Reforming electricity markets for long-duration energy storage", url: "https://energy.unimelb.edu.au/__data/assets/pdf_file/0008/5418989/MEI-Symposium-25_short-program.pdf"}
+    - {dates: "2025", title: "IEEE PES General Meeting, Austin", text: "Poster: The missing money problem for long-duration energy storage"}
+    - {dates: "2024", title: "Young Energy Economists and Engineers Seminar (YEEES), Uniwersytet w Durham", text: "Wystąpienie: Market-oriented analysis of pumped hydro, storage hydro, and battery storage options: An Indian case study"}
+    - {dates: "2024", title: "DTU PES Summer School", text: "Poster: Market mechanisms for long-duration energy storage"}
+    - {dates: "2023", title: "IEEE PES General Meeting, Orlando", text: "Poster: A Cournot modeling framework to test alternative market design options for decarbonization"}
+    - {dates: "2023", title: "International Energy Workshop i ETSAP Workshop, Denver", text: "Wystąpienie: Long-term decarbonization pathways in emerging economies: Insights from 12 modeling case studies"}
+    - {dates: "2022", title: "IEEE PES General Meeting, Denver", text: "Poster: A game-theoretic analysis of the Ukraine day-ahead electricity market"}
+    - {dates: "2022", title: "Scenarios Forum, IIASA, Wiedeń", text: "Poster: Power system expansion planning in the presence of uncertainty and climate change: The case study of Ecuador", url: "https://scenariosforum.org/wp-content/uploads/sites/3/2022/06/SF22_Agenda.pdf"}
+- heading: Szkoły i popularyzacja
+  items:
+    - {dates: Nov 2025, title: "Seminar for the Next Generation of Researchers in Power Systems", text: "Udział w gronie 25 wybranych osób, Uniwersytet w Melbourne."}
+    - {dates: "2024", title: "FSR Loyola Autumn Research School"}
+    - {dates: Nov 2023, title: "Student Energy Summit 2023, Abu Zabi", text: "Udział w szczycie oraz w pierwszym dniu konferencji klimatycznej ONZ w Dubaju."}
+    - {dates: Jun 2023, title: "Blog Banku Światowego: Solutions to mitigate the impacts of e-mobility on power systems in developing countries", url: "https://blogs.worldbank.org/energy/solutions-mitigate-impacts-e-mobility-power-systems-developing-countries"}
+    - {dates: Nov 2022, title: "Blog Banku Światowego: Could better designed electricity markets help drive decarbonization?", url: "https://blogs.worldbank.org/developmenttalk/could-better-designed-electricity-markets-help-drive-decarbonization"}
+    - {dates: Oct 2021, title: "COP26, Glasgow", text: "Spotkanie grupy młodych delegatów z przewodniczącym Zgromadzenia Ogólnego ONZ, Abdullą Shahidem."}
+    - {dates: Oct 2021, title: "Energize: 1 Day Student Energy Summit, online", text: "Wystąpienie o wpływie samochodów elektrycznych na systemy elektroenergetyczne w krajach rozwijających się."}
+    - {dates: "2020", title: "MIT EnergyHack", text: "36-godzinny hackathon o emisjach gospodarstwa domowego na Florydzie, zadanie firmy NextEra."}
+    - {dates: Jul – Aug 2020, title: "EIT Climate-KIC Journey", text: "Czterotygodniowy program o działaniach na rzecz klimatu i innowacjach. Projekt zespołowy o finansowaniu elektryfikacji obszarów wiejskich."}
+    - {dates: Jul 2019, title: "Student Energy Summit 2019, Imperial College London", text: "Wystąpienie: Exploring the potential of hybrid energy system in rural areas: The case study of Ecuador"}
+- heading: Działalność organizacyjna
+  items:
+    - {dates: Dec 2018 – Jun 2020, title: "Założenie i kierowanie Student Energy Chapter, DTU", text: "Organizacja łącząca osoby zainteresowane zrównoważonym rozwojem. Wydarzenia takie jak Energy Access Event."}
+    - {dates: Jun 2018 – Nov 2019, title: "Współkierowanie studencką sekcją Polskiego Stowarzyszenia Ekonomiki Energetyki", text: "Założenie i prowadzenie polskiej sekcji studenckiej IAEE, funkcja wiceprezesa."}
+- heading: Umiejętności
+  items:
+    - {dates: Programy, text: "Python, Julia, MATLAB, GAMS, GAMSPy, Linopy, Gurobi, LaTeX"}
+    - {dates: Optymalizacja, text: "Liniowa, całkowitoliczbowa mieszana, stochastyczna, wypukła i dwupoziomowa, metody dekompozycji, algorytmy ADMM i Gaussa-Seidla"}
+    - {dates: Modelowanie, text: "Modele równowagi i teorii gier, rozbudowa mocy, rynki energii, ryzyko"}
+    - {dates: Analiza, text: "Techniczno-ekonomiczna, kosztów i korzyści, inwestycyjna, regulacyjna i rynkowa, analiza i wizualizacja danych"}

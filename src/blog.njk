@@ -1,0 +1,18 @@
+---
+layout: base.njk
+nav: blog
+file: blog.html
+pagination: {data: langs, size: 1, alias: L}
+permalink: "{{ L.dir }}blog.html"
+---
+{% set t = ui[code] %}
+<h1>{{ t[nav] }}</h1>
+<p class="intro">{{ t.blogintro }}</p>
+<ol class="rows">{% for p in collections.posts %}
+  <li data-type="{{ p.data.type }}">
+    <span class="soft">{{ p.date | when(code) }}</span>
+    <div><h3><a href="{{ p.data.external or (root + p.url.slice(1)) }}">{{ p.data.title }}</a></h3>
+    {% if p.data.where or p.data.summary %}<p class="soft">{{ p.data.where or p.data.summary }}</p>{% endif %}</div>
+    <span class="tag">{{ t.types[p.data.type] or p.data.type }}</span>
+  </li>{% endfor %}
+</ol>

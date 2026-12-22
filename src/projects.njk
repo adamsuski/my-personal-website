@@ -1,0 +1,20 @@
+---
+layout: base.njk
+nav: projects
+file: projects.html
+pagination: {data: langs, size: 1, alias: L}
+permalink: "{{ L.dir }}projects.html"
+---
+{% set t = ui[code] %}
+{% import "parts.njk" as m %}
+<h1>{{ t[nav] }}</h1>
+{{ m.filters(projects, t, code, root) }}
+<ul class="grid two">{% for p in projects %}
+  <li data-type="{{ p.type }}">
+    <p class="meta"><span class="tag">{{ t.types[p.type] or p.type }}</span> <span class="soft">{{ p.dates | dates(code) }}</span></p>
+    <h2>{{ p | tr("title", code) }}</h2>
+    <p>{{ p | tr("text", code) }}</p>
+    <p class="soft">{{ p | tr("place", code) }}</p>
+    {% if p.links %}<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l | tr("label", code) }}</a> {% endfor %}</p>{% endif %}
+  </li>{% endfor %}
+</ul>

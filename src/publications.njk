@@ -1,0 +1,12 @@
+---
+layout: base.njk
+nav: publications
+file: publications.html
+pagination: {data: langs, size: 1, alias: L}
+permalink: "{{ L.dir }}publications.html"
+---
+{% set t = ui[code] %}
+{% import "parts.njk" as m %}
+<h1>{{ t[nav] }}</h1>
+{{ m.filters(publications, t, code, root) }}
+<ol class="rows">{% for p in publications %}{{ m.pub(p, t, code, root) }}{% endfor %}</ol>

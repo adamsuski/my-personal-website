@@ -1,0 +1,82 @@
+# Fixed words on the site, in both languages.
+en:
+  skip: Skip to content
+  menu: Main
+  description: Adam Suski researches net-zero electricity market design at Imperial College London, supporting regulation, policy-making and decision-making.
+  publications: Publications
+  projects: Projects
+  blog: Blog
+  diary: Diary
+  cv: CV
+  switch: Polski
+  headline: I research <span class="nb">net-zero</span> electricity market design to inform regulation, policy and decisions.
+  intro: "I am a researcher at Imperial College London. I build models that support regulation, policy-making and decision-making in electricity markets. Before that I spent three years at the World Bank, planning power systems and testing market reforms in emerging economies."
+  photo: Adam Suski outdoors in a green jacket, with mountains behind
+  expertise: What I can work on
+  contact: Get in touch
+  see: See
+  tools: Tools I use
+  toollist: Python, Julia, GAMS, MATLAB, Linopy and Gurobi
+  latest: Latest
+  allpubs: All publications
+  diaryintro: Talks, visits, awards and events.
+  blogintro: Articles and short notes on electricity markets and energy policy.
+  footer: Working on something related? Get in touch.
+  filter: Filter by type
+  photos: Photos
+  close: Close
+  readmore: Read more
+  all: All
+  types: {}
+  plurals:
+    Working paper: Working papers
+    Journal article: Journal articles
+    Conference paper: Conference papers
+    Report: Reports
+pl:
+  skip: Przejdź do treści
+  menu: Główne
+  description: Adam Suski bada projektowanie zeroemisyjnego rynku energii w Imperial College London, wspierając regulacje, politykę energetyczną i podejmowanie decyzji.
+  publications: Publikacje
+  projects: Projekty
+  blog: Blog
+  diary: Dziennik
+  cv: CV
+  switch: English
+  headline: Badam, jak projektować zeroemisyjny rynek energii, by wspierać regulacje, politykę i decyzje.
+  intro: "Prowadzę badania w Imperial College London. Buduję modele, które wspierają regulacje, tworzenie polityki energetycznej i podejmowanie decyzji na rynku energii. Wcześniej, przez trzy lata pracy dla Banku Światowego, zajmowały mnie planowanie systemów elektroenergetycznych i analiza reform rynku w gospodarkach wschodzących."
+  photo: Adam Suski w zielonej kurtce na tle gór
+  expertise: W czym mogę pomóc
+  contact: Kontakt
+  see: "Zobacz:"
+  tools: Narzędzia
+  toollist: Python, Julia, GAMS, MATLAB, Linopy i Gurobi
+  latest: Aktualności
+  allpubs: Wszystkie publikacje
+  diaryintro: Wystąpienia, wyjazdy badawcze, nagrody i wydarzenia.
+  blogintro: Artykuły i krótkie notatki o rynkach energii i polityce energetycznej.
+  footer: Pracujesz nad czymś podobnym? Napisz do mnie.
+  filter: Filtruj według rodzaju
+  photos: Zdjęcia
+  close: Zamknij
+  readmore: Czytaj więcej
+  all: Wszystkie
+  types:
+    Working paper: Working paper
+    Journal article: Artykuł naukowy
+    Conference paper: Referat konferencyjny
+    Report: Raport
+    Research: Badania
+    Policy: Polityka energetyczna
+    Modelling tool: Narzędzie modelowe
+    Research visit: Wyjazd badawczy
+    Award: Nagroda
+    Talk: Wystąpienie
+    Event: Wydarzenie
+    Article: Artykuł
+    Note: Notatka
+  plurals:
+    Working paper: Working papers
+    Journal article: Artykuły naukowe
+    Conference paper: Referaty konferencyjne
+    Report: Raporty

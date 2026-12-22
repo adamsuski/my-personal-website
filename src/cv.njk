@@ -1,0 +1,28 @@
+---
+layout: base.njk
+nav: cv
+file: cv.html
+pagination: {data: langs, size: 1, alias: L}
+permalink: "{{ L.dir }}cv.html"
+---
+{% set t = ui[code] %}
+<h1>{{ t[nav] }}</h1>
+{% for s in (cv_pl if code == "pl" else cv) %}
+<section class="cv">
+  <h2>{{ s.heading }}</h2>
+  {% if s.publications %}<div>
+    {% for k in publications | kinds %}
+    <h3 class="kind">{{ t.plurals[k.type] or k.type }}</h3>
+    <ol class="rows">{% for p in publications | ofType(k.type) %}
+      <li><span class="soft">{{ p.year }}</span><div><h4>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h4>
+      <p class="soft">{{ p | tr("authors", code) | me | safe }}{{ "" if p.authors.endsWith(".") else "." }} {{ p | tr("venue", code) }}</p></div></li>{% endfor %}
+    </ol>{% endfor %}
+  </div>{% else %}<ol class="rows">{% for i in s.items %}
+    <li><span class="soft">{{ i.dates | dates(code) }}</span><div>
+      {% if i.title %}<h3>{% if i.url %}<a href="{{ i.url }}">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %}</h3>{% endif %}
+      {% if i.text %}<p class="soft">{{ i.text }}</p>{% endif %}
+      {% if i.points %}<ul class="soft">{% for x in i.points %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+    </div></li>{% endfor %}
+  </ol>{% endif %}
+</section>
+{% endfor %}

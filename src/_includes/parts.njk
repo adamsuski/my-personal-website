@@ -1,0 +1,46 @@
+{% macro filters(items, t) %}
+<div class="filters" role="group" aria-label="{{ t.filter }}" hidden>
+  <button type="button" aria-pressed="true" data-type="">{{ t.all }} <span>{{ items.length }}</span></button>
+  {%- for k in items | kinds %}
+  <button type="button" aria-pressed="false" data-type="{{ k.type }}">{{ t.types[k.type] or k.type }} <span>{{ k.count }}</span></button>
+  {%- endfor %}
+</div>
+{% endmacro %}
+{% macro pub(p, t, code) %}
+<li data-type="{{ p.type }}">
+  <span class="soft year">{{ p.year }}</span>
+  <div><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  <p class="soft">{{ p | tr("authors", code) | me | safe }}{{ "" if p.authors.endsWith(".") else "." }} {{ p | tr("venue", code) }}</p>{% if p.summary %}<p class="sum">{{ p | tr("summary", code) }}</p>{% endif %}</div>
+  <span class="tag">{{ t.types[p.type] or p.type }}</span>
+</li>
+{% endmacro %}
+{% macro when(d, code) %}{% if d.until %}{{ (d.date | when(code)).slice(0,3) }} – {{ d.until | dates(code) }} {{ d.date | year }}{% else %}{{ d.date | when(code) }}{% endif %}{% endmacro %}
+{% macro entry(d, t, code, root) %}
+<li data-type="{{ d.type }}">
+  <span class="soft">{{ when(d, code) }}</span>
+  <div><h3>{% if d.url %}<a href="{{ root if d.local }}{{ d.url }}">{{ d | tr("title", code) }}</a>{% else %}{{ d | tr("title", code) }}{% endif %}</h3>
+  {% if d.text %}<p class="soft">{{ d | tr("text", code) }}</p>{% endif %}</div>
+  <span class="tag">{{ t.types[d.type] or d.type }}</span>
+</li>
+{% endmacro %}
+{% macro diaryEntry(d, t, code, root) %}
+{% set id = d | entryId %}
+<li data-type="{{ d.type }}" class="opens">
+  <span class="soft">{{ when(d, code) }}</span>
+  <div><h3><button type="button" data-open="{{ id }}" aria-haspopup="dialog">{{ d | tr("title", code) }}</button></h3>
+  {% if d.text %}<p class="soft">{{ d | tr("text", code) }}</p>{% endif %}
+  {% if d.photos %}<p class="soft">{{ t.photos }}: {{ d.photos.length }}</p>{% endif %}</div>
+  <span class="tag">{{ t.types[d.type] or d.type }}</span>
+  <dialog id="{{ id }}" aria-labelledby="{{ id }}-title">
+    <form method="dialog"><button aria-label="{{ t.close }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.5"/></svg></button></form>
+    <p class="meta"><span class="tag">{{ t.types[d.type] or d.type }}</span> <span class="soft">{{ when(d, code) }}</span></p>
+    <h2 id="{{ id }}-title">{{ d | tr("title", code) }}</h2>
+    {% if d.text %}<p>{{ d | tr("text", code) }}</p>{% endif %}
+    {% if d.more %}<p>{{ d | tr("more", code) }}</p>{% endif %}
+    {% if d.url %}<p class="links"><a href="{{ d.url }}">{{ t.readmore }}</a></p>{% endif %}
+    {% if d.photos %}<div class="photos">{% for p in d.photos %}{% set f = p | photo %}
+      <figure><img src="{{ root }}{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" loading="lazy" alt="{{ p | tr("caption", code) or (d | tr("title", code)) }}">{% if p.caption %}<figcaption class="soft">{{ p | tr("caption", code) }}</figcaption>{% endif %}</figure>{% endfor %}
+    </div>{% endif %}
+  </dialog>
+</li>
+{% endmacro %}

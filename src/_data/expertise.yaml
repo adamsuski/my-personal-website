@@ -1,0 +1,30 @@
+- title: Electricity market design
+  title_pl: "Projektowanie rynku energii"
+  text: Comparing market rules and reforms before they are adopted, including capacity mechanisms and wholesale markets.
+  text_pl: "Porównywanie zasad i reform rynku przed ich wdrożeniem, w tym mechanizmów mocy i rynków hurtowych."
+  proof: {label: Testing alternative market designs, label_pl: "Testowanie projektów rynku", url: "https://ieeexplore.ieee.org/document/10465256"}
+- title: Long-duration energy storage
+  title_pl: "Długoterminowe magazynowanie energii"
+  text: Valuing storage, understanding its business models and designing the support it needs.
+  text_pl: "Wycena magazynów, analiza ich modeli biznesowych i projektowanie potrzebnego wsparcia."
+  proof: {label: The British experience, label_pl: "Doświadczenia brytyjskie", url: "https://link.springer.com/article/10.1007/s40518-026-00287-y"}
+- title: Contracts and risk
+  title_pl: "Kontrakty i ryzyko"
+  text: Hedging contracts and investment under uncertainty when risk markets are incomplete.
+  text_pl: "Kontrakty zabezpieczające i inwestycje w warunkach niepewności, gdy rynki ryzyka są niekompletne."
+  proof: {label: Contracting for storage, label_pl: "Kontrakty dla magazynów", url: "https://arxiv.org/abs/2607.13744"}
+- title: Resource adequacy
+  title_pl: "Wystarczalność zasobów"
+  text: Checking whether a decarbonized system stays reliable and whether the market pays for it.
+  text_pl: "Sprawdzanie, czy zdekarbonizowany system pozostaje niezawodny i czy rynek za to płaci."
+  proof: {label: Missing money and adequacy, label_pl: "Missing money i wystarczalność", url: "https://ieeexplore.ieee.org/document/11316365"}
+- title: Power system planning
+  title_pl: "Planowanie systemów elektroenergetycznych"
+  text: Long-term capacity expansion and decarbonization pathways for countries and utilities.
+  text_pl: "Długoterminowa rozbudowa mocy i ścieżki dekarbonizacji dla krajów i przedsiębiorstw energetycznych."
+  proof: {label: Coal stranded costs, label_pl: "Koszty osierocone węgla", url: "https://www.sciencedirect.com/science/article/pii/S0973082622002022"}
+- title: Optimization and game theory
+  title_pl: "Optymalizacja i teoria gier"
+  text: Building stochastic, bilevel and equilibrium models, from the formulation to working code.
+  text_pl: "Budowa modeli stochastycznych, dwupoziomowych i równowagi, od sformułowania po działający kod."
+  proof: {label: Nash-Cournot storage model, label_pl: "Model Nasha-Cournota z magazynem", url: "https://ieeexplore.ieee.org/document/10196040"}

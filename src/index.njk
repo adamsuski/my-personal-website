@@ -1,0 +1,32 @@
+---
+layout: base.njk
+file: index.html
+pagination: {data: langs, size: 1, alias: L}
+permalink: "{{ L.dir }}index.html"
+---
+{% set t = ui[code] %}
+{% import "parts.njk" as m %}
+<section class="hero">
+  <div>
+    <h1>{{ t.headline | safe }}</h1>
+    <p>{{ t.intro }}</p>
+    <p class="links"><a href="#expertise">{{ t.expertise }}</a> <a href="#contact">{{ t.contact }}</a></p>
+  </div>
+  <img src="{{ root }}adam-suski.jpg" width="960" height="1200" alt="{{ t.photo }}">
+</section>
+
+<section id="expertise">
+  <h2>{{ t.expertise }}</h2>
+  <ul class="grid">
+    {%- for x in expertise %}
+    <li><h3>{{ x | tr("title", code) }}</h3><p>{{ x | tr("text", code) }}</p><p class="soft">{{ t.see }} <a href="{{ x.proof.url }}">{{ x.proof | tr("label", code) }}</a></p></li>
+    {%- endfor %}
+  </ul>
+  <p class="tools"><b>{{ t.tools }}</b> {{ t.toollist }}</p>
+</section>
+
+<section>
+  <h2>{{ t.latest }}</h2>
+  <ol class="rows">{% for d in collections.latest %}{{ m.entry(d, t, code, root) }}{% endfor %}</ol>
+  <p class="links more"><a href="publications.html">{{ t.allpubs }}</a> <a href="blog.html">{{ t.blog }}</a> <a href="diary.html">{{ t.diary }}</a></p>
+</section>

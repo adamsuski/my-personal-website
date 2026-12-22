@@ -1,0 +1,90 @@
+import fs from "node:fs";
+import yaml from "js-yaml";
+import sharp from "sharp";
+
+const LATEST = 6; // how many updates the home page shows
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const MONTHS_PL = ["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru"];
+
+// Address of a diary entry, such as diary.html#2026-07-santiago-chile
+const entryId = (d) => `${d.date} ${d.title}`.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+const photos = new Map();
+
+export default function (cfg) {
+  // Copies src/photos to the site at a web-friendly size. Re-encoding also drops hidden data such as GPS location.
+  cfg.on("eleventy.before", async () => {
+    photos.clear();
+    fs.mkdirSync("_site/photos", { recursive: true });
+    for (const file of fs.readdirSync("src/photos").filter((f) => /\.(jpe?g|png|webp)$/i.test(f))) {
+      const out = file.replace(/\.\w+$/, "").replace(/[^\w-]+/g, "-") + ".jpg";
+      const { width, height } = await sharp(`src/photos/${file}`)
+        .rotate()
+        .resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true })
+        .jpeg({ quality: 82, progressive: true })
+        .toFile(`_site/photos/${out}`);
+      photos.set(file, { src: `photos/${out}`, width, height });
+    }
+  });
+  cfg.addFilter("photo", (p) => {
+    const file = p.file || p;
+    if (!photos.has(file)) throw new Error(`The diary uses the photo "${file}", but src/photos has no such JPG, PNG or WebP file.`);
+    return photos.get(file);
+  });
+  cfg.addFilter("entryId", entryId);
+  // Polish typography: a one-letter word such as "i" or "w" must not end a line.
+  cfg.addTransform("polish", function (html) {
+    if (!String(this.page.outputPath).endsWith(".html") || !html.includes('<html lang="pl">')) return html;
+    return html.replace(/>[^<]+/g, (text) => text.replace(/(?<=[\s>(„])([aiouwz]) (?=\S)/gi, "$1\u00a0"));
+  });
+
+  cfg.addDataExtension("yaml", (text) => yaml.load(text));
+  cfg.addPassthroughCopy({ "src/fonts": "fonts", "src/*.{css,js,svg,jpg}": "." });
+
+  // "2025-08" -> "Aug 2025", "2026" -> "2026"
+  cfg.addFilter("when", (d, code) => {
+    const s = d instanceof Date ? d.toISOString().slice(0, 10) : String(d);
+    const [y, m] = s.split("-");
+    return m ? `${(code === "pl" ? MONTHS_PL : MONTHS)[m - 1]} ${y}` : y;
+  });
+  // Translates the months inside a written date, such as "Feb 2021 – Jun 2024".
+  cfg.addFilter("dates", (s, code) => code !== "pl" ? s : String(s)
+    .replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, (m) => MONTHS_PL[MONTHS.indexOf(m)])
+    .replace("present", "obecnie"));
+  // Takes "title_pl" on Polish pages when it exists, otherwise "title".
+  cfg.addFilter("tr", (item, field, code) => item[`${field}_${code}`] ?? item[field]);
+  cfg.addFilter("year", (d) => String(d instanceof Date ? d.getUTCFullYear() : d).slice(0, 4));
+  cfg.addFilter("me", (authors) => authors.replace("A. Suski", "<b>A. Suski</b>"));
+  cfg.addFilter("kinds", (items) => {
+    const n = new Map();
+    for (const i of items) n.set(i.type, (n.get(i.type) || 0) + 1);
+    return [...n].map(([type, count]) => ({ type, count }));
+  });
+  cfg.addFilter("ofType", (items, type) => items.filter((i) => i.type === type));
+  cfg.addCollection("posts", (api) =>
+    api.getFilteredByGlob("src/blog/*.md").sort((a, b) => b.date - a.date));
+
+  // "Latest" on the home page: the newest publications, diary entries and blog posts together.
+  cfg.addCollection("latest", (api) => {
+    const load = (f) => yaml.load(fs.readFileSync(`src/_data/${f}.yaml`, "utf8"));
+    const pad = (m) => String(m).padStart(2, "0");
+    const items = [
+      ...load("diary").map((d) => ({ ...d, date: String(d.date), url: `diary.html#${entryId(d)}` })),
+      ...load("publications").map((p) => ({ ...p, date: String(p.date || p.year), text: p.venue, text_pl: p.venue_pl })),
+      ...api.getFilteredByGlob("src/blog/*.md").map((b) => ({
+        date: b.date.toISOString().slice(0, 7),
+        type: b.data.type,
+        title: b.data.title,
+        text: b.data.where || b.data.summary,
+        url: b.data.external || b.url.slice(1),
+        local: !b.data.external,
+      })),
+    ];
+    // A visit counts from the month it ended. Items with only a year go last within that year.
+    const key = (i) => (i.until ? `${i.date.slice(0, 4)}-${pad(MONTHS.indexOf(i.until) + 1)}` : i.date);
+    const now = new Date().toISOString().slice(0, 7);
+    return items.filter((i) => key(i) <= now).sort((a, b) => key(b).localeCompare(key(a))).slice(0, LATEST);
+  });
+
+  return { dir: { input: "src", output: "_site" }, markdownTemplateEngine: "njk", htmlTemplateEngine: "njk" };
+}
