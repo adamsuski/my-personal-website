@@ -72,6 +72,39 @@ export default function (cfg) {
     return photos.get(file);
   });
   cfg.addFilter("entryId", entryId);
+  // Links to a publication get a preview: its title page if src/covers has one, otherwise a card with its details.
+  let papers;
+  cfg.on("eleventy.before", async () => {
+    papers = new Map();
+    fs.mkdirSync("_site/covers", { recursive: true });
+    for (const p of yaml.load(fs.readFileSync("src/_data/publications.yaml", "utf8"))) {
+      if (!p.url) continue;
+      const paper = { ...p };
+      if (p.cover) {
+        if (!fs.existsSync(`src/covers/${p.cover}`)) throw new Error(`publications.yaml uses the cover "${p.cover}", but src/covers does not have it.`);
+        paper.file = `covers/${p.cover.replace(/\.\w+$/, "")}.webp`;
+        const { width, height } = await sharp(`src/covers/${p.cover}`).resize({ width: 640 }).webp({ quality: 80 }).toFile(`_site/${paper.file}`);
+        paper.size = `${width}x${height}`;
+      }
+      papers.set(p.url, paper);
+    }
+  });
+  const attr = (text) => String(text).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  cfg.addTransform("previews", function (html) {
+    const file = String(this.page.outputPath);
+    if (!file.endsWith(".html")) return html;
+    const pl = html.includes('<html lang="pl">');
+    const root = "../".repeat(file.replace(/^.*?_site\//, "").split("/").length - 1);
+    return html.replace(/<a href="([^"]+)"/g, (link, url) => {
+      const p = papers.get(url.replace(/&amp;/g, "&"));
+      if (!p) return link;
+      if (p.file) return `${link} data-cover="${root}${p.file}" data-size="${p.size}"`;
+      // The publications page already shows these details beside the link.
+      if (file.endsWith("publications.html")) return link;
+      const say = (key) => attr((pl && p[`${key}_pl`]) || p[key]);
+      return `${link} data-paper="${say("title")}" data-authors="${say("authors")}" data-venue="${say("venue")}, ${p.year}"`;
+    });
+  });
   // Polish typography: a one-letter word such as "i" or "w" must not end a line.
   cfg.addTransform("polish", function (html) {
     if (!String(this.page.outputPath).endsWith(".html") || !html.includes('<html lang="pl">')) return html;

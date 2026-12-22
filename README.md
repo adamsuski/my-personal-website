@@ -34,6 +34,10 @@ Add a diary entry with a future date, such as `date: "2027-03-10"` and, for seve
 
 The home page map fills itself from the diary: add `place: vienna` to an entry. Place names, pop-up titles (`about:`) and coordinates are in `src/_data/places.yaml`. A ring marks places still ahead, a full dot the rest. To show other words on the map than the title, add `map:` and `map_pl:`. Shaded countries are the ones listed in `src/_data/worked.yaml`.
 
+## Title pages of papers
+
+When the mouse is over a link to a paper or report, a preview opens. Save a picture of the title page in `src/covers/` and name it in `src/_data/publications.yaml`: `cover: "my-paper.png"`. Without one, the preview is a card with the title, authors and journal. It works on every page that links to the same address.
+
 ## Photos in the diary
 
 1. Put JPG, PNG or WebP files in `src/photos/`.
