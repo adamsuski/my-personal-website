@@ -43,16 +43,20 @@ The home page map fills itself from the diary: add `place: vienna` to an entry. 
 
 The build then resizes each photo for the web.
 
-## A new blog note
+## A new blog post
 
-Create `src/blog/my-note.md`:
+Write it at [app.pagescms.org](https://app.pagescms.org/github/adamsuski/my-personal-website), a free editor that saves to this repository. Sign in with GitHub, open Blog and add an entry. Saving publishes it in a few minutes. Turn on Draft to keep a post off the site; its text is still visible in this public repository. The form is described in `.pages.yml`.
+
+Photos added there go to `src/photos/blog/`. The site gets a copy without hidden data, but the original stays in this public repository, so remove the location from a phone photo before you add it.
+
+You can also create `src/blog/my-post.md` by hand:
 
 ```
 ---
-title: My note
+title: "My post"
 date: 2026-12-22
-type: Note
-summary: One line shown in the list.
+summary: "One line shown in the list."
+lang: en
 ---
 Write here in Markdown.
 ```

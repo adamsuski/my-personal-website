@@ -5,5 +5,5 @@ nav: blog
 <article class="post">
   <h1>{{ title }}</h1>
   <p class="soft">{{ ui[code].types[type] or type }}, {{ date | when(code) }}</p>
-  {{ content | safe }}
+  {{ content | postphotos | safe }}
 </article>

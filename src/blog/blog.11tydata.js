@@ -1,5 +1,5 @@
 export default {
   layout: "post.njk",
-  type: "Note",
+  type: "Post",
   permalink: (d) => `blog/${d.page.fileSlug}.html`,
 };

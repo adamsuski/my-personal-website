@@ -1,0 +1,38 @@
+# The form for writing blog posts at app.pagescms.org. It changes nothing in how the site is built.
+media:
+  input: src/photos/blog
+  output: /photos/blog
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 15MB
+
+content:
+  - name: blog
+    label: Blog
+    type: collection
+    path: src/blog
+    filename: "{year}-{month}-{day}-{primary}.md"
+    exclude: [blog.11tydata.js]
+    view:
+      primary: title
+      fields: [title, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: lang
+        label: Language of the post
+        type: select
+        default: en
+        options:
+          values:
+            - { value: en, label: English }
+            - { value: pl, label: Polski }
+      - { name: summary, label: Summary, type: text, description: One or two sentences shown in the blog list. }
+      - { name: draft, label: Draft, type: boolean, default: false, description: Turn on to keep the post off the site. }
+      - { name: body, label: Text, type: rich-text }
+
+# Keeps details the form does not show, such as links to articles on other sites.
+settings:
+  content:
+    merge: true

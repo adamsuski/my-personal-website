@@ -22,6 +22,7 @@ const isAhead = (d) => {
 };
 
 const photos = new Map();
+const BLOG_PHOTOS = "src/photos/blog";
 
 export default function (cfg) {
   // Copies src/photos to the site at a web-friendly size. Re-encoding also drops hidden data such as GPS location.
@@ -40,6 +41,20 @@ export default function (cfg) {
       photos.set(file, { src: `photos/${out}`, thumb, width, height });
     }
   });
+  // Photos added to blog posts: the same, in their own folder.
+  cfg.on("eleventy.before", async () => {
+    if (!fs.existsSync(BLOG_PHOTOS)) return;
+    fs.mkdirSync("_site/photos/blog", { recursive: true });
+    for (const file of fs.readdirSync(BLOG_PHOTOS).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)))
+      await sharp(`${BLOG_PHOTOS}/${file}`)
+        .rotate()
+        .resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true })
+        .toFile(`_site/photos/blog/${file}`);
+  });
+  // The editor writes photo addresses from the root of the site. Posts sit one folder down, so this makes them relative.
+  cfg.addFilter("postphotos", (html) => html.replace(/(<img[^>]* src=")\/photos\//g, "$1../photos/"));
+  // A post marked as a draft stays off the site.
+  cfg.addPreprocessor("drafts", "md", (data) => data.draft ? false : undefined);
   cfg.addFilter("photo", (p) => {
     const file = p.file || p;
     if (!photos.has(file)) throw new Error(`The diary uses the photo "${file}", but src/photos has no such JPG, PNG or WebP file.`);
@@ -135,5 +150,5 @@ export default function (cfg) {
     return items.filter((i) => ends(i) <= now).sort((a, b) => ends(b).localeCompare(ends(a))).slice(0, LATEST);
   });
 
-  return { dir: { input: "src", output: "_site" }, markdownTemplateEngine: "njk", htmlTemplateEngine: "njk" };
+  return { dir: { input: "src", output: "_site" }, markdownTemplateEngine: false, htmlTemplateEngine: "njk" };
 }
