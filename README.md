@@ -64,3 +64,7 @@ Write here in Markdown.
 Every push to `main` publishes the site through GitHub Actions.
 
 Before launch, delete the `noindex` line in `src/_includes/base.njk` so Google can list the site.
+
+## Colour
+
+The orange is set once, as `--orange` at the top of `src/style.css`. `--accent` is a darker shade for text, so that it stays readable, and `--tint` shades the project countries on the map. The browser tab icon, `src/favicon.svg`, has its own copy of the orange.
