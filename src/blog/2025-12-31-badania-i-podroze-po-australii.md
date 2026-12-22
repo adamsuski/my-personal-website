@@ -1,8 +1,8 @@
 ---
-title: "Australia między pracą a oceanem"
+title: "Badania i wycieczki w Australii"
 date: 2025-12-31
 lang: pl
-summary: "O St Kilda, oceanie i kangurach, które nigdzie się nie spieszą."
+summary: "Wymiana w Melbourne, St Kilda i kilka wycieczek."
 pair: research-and-road-trips-in-australia
 photos:
   - file: /photos/blog/2025-australia-university.jpg
@@ -34,10 +34,10 @@ photos:
   - file: /photos/blog/2025-australia-beach-huts.jpg
     caption: "Domki plażowe na półwyspie Mornington"
 ---
-W Londynie dni robiły się coraz krótsze, a ja wysiadłem w Melbourne, gdzie wiosna właśnie przechodziła w lato. Zamieszkałem w St Kilda, tuż nad zatoką. Wieczorami niebo robiło się tam różowe, palmy ciemniały, a całe molo patrzyło na zachód słońca. Było wspaniale.
+W listopadzie i grudniu byłem na wymianie badawczej w Melbourne. Mieszkałem w St Kilda, zaraz przy plaży, i było super.
 
-Za dnia czekał uniwersytet i grupa, którą prowadzi [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). Łączy nas [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), wspólny projekt prowadzony ponad oceanami. Zajmowałem się pytaniem prostym tylko z pozoru: skąd mieć pewność, że prądu wystarczy dla wszystkich, także w najtrudniejszy dzień? I jak powinien pracować magazyn energii, jeśli jego najważniejszym zadaniem jest to, żeby światło nie zgasło? O swojej pracy opowiadałem [na sympozjum](../pl/diary.html#2025-12-03-mei-symposium-university-of-melbourne), byłem też na [seminarium dla młodych badaczy](../pl/diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
+Na Uniwersytecie w Melbourne pracowałem w grupie, którą prowadzi [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). Znamy się z [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), projektu, w którym działamy razem. Zajmowałem się tym, jak sprawić, żeby prądu nie zabrakło nawet w trudnych momentach, i jak powinien wtedy pracować magazyn energii. Miałem też [wystąpienie na sympozjum](../pl/diary.html#2025-12-03-mei-symposium-university-of-melbourne) i wziąłem udział w [seminarium dla młodych badaczy](../pl/diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
 
-W wolne dni ruszałem za miasto. Najpierw na Great Ocean Road, gdzie wiatr i fale od wieków rzeźbią Dwunastu Apostołów. Potem w drugą stronę, do [parku Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park). Tam kangur wyleguje się na trawie, jakby miał cały czas świata, a emu przechodzi obok i nawet się nie obejrzy. Po drodze było jeszcze Sydney i opera, którą każdy zna ze zdjęć, a i tak robi wrażenie.
+W wolne dni trochę jeździłem. Byłem na Great Ocean Road, gdzie zobaczyłem Dwunastu Apostołów, a po drugiej stronie Melbourne w [parku narodowym Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), gdzie kangury i emu chodzą sobie luzem. Udało się też wyskoczyć do Sydney.
 
-Dobra praca, dobrzy ludzie i ocean za rogiem. Trudno chcieć więcej.
+To był naprawdę świetny czas, i w pracy, i poza nią. Zdjęcia są poniżej.

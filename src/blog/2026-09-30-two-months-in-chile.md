@@ -2,7 +2,7 @@
 title: "Two months in Chile"
 date: 2026-09-30
 lang: en
-summary: "On good people, Barrio Italia and three volcanoes."
+summary: "An exchange in Santiago, a conference and three volcanoes."
 pair: dwa-miesiace-w-chile
 photos:
   - file: /photos/blog/2026-chile-guanacos.jpg
@@ -28,12 +28,10 @@ photos:
   - file: /photos/blog/2026-chile-villarrica.jpg
     caption: "At the crater of Villarrica volcano"
 ---
-In July, while Europe was enjoying its summer, I flew into the middle of the Chilean winter. I moved into Barrio Italia in Santiago, and loved living there.
+From July to September I was on a research exchange in Santiago. I lived in Barrio Italia and really enjoyed it there.
 
-I came to work, and the work was good. [Enzo Sauma](https://investigadores.anid.cl/en/public_search/researcher?id=6357) hosted me at Pontificia Universidad Católica de Chile, and [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) at Universidad Adolfo Ibáñez. Together we kept coming back to two questions. If someone is promised a steady income, will they still take good care of their energy storage? And will that storage be there for us when everything else in the system goes wrong? It is one more piece of a puzzle I have been [working on for a while](../projects.html#market-design-for-long-duration-storage).
+I worked with two people: [Enzo Sauma](https://investigadores.anid.cl/en/public_search/researcher?id=6357) at Pontificia Universidad Católica de Chile and [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) at Universidad Adolfo Ibáñez. We looked at two questions. If the owner of an energy storage plant has a guaranteed income, will they still make an effort to run it well? And how much can storage help when something goes badly wrong in the power system? Both are part of [what I work on](../projects.html#market-design-for-long-duration-storage) day to day.
 
-That same month, the [IAEE conference](https://iaee.org/events/2026-chile-international-conference) came to town. There were new faces, old friends and conversations nobody wanted to end. And to top it off, our poster [won the student session](../diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago).
+The [IAEE conference](https://iaee.org/events/2026-chile-international-conference) was also in Santiago that July. I met a lot of new people, caught up with old friends, and our poster [won the student session](../diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), which I am very happy about.
 
-After that, the road was calling. In the Atacama, flamingos waded through water that mirrored the snowy mountains. In Patagonia, granite towers rose straight out of the snow, and a glacier glowed blue. The volcanoes came last: Osorno, Llaima and Villarrica. I climbed all three, and Villarrica was still smoking when I looked into its crater.
-
-I went there for the research. I came back with a good deal more. ¡Gracias, Chile!
+I got to travel a bit too. I went to the Atacama and to Patagonia, including the Argentine side, and climbed three volcanoes: Osorno, Llaima and Villarrica. Some photos are below.

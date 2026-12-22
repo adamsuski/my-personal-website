@@ -2,7 +2,7 @@
 title: "Research and road trips in Australia"
 date: 2025-12-31
 lang: en
-summary: "On St Kilda, the ocean and kangaroos in no hurry at all."
+summary: "An exchange in Melbourne, St Kilda and a few trips."
 pair: badania-i-podroze-po-australii
 photos:
   - file: /photos/blog/2025-australia-university.jpg
@@ -34,10 +34,10 @@ photos:
   - file: /photos/blog/2025-australia-beach-huts.jpg
     caption: "Beach huts on the Mornington Peninsula"
 ---
-The days in London were getting shorter when I landed in Melbourne, where spring was just turning into summer. I stayed in St Kilda, right by the bay. In the evenings the sky went pink, the palm trees turned dark, and the whole pier stopped to watch the sunset. It was amazing.
+In November and December I was on a research exchange in Melbourne. I stayed in St Kilda, right by the beach, and it was great.
 
-By day there was the university, and the group led by [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). We know each other from [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), a project that holds us together across a few oceans. I worked on a question that only sounds simple: how can we be sure there will be enough electricity for everyone, even on the hardest day? And how should storage be run if its most important job is to keep the lights on? I talked about my work [at a symposium](../diary.html#2025-12-03-mei-symposium-university-of-melbourne) and joined a [seminar for young researchers](../diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
+At the University of Melbourne I worked with the group led by [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). We know each other from [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), a project we are both part of. I looked at how to make sure there is enough electricity even at difficult moments, and how storage should be run when that happens. I also [gave a talk at a symposium](../diary.html#2025-12-03-mei-symposium-university-of-melbourne) and took part in a [seminar for young researchers](../diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
 
-On days off I left the city behind. First came the Great Ocean Road, where wind and waves have been carving the Twelve Apostles for centuries. Then the other way, to [Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), where a kangaroo lies in the grass as if it had all the time in the world, and an emu strolls past without a second look. Somewhere in between there was Sydney, and an opera house that everyone knows from photos and that still takes you by surprise.
+On days off I travelled around a bit. I went to the Great Ocean Road to see the Twelve Apostles, and on the other side of Melbourne to [Wilsons Promontory National Park](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), where kangaroos and emus just wander around. I also made it to Sydney.
 
-Good work, good people and the ocean around the corner. It is hard to ask for more.
+It was a really good time, both at work and outside it. Photos are below.
