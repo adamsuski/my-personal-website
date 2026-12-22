@@ -34,7 +34,7 @@ en:
         - {label: Report on electric mobility, url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
         - {label: Talks, url: diary.html}
   howheading: How I work
-  howtext: "I use economic models to turn the most pressing questions in energy into quantitative conclusions. Each one comes with a plain explanation of what drives it and how far it holds."
+  howtext: "I use engineering and economic models to turn the most pressing questions in energy into quantitative conclusions. Each one comes with a plain explanation of what drives it and how far it holds."
   toolsheading: Technical skills
   tools:
     - {title: Programming, text: "Python, Julia, GAMS, GAMSPy and MATLAB, with Linopy and Gurobi for optimization"}
@@ -103,7 +103,7 @@ pl:
         - {label: Raport o elektromobilności, url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
         - {label: Wystąpienia, url: diary.html}
   howheading: Jak pracuję
-  howtext: "Używam modeli ekonomicznych, żeby na najpilniejsze pytania w energetyce odpowiadać konkretnymi liczbami. Prostym językiem wyjaśniam, skąd się biorą i na ile można na nich polegać."
+  howtext: "Używam modeli inżynierskich i ekonomicznych, żeby na najpilniejsze pytania w energetyce odpowiadać konkretnymi liczbami. Prostym językiem wyjaśniam, skąd się biorą i na ile można na nich polegać."
   toolsheading: Umiejętności techniczne
   tools:
     - {title: Programowanie, text: "Python, Julia, GAMS, GAMSPy i MATLAB, a do optymalizacji Linopy i Gurobi"}
