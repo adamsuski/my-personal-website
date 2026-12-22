@@ -11,10 +11,10 @@ permalink: "{{ L.dir }}projects.html"
 <p class="intro">{{ t.projectsintro }}</p>
 {{ m.filters(projects, t, code, root) }}
 <ul class="grid two">{% for p in projects %}
-  <li data-type="{{ p.type }}">
+  <li data-type="{{ p.type }}" id="{{ p.title | slugify }}">
     <p class="meta"><span class="tag">{{ t.types[p.type] or p.type }}</span> <span class="soft">{{ p.dates | dates(code) }}</span></p>
     <h2>{{ p | tr("title", code) }}</h2>
-    <p>{{ p | tr("text", code) }}</p>
+    <p>{{ p | tr("text", code) | links | safe }}</p>
     <p class="soft">{{ p | tr("place", code) }}</p>
     {% if p.links %}<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l | tr("label", code) }}</a> {% endfor %}</p>{% endif %}
   </li>{% endfor %}

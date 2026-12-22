@@ -3,17 +3,17 @@
   title_pl: "Regulacje"
   text: "Supported regulators and stakeholders in Georgia, India and Ukraine on electricity market reform, at the World Bank."
   text_pl: "W Banku Światowym wspierałem regulatorów i interesariuszy w Gruzji, Indiach i Ukrainie przy reformach rynku energii."
-  link: {label: Projects, label_pl: "Projekty", url: projects.html}
+  link: {label: Project, label_pl: "Projekt", url: "projects.html#testing-electricity-market-reforms"}
 - title: Market design
   title_pl: "Projektowanie rynku"
-  text: "Published research on capacity markets, support contracts and Britain’s cap-and-floor scheme, in journals including IEEE Transactions on Energy Markets, Policy and Regulation."
-  text_pl: "Publikuję badania o rynkach mocy, kontraktach wsparcia i brytyjskim mechanizmie cap-and-floor, m.in. w IEEE Transactions on Energy Markets, Policy and Regulation."
+  text: "Published research on [capacity markets](https://ieeexplore.ieee.org/document/11316365), [support contracts](https://ieeexplore.ieee.org/abstract/document/11589676) and [Britain’s cap-and-floor scheme](https://link.springer.com/article/10.1007/s40518-026-00287-y), in journals including IEEE Transactions on Energy Markets, Policy and Regulation."
+  text_pl: "Publikuję badania o [rynkach mocy](https://ieeexplore.ieee.org/document/11316365), [kontraktach wsparcia](https://ieeexplore.ieee.org/abstract/document/11589676) i [brytyjskim mechanizmie cap-and-floor](https://link.springer.com/article/10.1007/s40518-026-00287-y), m.in. w IEEE Transactions on Energy Markets, Policy and Regulation."
   link: {label: Publications, label_pl: "Publikacje", url: publications.html}
 - title: Modelling
   title_pl: "Modelowanie"
-  text: "Co-developed the World Bank’s Electricity Planning Model, now open source, and applied it in studies of Poland, Ukraine, the Maldives and West Africa."
-  text_pl: "Współtworzyłem w Banku Światowym model Electricity Planning Model, dziś dostępny na otwartej licencji, i stosowałem go w analizach dla Polski, Ukrainy, Malediwów i Afryki Zachodniej."
-  link: {label: Projects, label_pl: "Projekty", url: projects.html}
+  text: "Co-developed the World Bank’s Electricity Planning Model, now open source, and applied it in studies of [Poland](https://www.worldbank.org/en/country/poland/publication/poland-cem), Ukraine, [the Maldives](https://ieeexplore.ieee.org/document/9530709) and [West Africa](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099040225105013579/null)."
+  text_pl: "Współtworzyłem w Banku Światowym model Electricity Planning Model, dziś dostępny na otwartej licencji, i stosowałem go w analizach dla [Polski](https://www.worldbank.org/en/country/poland/publication/poland-cem), Ukrainy, [Malediwów](https://ieeexplore.ieee.org/document/9530709) i [Afryki Zachodniej](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099040225105013579/null)."
+  link: {label: Project, label_pl: "Projekt", url: "projects.html#electricity-planning-model"}
 - title: Policy reports
   title_pl: "Raporty"
   text: "Contributed to four World Bank reports, including as main author of the one on electric mobility and power systems."

@@ -15,7 +15,7 @@ permalink: "{{ L.dir }}about.html"
   {%- if s.photo %}{% set f = s.photo | photo %}
   <figure><img src="{{ root }}{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" loading="lazy" alt="{{ s.photo.alt }}"><figcaption class="soft">{{ s.photo.caption }}</figcaption></figure>{% endif %}
   {%- for p in s.text %}
-  <p>{{ p | safe }}</p>
+  <p>{{ p | links | safe }}</p>
   {%- endfor %}
   {%- endfor %}
   <p class="links"><a href="cv.html">{{ t.cv }}</a> <a href="index.html#expertise">{{ t.expertise }}</a> <a href="diary.html">{{ t.diary }}</a></p>

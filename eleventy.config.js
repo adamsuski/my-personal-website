@@ -97,6 +97,11 @@ export default function (cfg) {
   cfg.addFilter("dates", (s, code) => code !== "pl" ? s : String(s)
     .replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, (m) => MONTHS_PL[MONTHS.indexOf(m)])
     .replace("present", "obecnie"));
+  // Links inside a text are written as [words](address). "links" turns them into real links, "plain" keeps only the words.
+  const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  const safe = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+  cfg.addFilter("links", (s) => safe(s).replace(LINK, '<a href="$2">$1</a>'));
+  cfg.addFilter("plain", (s) => String(s ?? "").replace(LINK, "$1"));
   // Takes "title_pl" on Polish pages when it exists, otherwise "title".
   cfg.addFilter("tr", (item, field, code) => item[`${field}_${code}`] ?? item[field]);
   cfg.addFilter("year", (d) => String(d instanceof Date ? d.getUTCFullYear() : d).slice(0, 4));

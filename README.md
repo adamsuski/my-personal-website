@@ -13,6 +13,10 @@ Built with [Eleventy](https://www.11ty.dev/). Text lives in simple files, so you
 | Blog posts and notes | add a `.md` file in `src/blog/` |
 | Look | `src/style.css` |
 
+## Links inside a text
+
+In the diary, projects, track record, About page and CV points, write a link as `[words](https://address)`. A link to a page of this site is just its name, such as `projects.html#flexsus`.
+
 ## Two languages
 
 English pages are at the top level and Polish pages are in `pl/`. Fixed words are in `src/_data/ui.yaml`. In the other data files, add `title_pl` or `text_pl` next to `title` or `text`; without them the Polish page shows the English text. The Polish CV is `src/_data/cv_pl.yaml`. A blog post appears in both lists; add `lang: pl` to a post written in Polish.

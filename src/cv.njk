@@ -22,7 +22,7 @@ permalink: "{{ L.dir }}cv.html"
     <li><span class="soft">{{ i.dates | dates(code) }}</span><div>
       {% if i.title %}<h3>{% if i.url %}<a href="{{ i.url }}">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %}</h3>{% endif %}
       {% if i.text %}<p class="soft">{{ i.text }}</p>{% endif %}
-      {% if i.points %}<ul class="soft">{% for x in i.points %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+      {% if i.points %}<ul class="soft">{% for x in i.points %}<li>{{ x | links | safe }}</li>{% endfor %}</ul>{% endif %}
     </div></li>{% endfor %}
   </ol>{% endif %}
 </section>

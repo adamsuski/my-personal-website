@@ -19,7 +19,7 @@
 <li data-type="{{ d.type }}">
   <span class="soft">{{ when(d, code) }}</span>
   <div><h3>{% if d.url %}<a href="{{ root if d.local }}{{ d.url }}">{{ d | tr("title", code) }}</a>{% else %}{{ d | tr("title", code) }}{% endif %}</h3>
-  {% if d.text %}<p class="soft">{{ d | tr("text", code) }}</p>{% endif %}</div>
+  {% if d.text %}<p class="soft">{{ d | tr("text", code) | plain }}</p>{% endif %}</div>
   <span class="tag">{{ t.types[d.type] or d.type }}</span>
 </li>
 {% endmacro %}
@@ -27,7 +27,7 @@
 <li>
   <span class="soft">{{ when(d, code) }}</span>
   <div><h3><a href="diary.html#{{ d | entryId }}">{{ d | tr("title", code) }}</a></h3>
-  {% if d.text %}<p class="soft">{{ d | tr("text", code) }}</p>{% endif %}</div>
+  {% if d.text %}<p class="soft">{{ d | tr("text", code) | plain }}</p>{% endif %}</div>
   <span class="tag">{{ t.types[d.type] or d.type }}</span>
 </li>
 {% endmacro %}
@@ -36,15 +36,15 @@
 <li data-type="{{ d.type }}" class="opens">
   <span class="soft">{{ when(d, code) }}</span>
   <div><h3><button type="button" data-open="{{ id }}" aria-haspopup="dialog">{{ d | tr("title", code) }}</button></h3>
-  {% if d.text %}<p class="soft">{{ d | tr("text", code) }}</p>{% endif %}
+  {% if d.text %}<p class="soft">{{ d | tr("text", code) | plain }}</p>{% endif %}
   {% if d.photos %}<p class="thumbs" role="img" aria-label="{{ t.photos }}: {{ d.photos.length }}">{% for p in d.photos %}<img src="{{ root }}{{ (p | photo).thumb }}" width="72" height="72" loading="lazy" alt="">{% endfor %}</p>{% endif %}</div>
   <span class="tag">{{ t.types[d.type] or d.type }}</span>
   <dialog id="{{ id }}" aria-labelledby="{{ id }}-title">
     <form method="dialog"><button aria-label="{{ t.close }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.5"/></svg></button></form>
     <p class="meta"><span class="tag">{{ t.types[d.type] or d.type }}</span> <span class="soft">{{ when(d, code) }}</span></p>
     <h2 id="{{ id }}-title">{{ d | tr("title", code) }}</h2>
-    {% if d.text %}<p>{{ d | tr("text", code) }}</p>{% endif %}
-    {% if d.more %}<p>{{ d | tr("more", code) }}</p>{% endif %}
+    {% if d.text %}<p>{{ d | tr("text", code) | links | safe }}</p>{% endif %}
+    {% if d.more %}<p>{{ d | tr("more", code) | links | safe }}</p>{% endif %}
     {% if d.url %}<p class="links"><a href="{{ d.url }}">{{ t.readmore }}</a></p>{% endif %}
     {% if d.photos %}<div class="photos">{% for p in d.photos %}{% set f = p | photo %}
       <figure><img src="{{ root }}{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" loading="lazy" alt="{{ p | tr("caption", code) or (d | tr("title", code)) }}">{% if p.caption %}<figcaption class="soft">{{ p | tr("caption", code) }}</figcaption>{% endif %}</figure>{% endfor %}

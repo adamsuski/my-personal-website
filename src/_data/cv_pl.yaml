@@ -38,14 +38,14 @@
       title: "Konsultant, zespół planowania systemów i rynków energii, Bank Światowy (ESMAP)"
       points:
         - "Wsparcie regulatorów i interesariuszy w Gruzji, Indiach i Ukrainie przy reformach rynku energii, z użyciem modeli równowagi i teorii gier do testowania różnych projektów rynku"
-        - "Współtworzenie modelu Electricity Planning Model do długoterminowej rozbudowy mocy i jego zastosowanie w analizach krajowych, m.in. dla Polski, Malediwów i Afryki Zachodniej"
+        - "Współtworzenie modelu [Electricity Planning Model](projects.html#electricity-planning-model) do długoterminowej rozbudowy mocy i jego zastosowanie w analizach krajowych, m.in. dla Polski, Malediwów i Afryki Zachodniej"
         - "Budowa narzędzi optymalizacyjnych do oceny kosztów osieroconych elektrowni węglowych, wpływu samochodów elektrycznych na system oraz opłacalności magazynów wodnych i bateryjnych"
         - "8 recenzowanych artykułów, 3 wystąpienia konferencyjne, 3 wpisy na blogu i wkład w 4 kluczowe raporty Banku Światowego, w tym raport ESMAP o elektromobilności, którego byłem głównym autorem"
         - "Praca w zespole planowania systemów (Power Systems Planning Group) i w programie Energy Markets, Connectivity and Regional Trade"
     - dates: Sep 2020 – Jan 2021
       title: "Asystent badawczy i dydaktyczny, Energy Economics and Regulation Group, DTU Management"
       points:
-        - "Udział w projekcie FlexSUS i rozwój narzędzia wspomagającego decyzje w planowaniu energetycznym w duńskich gminach"
+        - "Udział w projekcie [FlexSUS](projects.html#flexsus) i rozwój narzędzia wspomagającego decyzje w planowaniu energetycznym w duńskich gminach"
         - "Prowadzenie ćwiczeń, ocena prac i wsparcie 160 osób na kursie ekonomii energii"
     - dates: Feb – Aug 2020
       title: "Wsparcie projektów, zespół analiz energetycznych, HOFOR, Kopenhaga"
@@ -60,7 +60,7 @@
 - heading: Nagrody
   items:
     - {dates: "2026", title: "Pierwsze miejsce w studenckiej sesji posterowej, światowa konferencja IAEE, Santiago"}
-    - {dates: "2025", title: "Pierwsza nagroda w konkursie posterów doktoranckich, IEEE PES General Meeting, Austin"}
+    - {dates: "2025", title: "Pierwsza nagroda w konkursie posterów doktoranckich, IEEE PES General Meeting, Austin", url: "https://www.imperial.ac.uk/news/267133/adam-suski-wins-first-prize-ieee/"}
     - {dates: "2025", title: "Grant Imperial Global Fellows na wyjazd do Uniwersytetu Cornella"}
     - {dates: "2023", title: "Stypendium doktoranckie Taylor Scholarship, Imperial College London"}
     - {dates: "2022", title: "EIT Climate-KIC Master School Label, Duński Uniwersytet Techniczny"}
@@ -71,22 +71,23 @@
   publications: true
 - heading: Konferencje
   items:
-    - {dates: "2026", title: "Konferencja IFORS, Wiedeń", text: "Wystąpienie: Incomplete Risk Markets, Contract Design, and Long-duration Energy Storage Investment in Electricity Markets"}
-    - {dates: "2026", title: "Konferencja IAEE, Santiago", text: "Wystąpienie: Credit Risk and Settlement Frequency in Electricity Markets Hedging Contracts: The Case of Long-Duration Energy Storage"}
-    - {dates: "2026", title: "International Conference on the European Energy Market (EEM), Trondheim", text: "Wystąpienie: Comparing Contract-Based Support Mechanisms for Long-Duration Energy Storage"}
-    - {dates: "2026", title: "UK Energy Storage Conference (UKES), Edynburg", text: "Wystąpienie: Contract Design for Long-Duration Energy Storage: Implications of Cap-and-Floor Schemes on Investment and Market Dynamics"}
-    - {dates: "2025", title: "MEI Symposium, Uniwersytet w Melbourne", text: "Wystąpienie: Reforming electricity markets for long-duration energy storage", url: "https://energy.unimelb.edu.au/__data/assets/pdf_file/0008/5418989/MEI-Symposium-25_short-program.pdf"}
-    - {dates: "2025", title: "IEEE PES General Meeting, Austin", text: "Poster: The missing money problem for long-duration energy storage"}
-    - {dates: "2024", title: "Young Energy Economists and Engineers Seminar (YEEES), Uniwersytet w Durham", text: "Wystąpienie: Market-oriented analysis of pumped hydro, storage hydro, and battery storage options: An Indian case study"}
-    - {dates: "2024", title: "DTU PES Summer School", text: "Poster: Market mechanisms for long-duration energy storage"}
-    - {dates: "2023", title: "IEEE PES General Meeting, Orlando", text: "Poster: A Cournot modeling framework to test alternative market design options for decarbonization"}
-    - {dates: "2023", title: "International Energy Workshop i ETSAP Workshop, Denver", text: "Wystąpienie: Long-term decarbonization pathways in emerging economies: Insights from 12 modeling case studies"}
-    - {dates: "2022", title: "IEEE PES General Meeting, Denver", text: "Poster: A game-theoretic analysis of the Ukraine day-ahead electricity market"}
-    - {dates: "2022", title: "Scenarios Forum, IIASA, Wiedeń", text: "Poster: Power system expansion planning in the presence of uncertainty and climate change: The case study of Ecuador", url: "https://scenariosforum.org/wp-content/uploads/sites/3/2022/06/SF22_Agenda.pdf"}
+    - {dates: Jul 2026, title: "Konferencja IFORS, Wiedeń", text: "Wystąpienie: Incomplete Risk Markets, Contract Design, and Long-duration Energy Storage Investment in Electricity Markets", url: "https://arxiv.org/abs/2607.13744"}
+    - {dates: Jul 2026, title: "Konferencja IAEE, Santiago", text: "Wystąpienie: Credit Risk and Settlement Frequency in Electricity Markets Hedging Contracts: The Case of Long-Duration Energy Storage", url: "https://iaee.org/events/2026-chile-international-conference"}
+    - {dates: Jun 2026, title: "International Conference on the European Energy Market (EEM), Trondheim", text: "Wystąpienie: Comparing Contract-Based Support Mechanisms for Long-Duration Energy Storage", url: "https://ieeexplore.ieee.org/abstract/document/11589676"}
+    - {dates: Apr 2026, title: "UK Energy Storage Conference (UKES), Edynburg", text: "Wystąpienie: Contract Design for Long-Duration Energy Storage: Implications of Cap-and-Floor Schemes on Investment and Market Dynamics", url: "https://eng.ed.ac.uk/about/events/20260415-0000/uk-energy-storage-conference"}
+    - {dates: Dec 2025, title: "MEI Symposium, Uniwersytet w Melbourne", text: "Wystąpienie: Reforming electricity markets for long-duration energy storage", url: "https://energy.unimelb.edu.au/__data/assets/pdf_file/0008/5418989/MEI-Symposium-25_short-program.pdf"}
+    - {dates: Jul 2025, title: "IEEE PES General Meeting, Austin", text: "Poster: The missing money problem for long-duration energy storage", url: "https://ieeexplore.ieee.org/document/11316365"}
+    - {dates: Sep 2024, title: "Young Energy Economists and Engineers Seminar (YEEES), Uniwersytet w Durham", text: "Wystąpienie: Market-oriented analysis of pumped hydro, storage hydro, and battery storage options: An Indian case study", url: "https://dur.ac.uk/business/media/durham-university-business-school/research-centres/centre-for-environmental-and-energy-economics/YEEES-34-Programme.pdf"}
+    - {dates: May 2024, title: "DTU PES Summer School", text: "Poster: Market mechanisms for long-duration energy storage", url: "https://wind.dtu.dk/events/2024/05/pes-summer-school-2024"}
+    - {dates: Jul 2023, title: "IEEE PES General Meeting, Orlando", text: "Poster: A Cournot modeling framework to test alternative market design options for decarbonization", url: "https://ieeexplore.ieee.org/document/10252544"}
+    - {dates: Jun 2023, title: "International Energy Workshop i ETSAP Workshop, Denver", text: "Wystąpienie: Long-term decarbonization pathways in emerging economies: Insights from 12 modeling case studies", url: "https://iea-etsap.org/workshop/summer-2023-semi-annual-etsap-meeting/"}
+    - {dates: Jul 2022, title: "IEEE PES General Meeting, Denver", text: "Poster: A game-theoretic analysis of the Ukraine day-ahead electricity market", url: "https://ieeexplore.ieee.org/document/9916729"}
+    - {dates: Jun 2022, title: "Scenarios Forum, IIASA, Wiedeń", text: "Poster: Power system expansion planning in the presence of uncertainty and climate change: The case study of Ecuador", url: "https://scenariosforum.org/wp-content/uploads/sites/3/2022/06/SF22_Agenda.pdf"}
 - heading: Szkoły, wydarzenia i popularyzacja
   items:
     - {dates: Dec 2026, title: "Szkoła zimowa z ekonomii energii i środowiska", text: "DIW Berlin i CentraleSupélec, Paris-Saclay."}
-    - {dates: Dec 2026, title: "Seminarium zimowe EPRG", text: "Energy Policy Research Group, Uniwersytet w Cambridge."}
+    - {dates: Dec 2026, title: "Seminarium zimowe EPRG", text: "Energy Policy Research Group, Uniwersytet w Cambridge.", url: "https://www.jbs.cam.ac.uk/events/2026-eprg-winter-seminar/"}
+    - {dates: May 2026, title: "Seminarium wiosenne EPRG: Strategic Energy Planning", text: "Energy Policy Research Group, Uniwersytet w Cambridge.", url: "https://www.jbs.cam.ac.uk/events/2026-eprg-spring-seminar/"}
     - {dates: Nov 2025, title: "Seminar for the Next Generation of Researchers in Power Systems", text: "Jeden z 25 wybranych uczestników, Uniwersytet w Melbourne."}
     - {dates: Jul 2025, title: "FERC Software Conference, Waszyngton", text: "Konferencja techniczna amerykańskiego regulatora energii o oprogramowaniu dla rynków i planowania."}
     - {dates: "2024", title: "Loyola Autumn Research School (LARS), Florencja"}
