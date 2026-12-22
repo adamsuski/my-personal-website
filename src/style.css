@@ -169,7 +169,7 @@ dialog form button:focus-visible{border-radius:50%}
 .window>button{position:absolute;top:.75rem;right:.75rem;width:2.75rem;height:2.75rem;display:grid;place-items:center;border:0;border-radius:50%;background:var(--fill);color:var(--ink);cursor:pointer}
 .window h3{font-size:1.25rem;padding-right:3rem}
 .window ul{margin-top:.75rem}
-.window li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:1rem;align-items:baseline;margin-top:.625rem}
+.window li{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:1rem;align-items:baseline;margin-top:.625rem}
 .place a{text-decoration-color:var(--rule)}
 @media (max-width:860px){.views{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.window li{grid-template-columns:minmax(0,1fr);gap:0}.world .dot circle:nth-child(2){r:7px;stroke-width:2}.world .dot.on circle:nth-child(2){r:9px}.world .dot circle:first-child{r:17px}}
