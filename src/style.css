@@ -131,7 +131,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;
 }
 @media (max-width:640px){.cv .rows>li{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.photos{grid-template-columns:minmax(0,1fr)}}
-@media print{.top nav,.filters,footer,.skip{display:none}main{padding:0}.rows>li{break-inside:avoid}}
+@media print{.sun{display:none}.top nav,.filters,footer,.skip{display:none}main{padding:0}.rows>li{break-inside:avoid}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}@view-transition{navigation:none}}
 .nb{white-space:nowrap}
 footer .links a{padding-top:0}
@@ -229,3 +229,11 @@ dialog form button:focus-visible{border-radius:50%}
 .logo{white-space:nowrap;text-decoration:none}
 .logo svg{width:auto;height:.68em;margin:0 .14em 0 .06em;fill:var(--ink);transition:opacity .15s}
 .logo:hover svg{opacity:.65}
+
+/* Small geometric details */
+.mark{display:block;margin-bottom:1rem}
+.sun{display:block;margin-left:auto}
+.cut{fill:var(--bg)}
+.k{fill:var(--ink)}
+.o{fill:var(--orange)}
+.t{fill:var(--tint)}

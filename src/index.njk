@@ -6,6 +6,7 @@ permalink: "{{ L.dir }}index.html"
 ---
 {% set t = ui[code] %}
 {% import "parts.njk" as m %}
+{% from "marks.njk" import mark %}
 <section class="hero">
   <div>
     <h1>{{ t.headline | safe }}</h1>
@@ -19,7 +20,7 @@ permalink: "{{ L.dir }}index.html"
   <h2>{{ t.expertise }}</h2>
   <ul class="grid">
     {%- for x in expertise %}
-    <li><h3>{{ x | tr("title", code) }}</h3><p>{{ x | tr("text", code) }}</p><p class="soft">{{ t.see }} <a href="{{ x.proof.url }}">{{ x.proof | tr("label", code) }}</a></p></li>
+    <li>{{ mark(x.mark) }}<h3>{{ x | tr("title", code) }}</h3><p>{{ x | tr("text", code) }}</p><p class="soft">{{ t.see }} <a href="{{ x.proof.url }}">{{ x.proof | tr("label", code) }}</a></p></li>
     {%- endfor %}
   </ul>
   <p class="tools"><b>{{ t.tools }}</b> {{ t.toollist }}</p>

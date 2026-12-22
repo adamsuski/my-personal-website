@@ -1,30 +1,36 @@
-# Shown on the home page, in this order. "proof" is the example linked under each area.
-- title: Electricity market design
+# Shown on the home page, in this order. "proof" is the example linked under each area. "mark" is the drawing, from src/_includes/marks.njk.
+- mark: market
+  title: Electricity market design
   title_pl: "Projektowanie rynku energii"
   text: "Comparing market designs, from wholesale markets to capacity mechanisms, and showing what each one means for investment, reliability and cost."
   text_pl: "Porównywanie projektów rynku, od rynków hurtowych po mechanizmy mocowe, i ich wpływu na inwestycje, niezawodność i koszty."
   proof: {label: Testing alternative market designs, label_pl: "Testowanie projektów rynku", url: "https://ieeexplore.ieee.org/document/10465256"}
-- title: Regulation and policy
+- mark: rules
+  title: Regulation and policy
   title_pl: "Regulacje i polityka energetyczna"
   text: "Assessing reforms and support schemes for regulators and governments, so that problems show up in a model and not in the market."
   text_pl: "Ocena reform i mechanizmów wsparcia na potrzeby regulatorów i rządów, tak by problemy ujawniły się w modelu, a nie na rynku."
   proof: {label: Britain’s cap-and-floor scheme, label_pl: "Brytyjski mechanizm cap-and-floor", url: "https://link.springer.com/article/10.1007/s40518-026-00287-y"}
-- title: Power market modelling
+- mark: models
+  title: Power market modelling
   title_pl: "Modelowanie rynków energii"
   text: "Building equilibrium, game-theoretic and stochastic optimization models, from formulation to working code."
   text_pl: "Budowa modeli równowagi, teorii gier i optymalizacji stochastycznej, od sformułowania po działający kod."
   proof: {label: Nash-Cournot storage model, label_pl: "Model Nasha-Cournota z magazynem", url: "https://ieeexplore.ieee.org/document/10196040"}
-- title: Long-duration energy storage
+- mark: storage
+  title: Long-duration energy storage
   title_pl: "Długoterminowe magazynowanie energii"
   text: "Working out what storage is worth, how it can earn its revenue and what support it needs."
   text_pl: "Ocena wartości magazynów energii, ich źródeł przychodów i potrzebnego wsparcia."
   proof: {label: Storage profitability in India, label_pl: "Opłacalność magazynów w Indiach", url: "https://www.sciencedirect.com/science/article/pii/S2352152X25045177"}
-- title: Contracts and risk
+- mark: contracts
+  title: Contracts and risk
   title_pl: "Kontrakty i ryzyko"
   text: "Designing contracts that protect investors and consumers when the future is uncertain and risk is hard to hedge."
   text_pl: "Projektowanie kontraktów, które chronią inwestorów i odbiorców, gdy przyszłość jest niepewna, a ryzyko trudno zabezpieczyć."
   proof: {label: Contracting for storage, label_pl: "Kontrakty dla magazynów", url: "https://arxiv.org/abs/2607.13744"}
-- title: Adequacy and system planning
+- mark: adequacy
+  title: Adequacy and system planning
   title_pl: "Wystarczalność i planowanie systemu"
   text: "Testing whether a decarbonized system stays reliable, and planning the long-term investment it needs."
   text_pl: "Sprawdzanie, czy zdekarbonizowany system pozostaje niezawodny, i planowanie potrzebnych długoterminowych inwestycji."
