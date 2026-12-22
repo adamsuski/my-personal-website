@@ -31,7 +31,7 @@ Add a diary entry with a future date, such as `date: "2027-03-10"` and, for seve
 
 ## The map
 
-The home page map fills itself from the diary: add `place: vienna` to an entry. Place names and coordinates are in `src/_data/places.yaml`. A ring marks places still ahead, a full dot the rest. To show other words on the map than the title, add `map:` and `map_pl:`. Shaded countries are the ones listed in `src/_data/worked.yaml`.
+The home page map fills itself from the diary: add `place: vienna` to an entry. Place names, pop-up titles (`about:`) and coordinates are in `src/_data/places.yaml`. A ring marks places still ahead, a full dot the rest. To show other words on the map than the title, add `map:` and `map_pl:`. Shaded countries are the ones listed in `src/_data/worked.yaml`.
 
 ## Photos in the diary
 

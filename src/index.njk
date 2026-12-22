@@ -65,10 +65,10 @@ permalink: "{{ L.dir }}index.html"
   <div class="window" hidden aria-live="polite">
     <button type="button" aria-label="{{ t.close }}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.5"/></svg></button>
     {%- for p in places %}
-    <div id="place-{{ p.id }}" class="place" hidden><h3>{{ p | tr("name", code) }}</h3>{% if p.events.length %}<ul>{% for e in p.events %}{{ line(e) }}{% endfor %}</ul>{% endif %}</div>
+    <div id="place-{{ p.id }}" class="place" hidden><h3>{{ (p | tr("about", code)) or (p | tr("name", code)) }}</h3>{% if p.events.length %}<ul>{% for e in p.events %}{{ line(e) }}{% endfor %}</ul>{% endif %}</div>
     {%- endfor %}
     {%- for c in worked %}
-    <div id="place-{{ c.id }}" class="place" hidden><h3>{{ c | tr("name", code) }}</h3><p class="soft">{{ t.project }}</p>{% if c.work %}<ul>{% for e in c.work %}{{ line(e) }}{% endfor %}</ul>{% endif %}</div>
+    <div id="place-{{ c.id }}" class="place" hidden><h3>{{ (c | tr("about", code)) or (c | tr("name", code)) }}</h3><p class="soft">{{ t.project }}</p>{% if c.work %}<ul>{% for e in c.work %}{{ line(e) }}{% endfor %}</ul>{% endif %}</div>
     {%- endfor %}
   </div>
 </section>

@@ -1,25 +1,26 @@
 # Places on the home page map. A diary entry appears here when it has "place: <name on the left>".
 # To add a place, give its latitude (at) and longitude, as shown when you right-click a spot in Google Maps.
+# "about" is the title of its pop-up and window; without it, the name is used. Update it when a new kind of event is added.
 # "also" holds things from the CV that have no diary entry.
-manchester: {name: Manchester, at: [53.47, -2.23]}
-san-francisco: {name: San Francisco, at: [37.77, -122.42]}
-paris: {name: Paris-Saclay, at: [48.71, 2.17]}
-cambridge: {name: Cambridge, at: [52.20, 0.12]}
-santiago: {name: Santiago, at: [-33.45, -70.67]}
-vienna: {name: Vienna, name_pl: Wiedeń, at: [48.21, 16.37]}
-trondheim: {name: Trondheim, at: [63.43, 10.40]}
-edinburgh: {name: Edinburgh, name_pl: Edynburg, at: [55.95, -3.19]}
-melbourne: {name: Melbourne, at: [-37.80, 144.96]}
-austin: {name: Austin, at: [30.27, -97.74]}
-ithaca: {name: Ithaca, at: [42.45, -76.48]}
-durham: {name: Durham, at: [54.77, -1.58]}
-copenhagen: {name: Copenhagen, name_pl: Kopenhaga, at: [55.79, 12.52], also: [{date: "2019", to: "2022", type: Study, title: "Master’s at the Technical University of Denmark", title_pl: "Studia magisterskie na DTU"}]}
-london: {name: London, name_pl: Londyn, at: [51.50, -0.17], also: [{date: "2024", to: now, type: Research, title: "Research at Imperial College London", title_pl: "Badania w Imperial College London"}]}
-abu-dhabi: {name: Abu Dhabi, name_pl: Abu Zabi, at: [24.45, 54.38]}
-orlando: {name: Orlando, at: [28.54, -81.38]}
-denver: {name: Denver, at: [39.74, -104.99]}
-glasgow: {name: Glasgow, at: [55.86, -4.25]}
-krakow: {name: Kraków, at: [50.06, 19.94], also: [{date: "2015", to: "2019", type: Study, title: "Bachelor’s at Cracow University of Technology", title_pl: "Studia inżynierskie na Politechnice Krakowskiej"}]}
+manchester: {name: Manchester, about: "UK and world energy storage conference in Manchester", about_pl: "Brytyjska i światowa konferencja o magazynowaniu energii w Manchesterze", at: [53.47, -2.23]}
+san-francisco: {name: San Francisco, about: "IEEE power and energy conference in San Francisco", about_pl: "Konferencja energetyczna IEEE w San Francisco", at: [37.77, -122.42]}
+paris: {name: Paris-Saclay, about: "Winter school in energy economics near Paris", about_pl: "Szkoła zimowa z ekonomii energii pod Paryżem", at: [48.71, 2.17]}
+cambridge: {name: Cambridge, about: "Energy policy seminars at the University of Cambridge", about_pl: "Seminaria o polityce energetycznej na Uniwersytecie Cambridge", at: [52.20, 0.12]}
+santiago: {name: Santiago, about: "Research exchange and IAEE conference in Santiago, Chile", about_pl: "Wymiana badawcza i konferencja IAEE w Santiago w Chile", at: [-33.45, -70.67]}
+vienna: {name: Vienna, name_pl: Wiedeń, about: "Conferences on operational research and climate scenarios in Vienna", about_pl: "Konferencje o badaniach operacyjnych i scenariuszach klimatycznych w Wiedniu", at: [48.21, 16.37]}
+trondheim: {name: Trondheim, about: "European energy market conference in Trondheim, Norway", about_pl: "Konferencja o europejskim rynku energii w Trondheim w Norwegii", at: [63.43, 10.40]}
+edinburgh: {name: Edinburgh, name_pl: Edynburg, about: "UK energy storage conference in Edinburgh", about_pl: "Brytyjska konferencja o magazynowaniu energii w Edynburgu", at: [55.95, -3.19]}
+melbourne: {name: Melbourne, about: "Research exchange and talks in Melbourne, Australia", about_pl: "Wymiana badawcza i wystąpienia w Melbourne w Australii", at: [-37.80, 144.96]}
+austin: {name: Austin, about: "Award-winning poster at the IEEE conference in Austin, Texas", about_pl: "Nagrodzony poster na konferencji IEEE w Austin w Teksasie", at: [30.27, -97.74]}
+ithaca: {name: Ithaca, about: "Research exchange at Cornell University in Ithaca, New York", about_pl: "Wymiana badawcza na Cornell University w Ithace w stanie Nowy Jork", at: [42.45, -76.48]}
+durham: {name: Durham, about: "Seminar for young energy economists in Durham", about_pl: "Seminarium młodych ekonomistów energii w Durham", at: [54.77, -1.58]}
+copenhagen: {name: Copenhagen, name_pl: Kopenhaga, about: "Master’s degree and summer school in Copenhagen", about_pl: "Studia magisterskie i szkoła letnia w Kopenhadze", at: [55.79, 12.52], also: [{date: "2019", to: "2022", type: Study, title: "Master’s at the Technical University of Denmark", title_pl: "Studia magisterskie na DTU"}]}
+london: {name: London, name_pl: Londyn, about: "Research at Imperial College London", about_pl: "Badania w Imperial College London", at: [51.50, -0.17], also: [{date: "2024", to: now, type: Research, title: "Research at Imperial College London", title_pl: "Badania w Imperial College London"}]}
+abu-dhabi: {name: Abu Dhabi, name_pl: Abu Zabi, about: "Student energy summit and COP28 in the United Arab Emirates", about_pl: "Studencki szczyt energetyczny i COP28 w Zjednoczonych Emiratach Arabskich", at: [24.45, 54.38]}
+orlando: {name: Orlando, about: "IEEE power and energy conference in Orlando, Florida", about_pl: "Konferencja energetyczna IEEE w Orlando na Florydzie", at: [28.54, -81.38]}
+denver: {name: Denver, about: "Energy modelling and IEEE conferences in Denver, Colorado", about_pl: "Konferencje o modelowaniu energetycznym i IEEE w Denver w Kolorado", at: [39.74, -104.99]}
+glasgow: {name: Glasgow, about: "Youth climate conference and COP26 in Glasgow", about_pl: "Młodzieżowa konferencja klimatyczna i COP26 w Glasgow", at: [55.86, -4.25]}
+krakow: {name: Kraków, about: "Bachelor’s degree and thesis in Kraków", about_pl: "Studia inżynierskie i praca dyplomowa w Krakowie", at: [50.06, 19.94], also: [{date: "2015", to: "2019", type: Study, title: "Bachelor’s at Cracow University of Technology", title_pl: "Studia inżynierskie na Politechnice Krakowskiej"}]}
 # Two cities in one dot: they sit almost on top of each other on a world map. The Johns Hopkins seminar has no date yet.
-washington: {name: Washington DC and Baltimore, name_pl: Waszyngton i Baltimore, at: [39.05, -76.9], also: [{title: "Seminar at Johns Hopkins University", title_pl: "Seminarium na Johns Hopkins University", url: ""}]}
-florence: {name: Florence, name_pl: Florencja, at: [43.77, 11.26]}
+washington: {name: Washington DC and Baltimore, name_pl: Waszyngton i Baltimore, about: "Electricity market conference and seminar in Washington DC and Baltimore", about_pl: "Konferencja o rynkach energii i seminarium w Waszyngtonie i Baltimore", at: [39.05, -76.9], also: [{title: "Seminar at Johns Hopkins University", title_pl: "Seminarium na Johns Hopkins University", url: ""}]}
+florence: {name: Florence, name_pl: Florencja, about: "Research school on energy regulation in Florence", about_pl: "Szkoła badawcza o regulacji energetyki we Florencji", at: [43.77, 11.26]}
