@@ -256,6 +256,7 @@ dialog form button:focus-visible{border-radius:50%}
 
 /* The statement that opens Expertise */
 .support{margin-top:1.25rem;max-width:26em;font-size:clamp(1.625rem,3.7vw,2.625rem);font-weight:500;line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+h1.support{margin-top:0}
 .support b{font-weight:inherit;color:var(--orange)}
 .support+.grid{margin-top:3.5rem}
 .support+.intro{margin-top:1.75rem}
