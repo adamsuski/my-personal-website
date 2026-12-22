@@ -1,0 +1,13 @@
+# Countries shaded on the home page map because a project covered them. "codes" are ISO country numbers.
+# A country too small to shade needs "at" (latitude, longitude) and gets a small dot in the same colour.
+- {name: Denmark, name_pl: Dania, codes: ["208"]}
+- {name: Ecuador, name_pl: Ekwador, codes: ["218"]}
+- {name: Georgia, name_pl: Gruzja, codes: ["268"]}
+- {name: India, name_pl: Indie, codes: ["356"]}
+- {name: Malawi, codes: ["454"]}
+- {name: Maldives, name_pl: Malediwy, at: [4.18, 73.51]}
+- {name: Philippines, name_pl: Filipiny, codes: ["608"]}
+- {name: Poland, name_pl: Polska, codes: ["616"]}
+- {name: Ukraine, name_pl: Ukraina, codes: ["804"]}
+# The 15 countries in the World Bank report "Accelerating Liquid Fuel Reduction in West Africa".
+- {name: West Africa, name_pl: Afryka Zachodnia, codes: ["204", "854", "384", "270", "288", "324", "624", "430", "466", "478", "562", "566", "686", "694", "768"]}

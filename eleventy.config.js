@@ -76,16 +76,19 @@ export default function (cfg) {
   cfg.addFilter("ahead", (items) => items.filter(isAhead).sort((a, b) => String(a.date).localeCompare(String(b.date))));
   // The home page map: each place with what happened there, newest first. "next" marks a place still ahead.
   cfg.addGlobalData("maps", () => views);
+  const newest = (p) => String(p.events[0]?.date || "");
+  const inside = (v, [x, y]) => x > 0 && y > 0 && x < v.width && y < v.height;
+  cfg.addFilter("shaded", (v, worked) => worked.map((c) => ({ ...c, path: c.codes && v.draw(c.codes), xy: c.at && v.at(c.at) }))
+    .filter((c) => c.path || (c.xy && inside(v, c.xy))));
   cfg.addFilter("onMap", (diary, places) => {
     const unknown = diary.find((d) => d.place && !places[d.place]);
     if (unknown) throw new Error(`The diary uses the place "${unknown.place}", but src/_data/places.yaml does not have it.`);
     return Object.entries(places).map(([id, p]) => {
       const entries = diary.filter((d) => d.place === id);
-      const events = [...entries.map((d) => ({ ...d, url: `diary.html#${entryId(d)}` })), ...(p.also || []).map((d) => ({ ...d, url: "cv.html" }))]
-        .sort((a, b) => String(b.date).localeCompare(String(a.date)));
-      return { ...p, id, events, next: entries.some(isAhead), dots: views.map((v) => ({ view: v.id, xy: v.at(p.at) }))
-        .filter(({ view, xy: [x, y] }) => views.some((v) => v.id === view && x > 0 && y > 0 && x < v.width && y < v.height)) };
-    }).filter((p) => p.events.length).sort((a, b) => String(b.events[0].date).localeCompare(String(a.events[0].date)));
+      const events = [...entries.map((d) => ({ ...d, url: `diary.html#${entryId(d)}` })), ...(p.also || []).map((d) => ({ url: "cv.html", ...d }))]
+        .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+      return { ...p, id, events, next: entries.some(isAhead), dots: views.map((v) => ({ v, view: v.id, xy: v.at(p.at) })).filter((d) => inside(d.v, d.xy)) };
+    }).filter((p) => p.also || p.events.length).sort((a, b) => newest(b).localeCompare(newest(a)));
   });
   cfg.addFilter("past", (items) => items.filter((d) => !isAhead(d)));
   // Translates the months inside a written date, such as "Feb 2021 – Jun 2024".

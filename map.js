@@ -1,13 +1,24 @@
 // Draws the home page map: land outlines, plus one dot for each place in places.yaml.
 import { createRequire } from "node:module";
-import { geoNaturalEarth1, geoConicConformal, geoPath } from "d3-geo";
+import { geoNaturalEarth1, geoConicConformal, geoContains, geoPath } from "d3-geo";
 import { merge } from "topojson-client";
 
 const require = createRequire(import.meta.url);
-const land = (scale) => {
+const load = (scale) => {
   const world = require(`world-atlas/countries-${scale}.json`);
+  const { countries } = world.objects;
+  // The source draws Crimea with Russia. Here it belongs to Ukraine, as the UN General Assembly recognizes.
+  const russia = countries.geometries.find((g) => g.id === "643");
+  const ukraine = countries.geometries.find((g) => g.id === "804");
+  const crimea = (arcs) => geoContains({ type: "Polygon", coordinates: merge(world, [{ type: "Polygon", arcs }]).coordinates[0] }, [34.2, 45.3]);
+  const moved = russia.arcs.filter(crimea);
+  if (moved.length) {
+    russia.arcs = russia.arcs.filter((a) => !moved.includes(a));
+    ukraine.arcs = [...(ukraine.type === "Polygon" ? [ukraine.arcs] : ukraine.arcs), ...moved];
+    ukraine.type = "MultiPolygon";
+  }
   // Antarctica is left out: it takes a lot of room and has no dots.
-  return merge(world, world.objects.countries.geometries.filter((g) => g.id !== "010"));
+  return (codes) => merge(world, countries.geometries.filter((g) => (codes ? codes.includes(g.id) : g.id !== "010")));
 };
 const box = (w, s, e, n) => ({ type: "MultiPoint", coordinates: [[w, s], [w, n], [e, s], [e, n], [(w + e) / 2, s], [(w + e) / 2, n]] });
 
@@ -25,10 +36,12 @@ const tidy = (path) => path.split("M").slice(1).map((ring) => {
 
 const view = (id, width, height, projection, area, scale) => {
   projection.fitExtent([[0, 0], [width, height]], area).clipExtent([[0, 0], [width, height]]).precision(1);
-  return { id, width, height, land: tidy(geoPath(projection).digits(1)(land(scale))), at: ([lat, lon]) => projection([lon, lat]) };
+  const shapes = load(scale);
+  const draw = (codes) => tidy(geoPath(projection).digits(1)(shapes(codes)) || "");
+  return { id, width, height, land: draw(), draw, at: ([lat, lon]) => projection([lon, lat]) };
 };
 
 export const views = [
   view("world", 720, 380, geoNaturalEarth1(), box(-168, -55, 178, 76), "110m"),
-  view("europe", 340, 380, geoConicConformal().rotate([-7, 0]).parallels([45, 62]), box(-9, 45, 23, 65), "50m"),
+  view("europe", 340, 380, geoConicConformal().rotate([-7, 0]).parallels([45, 62]), box(-9, 43, 23, 65), "50m"),
 ];

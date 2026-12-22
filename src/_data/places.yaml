@@ -20,3 +20,7 @@ orlando: {name: Orlando, at: [28.54, -81.38], also: [{date: "2023", type: Event,
 denver: {name: Denver, at: [39.74, -104.99], also: [{date: "2022", type: Event, title: "IEEE PES General Meeting 2022"}]}
 glasgow: {name: Glasgow, at: [55.86, -4.25]}
 krakow: {name: Kraków, at: [50.06, 19.94], also: [{date: "2015", to: "2019", type: Study, title: "Bachelor’s at Cracow University of Technology", title_pl: "Studia inżynierskie na Politechnice Krakowskiej"}]}
+washington: {name: Washington DC, name_pl: Waszyngton, at: [38.90, -77.04], also: [{title: "World Bank", title_pl: "Bank Światowy"}]}
+# No dates or details from Adam yet for Washington, Baltimore and Florence.
+baltimore: {name: Baltimore, at: [39.33, -76.62], also: [{title: "Johns Hopkins University", url: ""}]}
+florence: {name: Florence, name_pl: Florencja, at: [43.77, 11.26], also: []}
