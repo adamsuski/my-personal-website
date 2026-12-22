@@ -15,8 +15,8 @@
   dates: 2021 – 2024
   place: World Bank
   place_pl: "Bank Światowy"
-  text: A long-term planning model for power systems, co-developed at the World Bank and applied to country studies including Poland, the Maldives and West Africa.
-  text_pl: "Model długoterminowego planowania systemów elektroenergetycznych, współtworzony w Banku Światowym i zastosowany m.in. w analizach dla Polski, Malediwów i Afryki Zachodniej."
+  text: A long-term planning model for power systems, co-developed at the World Bank and applied to country studies including Poland, Ukraine, the Maldives and West Africa. In my three years with the team I saw it quietly support power planning across the developing world. It is now open source.
+  text_pl: "Model długoterminowego planowania systemów elektroenergetycznych, współtworzony w Banku Światowym i zastosowany m.in. w analizach dla Polski, Ukrainy, Malediwów i Afryki Zachodniej. Po trzech latach w zespole wiem, jak po cichu wspiera planowanie energetyki w krajach rozwijających się. Dziś jest otwartoźródłowy."
 - title: Testing electricity market reforms
   title_pl: "Testowanie reform rynku energii"
   type: Policy
@@ -49,14 +49,24 @@
   links:
     - {label: Report, label_pl: "Raport", url: "https://www.esmap.org/E-Mobility_and_Power_Systems"}
     - {label: Maldives paper, label_pl: "Artykuł o Malediwach", url: "https://ieeexplore.ieee.org/document/9530709"}
+- title: Decarbonization roadmap for Poland
+  title_pl: "Plan dekarbonizacji dla Polski"
+  type: Policy
+  dates: "2022"
+  place: World Bank
+  place_pl: "Bank Światowy"
+  text: Power system modelling behind the World Bank’s Country Economic Memorandum for Poland. I was proud to work on the green transition of my home country.
+  text_pl: "Modelowanie systemu elektroenergetycznego na potrzeby raportu Banku Światowego o polskiej gospodarce. To dla mnie powód do dumy: praca nad zieloną transformacją własnego kraju."
+  links:
+    - {label: Report, label_pl: "Raport", url: "https://www.worldbank.org/en/country/poland/publication/poland-cem"}
 - title: Stranded costs of coal plants
   title_pl: "Koszty osierocone elektrowni węglowych"
   type: Modelling tool
   dates: "2022"
   place: World Bank
   place_pl: "Bank Światowy"
-  text: An optimization tool that estimates the cost of retiring coal plants early along different decarbonization pathways.
-  text_pl: "Narzędzie optymalizacyjne, które szacuje koszt wcześniejszego zamykania elektrowni węglowych przy różnych ścieżkach dekarbonizacji."
+  text: An optimization tool that estimates the cost of retiring coal plants early along different decarbonization pathways, with a case study of the Philippines.
+  text_pl: "Narzędzie optymalizacyjne, które szacuje koszt wcześniejszego zamykania elektrowni węglowych przy różnych ścieżkach dekarbonizacji, ze studium przypadku Filipin."
   links:
     - {label: Paper, label_pl: "Artykuł", url: "https://www.sciencedirect.com/science/article/pii/S0973082622002022"}
 - title: FlexSUS

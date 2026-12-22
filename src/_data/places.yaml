@@ -6,7 +6,7 @@ san-francisco: {name: San Francisco, at: [37.77, -122.42]}
 paris: {name: Paris-Saclay, at: [48.71, 2.17]}
 cambridge: {name: Cambridge, at: [52.20, 0.12]}
 santiago: {name: Santiago, at: [-33.45, -70.67]}
-vienna: {name: Vienna, name_pl: Wiedeń, at: [48.21, 16.37], also: [{date: "2022", type: Event, title: "Scenarios Forum, IIASA"}]}
+vienna: {name: Vienna, name_pl: Wiedeń, at: [48.21, 16.37]}
 trondheim: {name: Trondheim, at: [63.43, 10.40]}
 edinburgh: {name: Edinburgh, name_pl: Edynburg, at: [55.95, -3.19]}
 melbourne: {name: Melbourne, at: [-37.80, 144.96]}
@@ -14,12 +14,12 @@ austin: {name: Austin, at: [30.27, -97.74]}
 ithaca: {name: Ithaca, at: [42.45, -76.48]}
 durham: {name: Durham, at: [54.77, -1.58]}
 copenhagen: {name: Copenhagen, name_pl: Kopenhaga, at: [55.79, 12.52], also: [{date: "2019", to: "2022", type: Study, title: "Master’s at the Technical University of Denmark", title_pl: "Studia magisterskie na DTU"}]}
-london: {name: London, name_pl: Londyn, at: [51.50, -0.17], also: [{date: "2024", to: now, type: Research, title: "Research at Imperial College London", title_pl: "Badania w Imperial College London"}, {date: "2019-07", type: Talk, title: "Student Energy Summit 2019"}]}
+london: {name: London, name_pl: Londyn, at: [51.50, -0.17], also: [{date: "2024", to: now, type: Research, title: "Research at Imperial College London", title_pl: "Badania w Imperial College London"}]}
 abu-dhabi: {name: Abu Dhabi, name_pl: Abu Zabi, at: [24.45, 54.38]}
-orlando: {name: Orlando, at: [28.54, -81.38], also: [{date: "2023", type: Event, title: "IEEE PES General Meeting 2023"}]}
-denver: {name: Denver, at: [39.74, -104.99], also: [{date: "2022", type: Event, title: "IEEE PES General Meeting 2022"}]}
+orlando: {name: Orlando, at: [28.54, -81.38]}
+denver: {name: Denver, at: [39.74, -104.99]}
 glasgow: {name: Glasgow, at: [55.86, -4.25]}
 krakow: {name: Kraków, at: [50.06, 19.94], also: [{date: "2015", to: "2019", type: Study, title: "Bachelor’s at Cracow University of Technology", title_pl: "Studia inżynierskie na Politechnice Krakowskiej"}]}
 # Two cities in one dot: they sit almost on top of each other on a world map. No dates or details from Adam yet.
 washington: {name: Washington DC and Baltimore, name_pl: Waszyngton i Baltimore, at: [39.05, -76.9], also: [{title: "World Bank", title_pl: "Bank Światowy"}, {title: "Seminar at Johns Hopkins University", title_pl: "Seminarium na Johns Hopkins University", url: ""}]}
-florence: {name: Florence, name_pl: Florencja, at: [43.77, 11.26], also: []}
+florence: {name: Florence, name_pl: Florencja, at: [43.77, 11.26]}
