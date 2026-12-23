@@ -222,6 +222,18 @@ dialog form button:focus-visible{border-radius:50%}
 .turn button{width:2.75rem;height:2.75rem;display:grid;place-items:center;border:0;border-radius:50%;background:var(--fill);color:var(--ink);cursor:pointer;transition:background .15s,color .15s}
 .turn button:hover{background:var(--orange);color:#16181a}
 
+
+/* Logo strip on the home page: a slow window of partner logos, paused on hover */
+.partners{margin-top:2.5rem}
+.strip{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.track ul{display:flex;align-items:center;gap:4rem;padding-right:4rem}
+.strip img{display:block;width:auto;max-width:none;filter:grayscale(1);opacity:.8;transition:filter .2s,opacity .2s}
+.strip img:hover{filter:none;opacity:1}
+.strip:hover .track{animation-play-state:paused}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.track ul[aria-hidden]{display:none}}
+
 /* Expertise page */
 .how{margin-top:1rem;max-width:36em;font-size:1.25rem;line-height:1.5;text-wrap:pretty}
 .band{padding:clamp(1.75rem,4vw,3rem);border-radius:.75rem;background:#14337d;color:#fff}

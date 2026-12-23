@@ -15,6 +15,22 @@ permalink: "{{ L.dir }}index.html"
   <img src="{{ root }}adam-suski.jpg" width="960" height="1200" alt="{{ t.photo }}">
 </section>
 
+<section class="partners" aria-label="{{ t.partners }}">
+  <div class="strip">
+    <div class="track">
+      <ul>
+        <li><img src="{{ root }}logos-strip/hofor.svg" alt="HOFOR" height="28"></li>
+        <li><img src="{{ root }}logos-strip/pas-igsmie.svg" alt="Polish Academy of Sciences, IGSMiE" height="40"></li>
+        <li><img src="{{ root }}logos-strip/dtu.svg" alt="DTU" height="44"></li>
+      </ul>
+      <ul aria-hidden="true">
+        <li><img src="{{ root }}logos-strip/hofor.svg" alt="" height="28"></li>
+        <li><img src="{{ root }}logos-strip/pas-igsmie.svg" alt="" height="40"></li>
+        <li><img src="{{ root }}logos-strip/dtu.svg" alt="" height="44"></li>
+      </ul>
+    </div>
+  </div>
+</section>
 <div class="lines" aria-hidden="true"></div>
 <section id="expertise">
   <h2 class="support">{{ t.support | safe }}</h2>

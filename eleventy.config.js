@@ -127,7 +127,7 @@ export default function (cfg) {
   });
 
   cfg.addDataExtension("yaml", (text) => yaml.load(text));
-  cfg.addPassthroughCopy({ "src/fonts": "fonts", "src/*.{css,js,svg,jpg,txt}": "." });
+  cfg.addPassthroughCopy({ "src/fonts": "fonts", "src/*.{css,js,svg,jpg,txt}": ".", "src/logos-strip": "logos-strip" });
 
   // "2025-08" -> "Aug 2025", "2026" -> "2026"
   cfg.addFilter("when", (d, code) => {
