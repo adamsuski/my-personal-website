@@ -54,7 +54,10 @@ section+section{margin-top:clamp(4.5rem,10vw,7.5rem)}
 .hero{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
 .hero img{width:100%;height:auto;border-radius:.75rem;display:block}
 .hero p{max-width:52ch;margin-top:1.5rem;color:var(--soft);font-size:1.125rem}
+.hero .links{align-items:center}
 .hero .links a{color:var(--ink);font-size:1.0625rem}
+.hero .links a.pill{padding:.375rem 1.125rem;border-radius:2rem;background:var(--orange);color:#16181a;font-weight:500;text-decoration:none}
+.hero .links a.pill:hover{background:var(--ink);color:var(--bg)}
 .hero .links a:hover{color:var(--accent)}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 2rem}
 .intro{margin-top:.75rem;color:var(--soft);font-size:1.125rem}
@@ -141,6 +144,12 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}@view-transition{navigation:none}}
 .nb{white-space:nowrap}
 footer .links a{padding-top:0}
+/* Contact: a larger invitation and the email as a button, on every page */
+footer{align-items:center}
+footer>p:first-child{flex:1 1 20rem;max-width:30em;font-size:1.25rem;font-weight:500;line-height:1.4;text-wrap:balance}
+footer .links{align-items:center}
+footer .links a[href^="mailto:"]{padding:.625rem 1.25rem;border-radius:2rem;background:var(--orange);color:#16181a;font-weight:500;text-decoration:none}
+footer .links a[href^="mailto:"]:hover{background:var(--ink);color:var(--bg)}
 dialog:focus-visible{outline:none;border-radius:1rem}
 dialog form button:focus-visible{border-radius:50%}
 
