@@ -123,7 +123,11 @@ export default function (cfg) {
   // The list of pages that search engines read.
   cfg.on("eleventy.after", ({ results }) => {
     const pages = results.filter((r) => r.url && r.url !== false && String(r.outputPath).endsWith(".html")).map((r) => full(r.url, "/")).sort();
-    fs.writeFileSync("_site/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((u) => `<url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
+    // Each page lists its English and Polish versions, so search engines can match the right language.
+    const known = new Set(pages);
+    const alternates = (u) => [`${SITE}/`, `${SITE}/pl/`].map((root) => (u.startsWith(`${SITE}/pl/`) ? u.replace(`${SITE}/pl/`, root) : u.replace(`${SITE}/`, root))).filter((v) => known.has(v));
+    const altLinks = (u) => alternates(u).map((v) => `<xhtml:link rel="alternate" hreflang="${v.includes("/pl/") ? "pl" : "en"}" href="${v}"/>`).join("");
+    fs.writeFileSync("_site/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${pages.map((u) => `<url><loc>${u}</loc>${altLinks(u)}</url>`).join("\n")}\n</urlset>\n`);
   });
 
   cfg.addDataExtension("yaml", (text) => yaml.load(text));

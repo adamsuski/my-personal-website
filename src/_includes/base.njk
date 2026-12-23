@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ (title or t[nav]) + " | " if title or nav }}Adam Suski</title>
+<title>{% if title or nav %}{{ (title or t[nav]) + " | " }}Adam Suski{% else %}{{ t.hometitle }}{% endif %}</title>
 <meta name="description" content="{{ description or summary or (aboutme[code].lead if nav == "about") or t[{expertise: "expertiseintro", publications: "pubsintro", projects: "projectsintro", blog: "blogintro", diary: "diaryintro", cv: "cvintro"}[nav]] or t.description }}">
 {% set address = page.url | full(page.url) %}<link rel="canonical" href="{{ address }}">
 {%- if file or pair %}
