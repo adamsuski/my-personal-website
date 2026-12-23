@@ -294,3 +294,6 @@ dialog form button:focus-visible{border-radius:50%}
 .support b{font-weight:inherit;color:var(--orange)}
 .support+.grid{margin-top:3.5rem}
 .support+.intro{margin-top:1.75rem}
+
+/* Partner logos are drawn for white, so dark mode gives them a light panel. */
+@media (prefers-color-scheme:dark){.partners .strip{background:#fff;border-radius:10px;padding-block:.7rem}}
