@@ -20,23 +20,23 @@ permalink: "{{ L.dir }}index.html"
   <div class="strip">
     <div class="track">
       <ul>
-        <li><img src="{{ root }}logos-strip/hofor.svg" alt="HOFOR" height="28"></li>
-        <li><img src="{{ root }}logos-strip/pas-igsmie.svg" alt="Polish Academy of Sciences, IGSMiE" height="40"></li>
-        <li><img src="{{ root }}logos-strip/dtu.svg" alt="DTU" height="44"></li>
-        <li><img src="{{ root }}logos-strip/world-bank.webp" alt="World Bank" height="36"></li>
-        <li><img src="{{ root }}logos-strip/puc.webp" alt="Pontificia Universidad Católica de Chile" height="40"></li>
-        <li><img src="{{ root }}logos-strip/melbourne.webp" alt="University of Melbourne" height="36"></li>
-        <li><img src="{{ root }}logos-strip/cornell.webp" alt="Cornell University" height="36"></li>
+        <li><a href="projects.html#copenhagen-heat-and-power-model"><img src="{{ root }}logos-strip/hofor.svg" alt="HOFOR" height="28"></a></li>
+        <li><a href="projects.html#hybrid-energy-systems-for-remote-areas"><img src="{{ root }}logos-strip/pas-igsmie.svg" alt="Polish Academy of Sciences, IGSMiE" height="40"></a></li>
+        <li><a href="diary.html#2024-05-27-dtu-pes-summer-school"><img src="{{ root }}logos-strip/dtu.svg" alt="DTU" height="44"></a></li>
+        <li><a href="projects.html#electricity-planning-model"><img src="{{ root }}logos-strip/world-bank.webp" alt="World Bank" height="36"></a></li>
+        <li><a href="diary.html#2026-07-santiago-chile"><img src="{{ root }}logos-strip/puc.webp" alt="Pontificia Universidad Católica de Chile" height="40"></a></li>
+        <li><a href="diary.html#2025-11-melbourne-australia"><img src="{{ root }}logos-strip/melbourne.webp" alt="University of Melbourne" height="36"></a></li>
+        <li><a href="diary.html#2025-05-ithaca-new-york"><img src="{{ root }}logos-strip/cornell.webp" alt="Cornell University" height="36"></a></li>
         <li><img src="{{ root }}logos-strip/student-energy.webp" alt="Student Energy" height="40"></li>
       </ul>
       <ul aria-hidden="true">
-        <li><img src="{{ root }}logos-strip/hofor.svg" alt="" height="28"></li>
-        <li><img src="{{ root }}logos-strip/pas-igsmie.svg" alt="" height="40"></li>
-        <li><img src="{{ root }}logos-strip/dtu.svg" alt="" height="44"></li>
-        <li><img src="{{ root }}logos-strip/world-bank.webp" alt="" height="36"></li>
-        <li><img src="{{ root }}logos-strip/puc.webp" alt="" height="40"></li>
-        <li><img src="{{ root }}logos-strip/melbourne.webp" alt="" height="36"></li>
-        <li><img src="{{ root }}logos-strip/cornell.webp" alt="" height="36"></li>
+        <li><a tabindex="-1" href="projects.html#copenhagen-heat-and-power-model"><img src="{{ root }}logos-strip/hofor.svg" alt="" height="28"></a></li>
+        <li><a tabindex="-1" href="projects.html#hybrid-energy-systems-for-remote-areas"><img src="{{ root }}logos-strip/pas-igsmie.svg" alt="" height="40"></a></li>
+        <li><a tabindex="-1" href="diary.html#2024-05-27-dtu-pes-summer-school"><img src="{{ root }}logos-strip/dtu.svg" alt="" height="44"></a></li>
+        <li><a tabindex="-1" href="projects.html#electricity-planning-model"><img src="{{ root }}logos-strip/world-bank.webp" alt="" height="36"></a></li>
+        <li><a tabindex="-1" href="diary.html#2026-07-santiago-chile"><img src="{{ root }}logos-strip/puc.webp" alt="" height="40"></a></li>
+        <li><a tabindex="-1" href="diary.html#2025-11-melbourne-australia"><img src="{{ root }}logos-strip/melbourne.webp" alt="" height="36"></a></li>
+        <li><a tabindex="-1" href="diary.html#2025-05-ithaca-new-york"><img src="{{ root }}logos-strip/cornell.webp" alt="" height="36"></a></li>
         <li><img src="{{ root }}logos-strip/student-energy.webp" alt="" height="40"></li>
       </ul>
     </div>
@@ -47,7 +47,7 @@ permalink: "{{ L.dir }}index.html"
   <h2 class="support">{{ t.support | safe }}</h2>
   <ul class="grid lined">
     {%- for x in expertise %}
-    <li><h3>{{ x | tr("title", code) }}</h3><p>{{ x | tr("text", code) }}</p><p class="soft">{{ t.see }} <a href="{{ x.proof.url }}">{{ x.proof | tr("label", code) }}</a></p></li>
+    <li><h3>{{ x | tr("title", code) }}</h3><p>{{ x | tr("text", code) }}</p><p class="soft">{{ t.see }} <a tabindex="-1" href="{{ x.proof.url }}">{{ x.proof | tr("label", code) }}</a></p></li>
     {%- endfor %}
   </ul>
   <a class="sign" href="expertise.html">
@@ -67,11 +67,11 @@ permalink: "{{ L.dir }}index.html"
 {% endif %}<section>
   <h2>{{ t.latest }}</h2>
   <ol class="rows">{% for d in collections.latest | mine(code) | newest %}{{ m.entry(d, t, code, root) }}{% endfor %}</ol>
-  <p class="links more"><a href="publications.html">{{ t.allpubs }}</a> <a href="blog.html">{{ t.blog }}</a> <a href="diary.html">{{ t.diary }}</a></p>
+  <p class="links more"><a tabindex="-1" href="publications.html">{{ t.allpubs }}</a> <a tabindex="-1" href="blog.html">{{ t.blog }}</a> <a tabindex="-1" href="diary.html">{{ t.diary }}</a></p>
 </section>
 
 {% set places = diary | onMap(places) %}
-{% macro line(e) %}<li>{% if e.date %}<span class="soft">{{ e | span(code) }}</span> {% endif %}{% if e.url %}<a href="{{ e.url }}">{{ e | tr("title", code) }}</a>{% else %}<span>{{ e | tr("title", code) }}</span>{% endif %}</li>{% endmacro %}
+{% macro line(e) %}<li>{% if e.date %}<span class="soft">{{ e | span(code) }}</span> {% endif %}{% if e.url %}<a tabindex="-1" href="{{ e.url }}">{{ e | tr("title", code) }}</a>{% else %}<span>{{ e | tr("title", code) }}</span>{% endif %}</li>{% endmacro %}
 <section class="map">
   <h2>{{ t.map }}</h2>
   <div class="views">
