@@ -225,6 +225,7 @@ dialog form button:focus-visible{border-radius:50%}
 
 /* Logo strip on the home page: a slow window of partner logos, paused on hover */
 .partners{margin-top:2.5rem}
+.partners-title{margin-bottom:.75rem;font-size:.9375rem;letter-spacing:.01em}
 .strip{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .track{display:flex;width:max-content;animation:slide 30s linear infinite}
 .track ul{display:flex;align-items:center;gap:4rem;padding-right:4rem}
