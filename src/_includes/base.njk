@@ -20,7 +20,7 @@
 <body>
 <a class="skip" href="#content">{{ t.skip }}</a>
 <header class="top">
-  <a class="name" href="{{ here }}index.html">Adam Suski</a>
+  <a class="name" href="{{ here }}index.html"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="60"/><rect class="cut" y="22" width="120" height="4"/><rect class="cut" y="34" width="120" height="6"/><rect class="cut" y="47" width="120" height="7"/></svg>Adam Suski</a>
   <nav aria-label="{{ t.menu }}">
     {%- for n in ["about","expertise","publications","projects","blog","diary","cv"] %}
     <a href="{{ here }}{{ n }}.html"{% if nav == n %} aria-current="page"{% endif %}>{{ t[n] }}</a>

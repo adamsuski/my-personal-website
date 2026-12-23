@@ -31,7 +31,14 @@ h3,h4{font-size:1.0625rem;line-height:1.45;text-wrap:pretty}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 2rem;padding:1.25rem 0}
 .top a{text-decoration:none;padding:.625rem 0}
 .name{font-weight:500;font-size:2.25rem;line-height:1.2;letter-spacing:-.02em;white-space:nowrap}
-.name::before{content:"";display:inline-block;width:.8125rem;height:.8125rem;border-radius:50%;background:var(--orange);margin-right:.625rem}
+/* The dot by the name sits at the middle of the capitals, and turns into the striped sun on hover */
+.name svg{width:.36em;height:.36em;margin-right:.34em;vertical-align:.175em;overflow:visible;fill:var(--orange);clip-path:inset(0);transition:scale .35s ease,translate .35s ease,clip-path .35s ease}
+.name rect{fill:var(--bg);transform-box:fill-box;transition:transform .3s ease}
+.name .cut{transform:scaleX(0);transform-origin:left}
+.name:is(:hover,:focus-visible) svg{scale:2.2;translate:-.07em .2em;clip-path:inset(0 0 50% 0)}
+.name:is(:hover,:focus-visible) rect{transform:none}
+.name:is(:hover,:focus-visible) .cut:nth-of-type(3){transition-delay:.08s}
+.name:is(:hover,:focus-visible) .cut:nth-of-type(4){transition-delay:.16s}
 ::selection{background:var(--orange);color:#16181a}
 nav{display:flex;gap:1.75rem}
 .top nav{margin-left:auto}
