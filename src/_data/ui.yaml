@@ -41,7 +41,7 @@ en:
   close: Close
   readmore: Read more
   all: All
-  pubsintro: "Journal articles, conference papers, working papers and World Bank reports. Some come with a short summary of the main finding."
+  pubsintro: "Journal articles, conference papers, working papers and reports."
   projectsintro: "Research, policy studies and modelling tools from Imperial, the World Bank and my earlier work."
   cvintro: "Researcher in electricity market design, regulation and modelling. Experience spans research at Imperial College London, market reform and power system planning at the World Bank, and optimization models for a Copenhagen utility and Danish municipalities."
   types: {}
@@ -92,7 +92,7 @@ pl:
   close: Zamknij
   readmore: Czytaj więcej
   all: Wszystkie
-  pubsintro: "Artykuły naukowe, referaty konferencyjne, artykuły robocze i raporty Banku Światowego. Przy niektórych dodałem krótkie podsumowanie najważniejszych wniosków."
+  pubsintro: "Artykuły naukowe, referaty konferencyjne, artykuły robocze i raporty."
   projectsintro: "Badania, analizy na potrzeby polityki energetycznej i narzędzia do modelowania. Powstały w Imperial College London, w Banku Światowym i we wcześniejszych latach."
   cvintro: "Projektowanie rynku energii, regulacje i modelowanie. Doświadczenie obejmuje badania w Imperial College London, reformy rynku i planowanie systemów w Banku Światowym oraz modele optymalizacyjne dla kopenhaskiego przedsiębiorstwa energetycznego i duńskich gmin."
   types:
