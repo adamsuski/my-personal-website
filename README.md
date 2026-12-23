@@ -73,7 +73,7 @@ Write here in Markdown.
 
 Every push to `main` publishes the site through GitHub Actions.
 
-Before launch, delete the `noindex` line in `src/_includes/base.njk` so Google can list the site.
+Google can list the site. The build writes `sitemap.xml`, and `src/robots.txt` points search engines to it.
 
 ## Colour
 

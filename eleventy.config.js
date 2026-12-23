@@ -4,6 +4,7 @@ import yaml from "js-yaml";
 import sharp from "sharp";
 import { views } from "./map.js";
 
+const SITE = "https://adamsuski.com"; // the public address, used for search engines
 const LATEST = 6; // how many updates the home page shows
 const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const MONTHS_PL = ["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru"];
@@ -116,8 +117,17 @@ export default function (cfg) {
     return html.replace(/>[^<]+/g, (text) => text.replace(/(?<=[\s>(„])([aiouwz]) (?=\S)/gi, "$1\u00a0"));
   });
 
+  // Full address of a page, given a link and the page it stands on.
+  const full = (link, from) => new URL(link, new URL(from, SITE)).href.replace(/\/index\.html$/, "/");
+  cfg.addFilter("full", full);
+  // The list of pages that search engines read.
+  cfg.on("eleventy.after", ({ results }) => {
+    const pages = results.filter((r) => r.url && r.url !== false && String(r.outputPath).endsWith(".html")).map((r) => full(r.url, "/")).sort();
+    fs.writeFileSync("_site/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((u) => `<url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
+  });
+
   cfg.addDataExtension("yaml", (text) => yaml.load(text));
-  cfg.addPassthroughCopy({ "src/fonts": "fonts", "src/*.{css,js,svg,jpg}": "." });
+  cfg.addPassthroughCopy({ "src/fonts": "fonts", "src/*.{css,js,svg,jpg,txt}": "." });
 
   // "2025-08" -> "Aug 2025", "2026" -> "2026"
   cfg.addFilter("when", (d, code) => {
