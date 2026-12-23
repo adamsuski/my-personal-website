@@ -9,14 +9,19 @@ permalink: "{{ L.dir }}about.html"
 {% set a = aboutme[code] %}
 <h1>{{ t[nav] }}</h1>
 <div class="about">
-  <p>{{ a.lead }}</p>
   {%- for s in a.sections %}
-  {% if s.heading %}<h2>{{ s.heading }}</h2>{% endif %}
-  {%- if s.photo %}{% set f = s.photo | photo %}
-  <figure><img src="{{ root }}{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" loading="lazy" alt="{{ s.photo.alt }}"><figcaption class="soft">{{ s.photo.caption }}</figcaption></figure>{% endif %}
-  {%- for p in s.text %}
-  <p>{{ p | links | logo(logos.imperial) | safe }}</p>
-  {%- endfor %}
+  <section>
+    {% if s.heading %}<h2>{{ s.heading }}</h2>{% endif %}
+    <div>
+      {%- if loop.first %}
+      <p>{{ a.lead }}</p>{% endif %}
+      {%- if s.photo %}{% set f = s.photo | photo %}
+      <figure><img src="{{ root }}{{ f.src }}" width="{{ f.width }}" height="{{ f.height }}" loading="lazy" alt="{{ s.photo.alt }}"><figcaption class="soft">{{ s.photo.caption }}</figcaption></figure>{% endif %}
+      {%- for p in s.text %}
+      <p>{{ p | links | logo(logos.imperial) | safe }}</p>
+      {%- endfor %}
+    </div>
+  </section>
   {%- endfor %}
   <p class="links"><a href="cv.html">{{ t.cv }}</a> <a href="expertise.html">{{ t.expertise }}</a> <a href="diary.html">{{ t.diary }}</a></p>
 </div>
