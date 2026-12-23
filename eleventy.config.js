@@ -179,7 +179,8 @@ export default function (cfg) {
   // Links inside a text are written as [words](address). "links" turns them into real links, "plain" keeps only the words.
   const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
   const safe = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
-  cfg.addFilter("links", (s) => safe(s).replace(LINK, '<a href="$2">$1</a>'));
+  // A sentence written as **words** is shown large.
+  cfg.addFilter("links", (s) => safe(s).replace(LINK, '<a href="$2">$1</a>').replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>"));
   cfg.addFilter("plain", (s) => String(s ?? "").replace(LINK, "$1"));
   // Takes "title_pl" on Polish pages when it exists, otherwise "title".
   cfg.addFilter("tr", (item, field, code) => item[`${field}_${code}`] ?? item[field]);

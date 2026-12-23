@@ -191,6 +191,7 @@ dialog form button:focus-visible{border-radius:50%}
 .about>section>div{grid-column:2;max-width:42rem}
 .about>section>div>:first-child{margin-top:0}
 .about p{margin-top:1.125rem;font-size:1.125rem;text-wrap:pretty}
+.about strong{display:block;margin-top:1.25rem;padding-left:1.25rem;border-left:4px solid var(--orange);font-size:clamp(1.5rem,3vw,2rem);font-weight:500;line-height:1.25;letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
 .about>.links{margin-top:3rem}
 @media (max-width:640px){.about>section{grid-template-columns:minmax(0,1fr)}.about>section>div{grid-column:1}.about h2+div{margin-top:1rem}}
 .about figure{margin-top:1.25rem}

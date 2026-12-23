@@ -3,7 +3,7 @@ en:
   lead: "I grew up in the middle of a national park in Poland. It gave me a strong environmental conscience, and that still drives my work today."
   sections:
     - text:
-        - "Most of what I do comes back to one question: how should we design electricity markets, and the rules around them, so that power is secure, affordable and clean?"
+        - "Most of what I do comes back to one question: **How should we design electricity markets, and the rules around them, so that power is secure, affordable and clean?**"
         - "My expertise lies where market design, regulation and modelling meet. I turn a policy question into a model, test the options, and explain what the results mean for the people who have to decide."
     - heading: Current position
       photo: {file: imperial-queens-tower.jpg, alt: "The Queen’s Tower at Imperial College London, with the London skyline behind it", caption: "The Queen’s Tower at Imperial. Photo: Thomas Angus, Imperial College London"}
@@ -38,7 +38,7 @@ pl:
   lead: "Dorastałem w Polsce, w samym środku parku narodowego. Stamtąd wyniosłem szacunek do przyrody, który do dziś motywuje mnie do pracy."
   sections:
     - text:
-        - "Większość tego, co robię, sprowadza się do jednego pytania: jak zaprojektować rynki energii i ich zasady, żeby prąd był czysty, niedrogi i zawsze dostępny?"
+        - "Większość tego, co robię, sprowadza się do jednego pytania: **Jak zaprojektować rynki energii i ich zasady, żeby prąd był czysty, niedrogi i zawsze dostępny?**"
         - "Łączę projektowanie rynku, regulacje i modelowanie. Zaczynam od pytania dotyczącego polityki energetycznej, buduję model, sprawdzam możliwe rozwiązania i wyjaśniam, co to oznacza dla osób podejmujących decyzje."
     - heading: Gdzie teraz pracuję
       photo: {file: imperial-queens-tower.jpg, alt: "Queen’s Tower na kampusie Imperial College London, w tle panorama Londynu", caption: "Queen’s Tower na kampusie Imperial. Zdjęcie: Thomas Angus, Imperial College London"}
