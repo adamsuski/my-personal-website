@@ -34,10 +34,10 @@ photos:
   - file: /photos/blog/2025-australia-beach-huts.jpg
     caption: "Domki plażowe na półwyspie Mornington"
 ---
-W listopadzie i grudniu byłem na wymianie badawczej w Melbourne. Mieszkałem w St Kilda, zaraz przy plaży, i było super.
+Listopad i grudzień spędziłem na wymianie badawczej w Melbourne. Mieszkałem w St Kilda, tuż przy plaży, i było super.
 
-Na Uniwersytecie w Melbourne pracowałem w grupie, którą prowadzi [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). Znamy się z [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), centrum badawczego, w którym razem działamy. Zajmowałem się tym, co zrobić, żeby prądu nie zabrakło nawet w trudnych momentach, i jak powinny wtedy pracować magazyny energii. Miałem też [wystąpienie na sympozjum](../pl/diary.html#2025-12-03-mei-symposium-university-of-melbourne) i wziąłem udział w [seminarium dla młodych badaczy](../pl/diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
+Na Uniwersytecie w Melbourne dołączyłem do grupy, którą prowadzi [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). Znaliśmy się już z [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), centrum badawczego, w którym obaj działamy. Zajmowałem się tym, co zrobić, żeby prądu nie zabrakło nawet w trudnych momentach, i jak powinny wtedy pracować magazyny energii. Przy okazji miałem też [wystąpienie na sympozjum](../pl/diary.html#2025-12-03-mei-symposium-university-of-melbourne) i wziąłem udział w [seminarium dla młodych badaczy](../pl/diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
 
-W wolne dni trochę jeździłem. Byłem na Great Ocean Road, gdzie zobaczyłem Dwunastu Apostołów, a po drugiej stronie Melbourne w [parku narodowym Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), gdzie kangury i emu chodzą sobie luzem. Udało mi się też wyskoczyć do Sydney.
+W wolne dni trochę pozwiedzałem. Przejechałem się Great Ocean Road, żeby zobaczyć Dwunastu Apostołów, a po drugiej stronie Melbourne odwiedziłem [park narodowy Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), gdzie kangury i emu po prostu chodzą sobie luzem. Udało mi się też wyskoczyć do Sydney.
 
-To był naprawdę świetny czas, i w pracy, i poza nią. Zdjęcia są poniżej.
+Krótko mówiąc, to był naprawdę świetny czas, i w pracy, i poza nią. Zdjęcia są poniżej.

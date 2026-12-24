@@ -26,10 +26,10 @@ photos:
   - file: /photos/blog/2025-usa-cornell-wall.jpg
     caption: "Znowu przy napisie Cornell, tym razem w sierpniu"
 ---
-Od maja do sierpnia 2025 byłem na wymianie badawczej na Uniwersytecie Cornella w Ithace, w stanie Nowy Jork. Pojechałem tam dzięki grantowi Imperial Global Fellows.
+Od maja do sierpnia 2025 roku byłem na wymianie badawczej na Uniwersytecie Cornella w Ithace, w stanie Nowy Jork. Wyjazd był możliwy dzięki grantowi Imperial Global Fellows.
 
-Gościł mnie [Jacob Mays](https://mays.cee.cornell.edu/) i miałem szczęście, że mogłem z nim pracować. Zajmowaliśmy się kontraktami dla magazynów energii. Magazyny, które mogą działać przez wiele godzin, są drogie w budowie, a inwestorzy często nie mają jak się zabezpieczyć na wypadek, gdyby ceny ułożyły się inaczej, niż zakładali. Sprawdzaliśmy więc, jaki kontrakt mógłby tu pomóc i co by to oznaczało dla tych, którzy płacą rachunki. Dalej ze sobą współpracujemy i mamy już dwa wspólne artykuły: [o kontraktach w sytuacji, gdy trudno zabezpieczyć się przed ryzykiem](https://arxiv.org/abs/2607.13744) i [o porównaniu czterech rodzajów kontraktów wsparcia](https://ieeexplore.ieee.org/abstract/document/11589676).
+Na miejscu gościł mnie [Jacob Mays](https://mays.cee.cornell.edu/) i cieszę się, że mogłem z nim pracować. Dużo czasu poświęciliśmy jednemu problemowi. Magazyny energii, które mogą działać przez wiele godzin, sporo kosztują, a inwestorzy często nie mają się jak zabezpieczyć na wypadek, gdyby ceny ułożyły się inaczej, niż zakładali. Jaki kontrakt mógłby tu pomóc? I co by to oznaczało dla wszystkich, którzy płacą rachunki za prąd? Mój wyjazd się skończył, ale współpraca nie. Mamy już razem dwa artykuły: [o kontraktach w sytuacji, gdy trudno zabezpieczyć się przed ryzykiem](https://arxiv.org/abs/2607.13744) i [o porównaniu czterech rodzajów kontraktów wsparcia](https://ieeexplore.ieee.org/abstract/document/11589676).
 
-W lipcu byłem też na dwóch konferencjach. Najpierw na [konferencji FERC o oprogramowaniu](../pl/diary.html#2025-07-08-ferc-software-conference-washington-dc) w Waszyngtonie, którą co roku latem organizuje amerykański regulator rynku energii. Potem na [IEEE PES General Meeting](../pl/diary.html#2025-07-27-ieee-pes-general-meeting-austin) w Austin w Teksasie, gdzie mój poster o magazynach energii zdobył pierwszą nagrodę w konkursie doktorantów.
+Lipiec upłynął mi pod znakiem konferencji. Najpierw była [konferencja FERC o oprogramowaniu](../pl/diary.html#2025-07-08-ferc-software-conference-washington-dc) w Waszyngtonie, którą co roku latem organizuje amerykański regulator rynku energii. Potem pojechałem na [IEEE PES General Meeting](../pl/diary.html#2025-07-27-ieee-pes-general-meeting-austin) do Austin w Teksasie, gdzie mój poster o magazynach energii zdobył pierwszą nagrodę w konkursie doktorantów.
 
-Kilka zdjęć jest poniżej.
+Poniżej kilka zdjęć.
