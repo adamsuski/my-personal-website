@@ -28,10 +28,10 @@ photos:
   - file: /photos/blog/2026-chile-villarrica.jpg
     caption: "At the crater of Villarrica volcano"
 ---
-From July to September I was in Santiago on a research exchange. I lived in Barrio Italia and really liked it.
+Say someone owns a large storage plant and is guaranteed an income, whatever happens. Will they still try hard to run it well? I spent July to September in Santiago on that question, and on a second one: how much can storage help when something goes badly wrong in the power system?
 
-I worked with [Enzo Sauma](https://investigadores.anid.cl/en/public_search/researcher?id=6357) at Pontificia Universidad Católica de Chile and [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) at Universidad Adolfo Ibáñez. We had two questions. First, if a storage owner is guaranteed an income, will they still try to run the plant well? Second, how much can storage help when something goes badly wrong in the power system? Both are part of [what I work on](../projects.html#market-design-for-long-duration-storage) anyway.
+I worked with [Enzo Sauma](https://investigadores.anid.cl/en/public_search/researcher?id=6357) at Pontificia Universidad Católica de Chile and [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) at Universidad Adolfo Ibáñez. Both questions are part of [what I work on](../projects.html#market-design-for-long-duration-storage) every day.
 
-The [IAEE conference](https://iaee.org/events/2026-chile-international-conference) was in Santiago that July too. I met lots of new people and caught up with old friends. Our poster also [won the student session](../diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), which made me very happy.
+July brought the [IAEE conference](https://iaee.org/events/2026-chile-international-conference) to Santiago as well. I met lots of new people, caught up with old friends, and our poster [won the student session](../diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), which made me very happy.
 
-I travelled a bit as well. I went to the Atacama and to Patagonia, including the Argentine side, and I climbed three volcanoes: Osorno, Llaima and Villarrica. The photos are below.
+And then there was Chile itself. I lived in Barrio Italia and really liked it. I got to the Atacama and to Patagonia, including the Argentine side, and climbed three volcanoes: Osorno, Llaima and Villarrica. The photos are below.

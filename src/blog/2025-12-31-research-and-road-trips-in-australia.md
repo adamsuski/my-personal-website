@@ -34,10 +34,10 @@ photos:
   - file: /photos/blog/2025-australia-beach-huts.jpg
     caption: "Beach huts on the Mornington Peninsula"
 ---
-I spent November and December in Melbourne on a research exchange. I lived in St Kilda, right next to the beach, which was great.
+Most days, keeping the lights on is routine. The hard days are the ones when demand is high or the wind drops, and there still has to be enough power. That is what I worked on in Melbourne in November and December.
 
-At the University of Melbourne I worked in the group of [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). I already knew him from [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), a project we're both part of. I was looking at what it takes to have enough electricity when the system is under strain, and how storage should be run at those times. I also [gave a talk at a symposium](../diary.html#2025-12-03-mei-symposium-university-of-melbourne) and joined a [seminar for young researchers](../diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
+I joined the group of [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella) at the University of Melbourne. We already knew each other from [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), a project we're both part of. I looked at what it takes to have enough electricity on days like that, and how storage should be run when they come. I also [gave a talk at a symposium](../diary.html#2025-12-03-mei-symposium-university-of-melbourne) and joined a [seminar for young researchers](../diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
 
-When I had time off, I went exploring. I saw the Twelve Apostles on the Great Ocean Road. On the other side of Melbourne I went to [Wilsons Promontory National Park](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), where kangaroos and emus just walk around. I also managed a trip to Sydney.
+And after work? I lived in St Kilda, right next to the beach, which was great. On days off I went to see the Twelve Apostles on the Great Ocean Road, and visited [Wilsons Promontory National Park](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park) on the other side of Melbourne, where kangaroos and emus just walk around. I managed a trip to Sydney too.
 
-I had a really good time, both at work and away from it. Here are some photos.
+It was a really good two months, both at work and away from it. Here are some photos.
