@@ -28,10 +28,10 @@ photos:
   - file: /photos/blog/2026-chile-villarrica.jpg
     caption: "Przy kraterze wulkanu Villarrica"
 ---
-Od lipca do września byłem na wymianie badawczej w Santiago. Mieszkałem w dzielnicy Barrio Italia i bardzo mi się tam podobało.
+Od lipca do września byłem na wymianie badawczej w Santiago. Mieszkałem w Barrio Italia i bardzo polubiłem tę dzielnicę.
 
-Pracowałem z [Enzo Saumą](https://investigadores.anid.cl/en/public_search/researcher?id=6357) na Pontificia Universidad Católica de Chile i z [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) na Universidad Adolfo Ibáñez. Zajmowaliśmy się dwoma pytaniami. Czy właściciel magazynu energii, który ma zagwarantowany przychód, nadal będzie się starał dobrze nim zarządzać? I na ile takie magazyny pomogą, gdy w systemie dojdzie do poważnej awarii? Jedno i drugie łączy się z [tym, nad czym pracuję](../pl/projects.html#market-design-for-long-duration-storage) na co dzień.
+Pracowałem z [Enzo Saumą](https://investigadores.anid.cl/en/public_search/researcher?id=6357) na Pontificia Universidad Católica de Chile i z [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) na Universidad Adolfo Ibáñez. Mieliśmy dwa pytania. Po pierwsze, czy właściciel magazynu energii, któremu ktoś gwarantuje przychód, nadal będzie się starał dobrze nim zarządzać? Po drugie, na ile takie magazyny pomagają, gdy w systemie dojdzie do poważnej awarii? To zresztą część [tego, nad czym pracuję](../pl/projects.html#market-design-for-long-duration-storage) na co dzień.
 
-W lipcu do Santiago zawitała też [konferencja IAEE](https://iaee.org/events/2026-chile-international-conference). Poznałem sporo nowych osób, spotkałem starych znajomych, a na dodatek nasz poster [wygrał sesję studencką](../pl/diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), z czego bardzo się cieszę.
+W lipcu w Santiago była też [konferencja IAEE](https://iaee.org/events/2026-chile-international-conference). Poznałem sporo nowych ludzi i spotkałem starych znajomych. A nasz poster [wygrał sesję studencką](../pl/diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), z czego bardzo się cieszę.
 
-Znalazł się też czas na podróże. Byłem na Atakamie i w Patagonii, także po argentyńskiej stronie, i wszedłem na trzy wulkany: Osorno, Llaima i Villarrica. Poniżej kilka zdjęć.
+Trochę też pojeździłem. Byłem na Atakamie i w Patagonii, również po argentyńskiej stronie, i wszedłem na trzy wulkany: Osorno, Llaima i Villarrica. Zdjęcia są poniżej.
