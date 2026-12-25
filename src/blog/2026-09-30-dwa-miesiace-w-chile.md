@@ -28,10 +28,10 @@ photos:
   - file: /photos/blog/2026-chile-villarrica.jpg
     caption: "Przy kraterze wulkanu Villarrica"
 ---
-W 2026 roku, między lipcem a wrześniem, spędziłem dwa miesiące w Santiago. Pracowałem tam z [Enzo Saumą](https://investigadores.anid.cl/en/public_search/researcher?id=6357) z Pontificia Universidad Católica de Chile i z [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) z Universidad Adolfo Ibáñez.
+Między lipcem a wrześniem 2026 roku spędziłem dwa miesiące w Santiago. Pracowałem tam z [Enzo Saumą](https://investigadores.anid.cl/en/public_search/researcher?id=6357) z Pontificia Universidad Católica de Chile i z [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) z Universidad Adolfo Ibáñez.
 
-Miałem do rozgryzienia dwa pytania, oba związane z [moimi badaniami nad długoterminowymi magazynami energii](../pl/projects.html#market-design-for-long-duration-storage). Po pierwsze, czy właścicielowi magazynu, który ma gwarantowany przychód, nadal opłaca się dobrze nim zarządzać. Po drugie, na ile magazyny pomagają, kiedy w systemie dzieje się coś naprawdę złego.
+Zajmowałem się dwoma pytaniami, oba to część [moich badań nad długoterminowymi magazynami energii](../pl/projects.html#market-design-for-long-duration-storage). Czy właścicielowi magazynu, który ma gwarantowany przychód, nadal opłaca się dobrze nim zarządzać? I na ile magazyny pomagają, kiedy w systemie dzieje się coś naprawdę złego?
 
-W lipcu w Santiago odbywała się też [konferencja IAEE](https://iaee.org/events/2026-chile-international-conference). Poznałem sporo nowych ludzi, spotkałem starych znajomych, a nasz poster [wygrał sesję studencką](../pl/diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), z czego bardzo się cieszę.
+W lipcu w Santiago była też [konferencja IAEE](https://iaee.org/events/2026-chile-international-conference). Poznałem sporo nowych ludzi i spotkałem starych znajomych. Nasz poster [wygrał sesję studencką](../pl/diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), z czego bardzo się cieszę.
 
 Mieszkałem w Barrio Italia i bardzo polubiłem tę dzielnicę. Zobaczyłem Atakamę i Patagonię, także po argentyńskiej stronie, i wszedłem na trzy wulkany: Osorno, Llaima i Villarrica.

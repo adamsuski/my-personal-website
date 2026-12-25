@@ -28,10 +28,10 @@ photos:
   - file: /photos/blog/2026-chile-villarrica.jpg
     caption: "At the crater of Villarrica volcano"
 ---
-In 2026 I spent two months in Santiago, between July and September, working with [Enzo Sauma](https://investigadores.anid.cl/en/public_search/researcher?id=6357) at Pontificia Universidad Católica de Chile and [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) at Universidad Adolfo Ibáñez.
+Between July and September 2026 I spent two months in Santiago, working with [Enzo Sauma](https://investigadores.anid.cl/en/public_search/researcher?id=6357) at Pontificia Universidad Católica de Chile and [Rodrigo Moreno](https://investigadores.anid.cl/en/public_search/researcher?id=13645) at Universidad Adolfo Ibáñez.
 
-I had two questions to work on, both part of [my research on long-duration storage](../projects.html#market-design-for-long-duration-storage). One was whether a storage owner with a guaranteed income still has a reason to run the plant well. The other was how much storage can help when something goes badly wrong in the power system.
+I worked on two questions, both part of [my research on long-duration storage](../projects.html#market-design-for-long-duration-storage). Does a storage owner with a guaranteed income still have a reason to run the plant well? And how much can storage help when something goes badly wrong in the power system?
 
-The [IAEE conference](https://iaee.org/events/2026-chile-international-conference) was in Santiago in July as well. I met lots of new people and caught up with old friends, and our poster [won the student session](../diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), which made me very happy.
+The [IAEE conference](https://iaee.org/events/2026-chile-international-conference) was in Santiago in July too. I met lots of new people and caught up with old friends. Our poster [won the student session](../diary.html#2026-07-19-student-poster-session-iaee-global-conference-santiago), which made me very happy.
 
-I lived in Barrio Italia and really liked it there. I also got to see the Atacama and Patagonia, including the Argentine side, and climbed three volcanoes: Osorno, Llaima and Villarrica.
+I lived in Barrio Italia and really liked it there. I also saw the Atacama and Patagonia, including the Argentine side, and climbed three volcanoes: Osorno, Llaima and Villarrica.
