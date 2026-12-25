@@ -26,10 +26,8 @@ photos:
   - file: /photos/blog/2025-usa-cornell-wall.jpg
     caption: "Back at the Cornell sign in August"
 ---
-Imagine you want to build a storage plant that can supply the grid for many hours. It costs a lot, and it only pays off if electricity prices turn out the way you hoped. Would you take that bet? Many investors hesitate, and that was the question behind my summer at Cornell.
+I spent the summer of 2025, from May to August, at Cornell University in Ithaca, New York. I was there on an Imperial Global Fellows Grant, hosted by [Jacob Mays](https://mays.cee.cornell.edu/), and I was lucky to have him.
 
-I was in Ithaca, New York, from May to August 2025, thanks to an Imperial Global Fellows Grant. [Jacob Mays](https://mays.cee.cornell.edu/) hosted me, and I was lucky to have him. We looked for contracts that would take some of that risk off investors, and asked what each would mean for the people paying electricity bills. The work didn't end with the summer. We've written two papers since, one on [contracts when risk is hard to hedge](https://arxiv.org/abs/2607.13744) and one [comparing four types of support contract](https://ieeexplore.ieee.org/abstract/document/11589676).
+We worked on contracts for long-duration storage, the kind that can supply the grid for many hours. It is expensive to build, and whether it pays off depends on future electricity prices, so many investors hesitate. We looked for contracts that would take some of that risk off them, and at what each one would mean for the people paying electricity bills. We have written two papers since, one on [contracts when risk is hard to hedge](https://arxiv.org/abs/2607.13744) and one [comparing four types of support contract](https://ieeexplore.ieee.org/abstract/document/11589676).
 
-There were two conferences too. In July I went to the [FERC software conference](../diary.html#2025-07-08-ferc-software-conference-washington-dc) in Washington DC, which the US energy regulator runs every year, and then to the [IEEE PES General Meeting](../diary.html#2025-07-27-ieee-pes-general-meeting-austin) in Austin, Texas. My poster on storage won first prize in the graduate competition there.
-
-A few photos are below.
+In July I also went to two conferences. The first was the [FERC software conference](../diary.html#2025-07-08-ferc-software-conference-washington-dc) in Washington DC, which the US energy regulator runs every year. The second was the [IEEE PES General Meeting](../diary.html#2025-07-27-ieee-pes-general-meeting-austin) in Austin, Texas, where my poster on storage won first prize in the graduate competition.

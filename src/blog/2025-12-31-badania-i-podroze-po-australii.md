@@ -34,10 +34,8 @@ photos:
   - file: /photos/blog/2025-australia-beach-huts.jpg
     caption: "Domki plażowe na półwyspie Mornington"
 ---
-W zwykły dzień prąd w gniazdku to oczywistość. Schody zaczynają się, gdy zapotrzebowanie rośnie albo przestaje wiać, a energii i tak musi wystarczyć. Właśnie tym zajmowałem się w Melbourne w listopadzie i grudniu.
+W listopadzie i grudniu 2025 roku byłem w Melbourne, w grupie, którą na tamtejszym uniwersytecie prowadzi [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). Znaliśmy się już z [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), centrum badawczego, w którym razem działamy.
 
-Dołączyłem tam do grupy, którą na Uniwersytecie w Melbourne prowadzi [Pierluigi Mancarella](https://energy.unimelb.edu.au/about/executive-committee/pierluigi-mancarella). Znaliśmy się już z [EPICS](https://www.imperial.ac.uk/uk-electric-power-innovation/people), centrum badawczego, w którym obaj działamy. Sprawdzałem, co zrobić, żeby w takie dni prądu nie zabrakło, i jak powinny wtedy pracować magazyny energii. Miałem też [wystąpienie na sympozjum](../pl/diary.html#2025-12-03-mei-symposium-university-of-melbourne) i byłem na [seminarium dla młodych badaczy](../pl/diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
+Zajmowałem się tym, co zrobić, żeby prądu nie zabrakło, kiedy zapotrzebowanie jest duże albo przestaje wiać, i jak powinny wtedy pracować magazyny energii. Miałem też [wystąpienie na sympozjum Melbourne Energy Institute](../pl/diary.html#2025-12-03-mei-symposium-university-of-melbourne) i wziąłem udział w [seminarium dla młodych badaczy](../pl/diary.html#2025-11-seminar-for-the-next-generation-of-researchers-in-power-systems).
 
-A po pracy? Mieszkałem w St Kilda, tuż przy plaży, co było super. W wolne dni pojechałem zobaczyć Dwunastu Apostołów przy Great Ocean Road, a po drugiej stronie Melbourne odwiedziłem [park narodowy Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), gdzie kangury i emu chodzą sobie luzem. Wyskoczyłem też do Sydney.
-
-To były naprawdę dobre dwa miesiące, i w pracy, i poza nią. Zdjęcia poniżej.
+Mieszkałem w St Kilda, tuż przy plaży, i było super. W wolne dni pojechałem na Great Ocean Road zobaczyć Dwunastu Apostołów, a po drugiej stronie Melbourne odwiedziłem [park narodowy Wilsons Promontory](https://www.parks.vic.gov.au/places-to-see/parks/wilsons-promontory-national-park), gdzie kangury i emu chodzą sobie luzem. Udało mi się też wyskoczyć do Sydney. To były naprawdę dobre dwa miesiące.
