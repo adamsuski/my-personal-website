@@ -26,7 +26,7 @@ photos:
   - file: /photos/blog/2025-usa-cornell-wall.jpg
     caption: "Znowu przy napisie Cornell, tym razem w sierpniu"
 ---
-Od maja do sierpnia 2025 roku byłem na Uniwersytecie Cornella w Ithace, w stanie Nowy Jork. Pojechałem tam dzięki grantowi Imperial Global Fellows. Gościł mnie [Jacob Mays](https://mays.cee.cornell.edu/) i lepiej trafić nie mogłem.
+Od maja do sierpnia 2025 roku byłem na Uniwersytecie Cornella w Ithace, w stanie Nowy Jork. Pojechałem tam dzięki grantowi Imperial Global Fellows. Moim opiekunem był tam [Jacob Mays](https://mays.cee.cornell.edu/) i miałem szczęście, że mogłem z nim pracować.
 
 Pracowaliśmy nad kontraktami dla długoterminowych magazynów energii, czyli takich, które potrafią zasilać sieć przez wiele godzin. Ich budowa dużo kosztuje, a to, czy się zwróci, zależy od przyszłych cen prądu, więc wielu inwestorów się waha. Szukaliśmy kontraktów, które zdjęłyby z nich część ryzyka, i sprawdzaliśmy, jak każdy z nich odbiłby się na rachunkach za prąd. Napisaliśmy potem dwa artykuły: [o kontraktach, gdy trudno zabezpieczyć się przed ryzykiem](https://arxiv.org/abs/2607.13744), i [o czterech rodzajach kontraktów wsparcia](https://ieeexplore.ieee.org/abstract/document/11589676).
 
