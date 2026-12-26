@@ -73,7 +73,7 @@ Write here in Markdown.
 
 Every push to `main` publishes the site through GitHub Actions.
 
-Google can list the site. The build writes `sitemap.xml`, and `src/robots.txt` points search engines to it. The title and description that Google shows for the home page are `hometitle` and `description` in `src/_data/ui.yaml`.
+Google can list the site. The build writes `sitemap.xml`, and `src/robots.txt` points search engines to it. The title and description that Google shows for the home page are `hometitle` and `description` in `src/_data/ui.yaml`. For the About page they are `abouttitle` and `aboutdescription`; without them it uses the menu name and the opening text.
 
 ## Colour
 
