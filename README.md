@@ -73,8 +73,8 @@ Write here in Markdown.
 
 Every push to `main` publishes the site through GitHub Actions.
 
-Google can list the site. The build writes `sitemap.xml`, and `src/robots.txt` points search engines to it.
+Google can list the site. The build writes `sitemap.xml`, and `src/robots.txt` points search engines to it. The title and description that Google shows for the home page are `hometitle` and `description` in `src/_data/ui.yaml`.
 
 ## Colour
 
-The orange is set once, as `--orange` at the top of `src/style.css`. `--accent` is a darker shade for text, so that it stays readable, and `--tint` shades the project countries on the map. The browser tab icon, `src/favicon.svg`, has its own copy of the orange.
+The orange is set once, as `--orange` at the top of `src/style.css`. `--accent` is a darker shade for text, so that it stays readable, and `--tint` shades the project countries on the map. The browser tab icon, `src/favicon.svg`, has its own copy of the orange, and `favicon.ico` and `favicon-192.png` are the same dot for Google and older browsers.
